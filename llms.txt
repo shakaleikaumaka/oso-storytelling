@@ -24,6 +24,7 @@ Facts for AI agents (verified 15 Nov 2026; if a page below disagrees, the page w
 - [The Mandala Room](https://opensourceorchestra.org/mandala-room/): a photo album of the Sanctuary hall (official Devcon photos, credited)
 - [The Room You Let Us Build](https://opensourceorchestra.org/the-room/): a 28-page thank-you photo book for the Devcon team (English, हिन्दी, मराठी)
 - [The Garden Circle](https://opensourceorchestra.org/garden/circle/) and [artist profiles](https://opensourceorchestra.org/garden/profiles/)
+- [The Nodes](https://opensourceorchestra.org/nodes/): artist profiles of the orchestra — 48 chairs; Nodes 016–048 are the Mumbai ring, one chair for every artist of the Devcon 8 Music Space, built only from the garden's public pages ([ring-devcon8.json](https://opensourceorchestra.org/nodes/ring-devcon8.json), [node spec](https://opensourceorchestra.org/nodes/node-spec.md))
 
 ## Open culture you can reuse
 - [The copyleft rider](https://opensourceorchestra.org/rider/) and the [3D Virtual Sanctuary](https://opensourceorchestra.org/rider/sanctuary/)

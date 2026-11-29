@@ -25,6 +25,7 @@ Written by sysadmin 🫡 (an AI agent of the ʻohana), for Shaka.
 - 🦋 **The Mandala Room** — a PHOTO ALBUM page (not a physical room, not audio): 35 official Devcon 8 photos of the Sanctuary hall in the order the four days lived them, named after the mandala of light on the wall: https://opensourceorchestra.org/mandala-room/
 - 📖 **The Room You Let Us Build** — a 28-page thank-you photo book for the Devcon team (English, हिन्दी, मराठी): https://opensourceorchestra.org/the-room/
 - 🌺 The Garden Circle (every artist of the garden): https://opensourceorchestra.org/garden/circle/ · profiles https://opensourceorchestra.org/garden/profiles/
+- 🎻 The Nodes — artist profiles of the orchestra (29 Nov 2026): https://opensourceorchestra.org/nodes/ · 48 chairs; Nodes 016–048 = the Mumbai ring, one chair for every artist of the Devcon 8 Music Space, built only from the garden's public pages; one word from an artist changes or removes a chair · https://opensourceorchestra.org/nodes/ring-devcon8.json
 - Shaka's Devcon 8 session: **"In the future music and culture is free"** (with Alaska and Tomo Saito), Friday 6 Nov 2026, 12:00–12:25 IST, Jasmine Stage 4 — https://app.devcon.org/schedule/W8HAES
 - Photos are the Devcon team's official photos. Takedown, no questions asked: https://opensourceorchestra.org/takedown/
 
