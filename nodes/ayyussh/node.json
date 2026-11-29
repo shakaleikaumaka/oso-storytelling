@@ -1,0 +1,30 @@
+{
+  "oso_node_spec": "0.1",
+  "node": "024",
+  "slug": "ayyussh",
+  "name": "Ayyussh",
+  "emoji": "🎤",
+  "kind": "artist",
+  "ring": "mumbai-devcon8-2026",
+  "tagline": "Voice + guitar · gospel-trained · fifteen minutes that open the afternoon",
+  "headline": "A gospel choir leader walks into a coffee lounge",
+  "bio": "A gospel choir leader walks into a coffee lounge Voice + guitar · gospel-trained · fifteen minutes that open the afternoon. Devcon 8, Mumbai (3–6 Nov 2026): Nov 4 · 2:55p · 15 min.",
+  "links": [],
+  "garden": {
+    "profile": "/garden/profiles/#ayyussh",
+    "rider": "/garden/riders/ayyussh.html",
+    "circle": "/garden/circle/?who=ayyussh"
+  },
+  "devcon8": {
+    "set": "Nov 4 · 2:55p · 15 min",
+    "day": 4,
+    "time": "2:55p",
+    "dur": "15 min"
+  },
+  "songs": [],
+  "songs_note": "No chord charts until Ayyussh blesses them, item by item.",
+  "media": [],
+  "license_default": "CC BY-SA 4.0 for node content — anything not listed here stays with the artist",
+  "source": "garden/circle/data/artists.json (the public Full Circle roster) · built by tools/devcon8-ring.py",
+  "updated": "2026-11-29"
+}

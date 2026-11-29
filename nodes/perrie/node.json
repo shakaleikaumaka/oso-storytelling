@@ -1,0 +1,35 @@
+{
+  "oso_node_spec": "0.1",
+  "node": "038",
+  "slug": "perrie",
+  "name": "Perrie",
+  "emoji": "💿",
+  "kind": "artist",
+  "ring": "mumbai-devcon8-2026",
+  "tagline": "House · EDM · Afro house × Indian house · 45 minutes of two continents agreeing",
+  "headline": "\"This was my first live DJ set and I did it in front of thousands of people!!\"",
+  "bio": "\"This was my first live DJ set and I did it in front of thousands of people!!\" House · EDM · Afro house × Indian house · 45 minutes of two continents agreeing. Devcon 8, Mumbai (3–6 Nov 2026): not yet on the stage schedule · time added once she confirms.",
+  "links": [
+    {
+      "label": "Afrohouse DJ Set Live in Argentina — Devconnect, Nov 2025",
+      "url": "https://youtu.be/hgm_s4n-sd4"
+    }
+  ],
+  "garden": {
+    "profile": "/garden/profiles/#perrie",
+    "rider": "/garden/riders/perrie.html",
+    "circle": "/garden/circle/?who=perrie"
+  },
+  "devcon8": {
+    "set": "not yet on the stage schedule · time added once she confirms",
+    "day": "6",
+    "time": "10:00a",
+    "dur": "2h"
+  },
+  "songs": [],
+  "songs_note": "No chord charts until Perrie blesses them, item by item.",
+  "media": [],
+  "license_default": "CC BY-SA 4.0 for node content — anything not listed here stays with the artist",
+  "source": "garden/circle/data/artists.json (the public Full Circle roster) · built by tools/devcon8-ring.py",
+  "updated": "2026-11-29"
+}

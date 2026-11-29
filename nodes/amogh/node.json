@@ -1,0 +1,27 @@
+{
+  "oso_node_spec": "0.1",
+  "node": "048",
+  "slug": "amogh",
+  "name": "Amogh",
+  "emoji": "🎚️",
+  "kind": "steward",
+  "ring": "mumbai-devcon8-2026",
+  "tagline": "The one who holds the room together so the music can happen · DJ handle @dj_amg",
+  "headline": "Every circle needs someone who knows where the cables are",
+  "bio": "Every circle needs someone who knows where the cables are The one who holds the room together so the music can happen · DJ handle @dj_amg. Devcon 8, Mumbai (3–6 Nov 2026): on the floor Nov 3–6 · the person to ask.",
+  "links": [],
+  "garden": {
+    "circle": "/garden/circle/?who=amogh",
+    "photo": "/garden/circle/img/amogh.jpg"
+  },
+  "devcon8": {
+    "set": "on the floor Nov 3–6 · the person to ask",
+    "role": "Devcon Music Space steward · keeps the floor list, the riders and the vendors"
+  },
+  "songs": [],
+  "songs_note": "No chord charts until Amogh blesses them, item by item.",
+  "media": [],
+  "license_default": "CC BY-SA 4.0 for node content — anything not listed here stays with the artist",
+  "source": "garden/circle/data/artists.json (the public Full Circle roster) · built by tools/devcon8-ring.py",
+  "updated": "2026-11-29"
+}

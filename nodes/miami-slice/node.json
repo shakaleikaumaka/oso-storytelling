@@ -1,0 +1,41 @@
+{
+  "oso_node_spec": "0.1",
+  "node": "044",
+  "slug": "miami-slice",
+  "name": "Miami Slice",
+  "emoji": "💿",
+  "kind": "artist",
+  "ring": "mumbai-devcon8-2026",
+  "tagline": "Classic French & UK house, disco edits · nu-disco originals · \"it will be very funky\"",
+  "headline": "\"Disco house producer & DJ\" — four words, three EPs, ten years",
+  "bio": "\"Disco house producer & DJ\" — four words, three EPs, ten years Classic French & UK house, disco edits · nu-disco originals · \"it will be very funky\". Devcon 8, Mumbai (3–6 Nov 2026): the Open Source Orchestra open floor · the garden.",
+  "links": [
+    {
+      "label": "SoundCloud",
+      "url": "https://soundcloud.com/miamislice"
+    },
+    {
+      "label": "Hi-Fi mix (ETH Denver side event)",
+      "url": "https://soundcloud.com/miamislice/hi-fi-mix"
+    },
+    {
+      "label": "Bandcamp",
+      "url": "https://miamislice.bandcamp.com/"
+    }
+  ],
+  "garden": {
+    "profile": "/garden/profiles/#miami-slice",
+    "rider": "/garden/riders/miami-slice.html",
+    "circle": "/garden/circle/?who=miami-slice",
+    "photo": "/garden/circle/img/miami-slice.jpg"
+  },
+  "devcon8": {
+    "set": "the Open Source Orchestra open floor · the garden"
+  },
+  "songs": [],
+  "songs_note": "No chord charts until Miami Slice blesses them, item by item.",
+  "media": [],
+  "license_default": "CC BY-SA 4.0 for node content — anything not listed here stays with the artist",
+  "source": "garden/circle/data/artists.json (the public Full Circle roster) · built by tools/devcon8-ring.py",
+  "updated": "2026-11-29"
+}

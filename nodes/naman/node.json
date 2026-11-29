@@ -1,0 +1,35 @@
+{
+  "oso_node_spec": "0.1",
+  "node": "029",
+  "slug": "naman",
+  "name": "Naman",
+  "emoji": "💿🔗",
+  "kind": "artist",
+  "ring": "mumbai-devcon8-2026",
+  "tagline": "Indian edits, melodic stretches, heavy drops · streamed through a music L2 · home",
+  "headline": "Mumbai to Philadelphia and back again, with zero-knowledge proofs in the set",
+  "bio": "Mumbai to Philadelphia and back again, with zero-knowledge proofs in the set Indian edits, melodic stretches, heavy drops · streamed through a music L2 · home. Devcon 8, Mumbai (3–6 Nov 2026): Nov 5 · 4:00p–5:45p · 🤝 shared tag-team floor: all 9 DJs (Naman, mannuu, huzzhouse, Simulacra, itscharann, Ekant, DJ Chalk, Vedz, Dex).",
+  "links": [
+    {
+      "label": "Singularity",
+      "url": "https://thesingularity.so"
+    }
+  ],
+  "garden": {
+    "profile": "/garden/profiles/#naman",
+    "rider": "/garden/riders/naman.html",
+    "circle": "/garden/circle/?who=naman"
+  },
+  "devcon8": {
+    "set": "Nov 5 · 4:00p–5:45p · 🤝 shared tag-team floor: all 9 DJs (Naman, mannuu, huzzhouse, Simulacra, itscharann, Ekant, DJ Chalk, Vedz, Dex)",
+    "day": "5",
+    "time": "4:00p",
+    "dur": "105 min"
+  },
+  "songs": [],
+  "songs_note": "No chord charts until Naman blesses them, item by item.",
+  "media": [],
+  "license_default": "CC BY-SA 4.0 for node content — anything not listed here stays with the artist",
+  "source": "garden/circle/data/artists.json (the public Full Circle roster) · built by tools/devcon8-ring.py",
+  "updated": "2026-11-29"
+}

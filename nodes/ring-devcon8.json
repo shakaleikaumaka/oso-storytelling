@@ -1,0 +1,353 @@
+{
+ "ring": "mumbai-devcon8-2026",
+ "title": "The Mumbai ring — Devcon 8 Music Space, 3–6 Nov 2026",
+ "nodes_range": "016–048",
+ "built": "2026-11-29",
+ "source": "garden/circle/data/artists.json (public) · tools/devcon8-ring.py",
+ "license": "CC BY-SA 4.0 (words) · GPL-3.0-or-later (code)",
+ "also_on_the_floor": [
+  {
+   "node": "003",
+   "slug": "shaka",
+   "role": "host · the bard"
+  },
+  {
+   "node": "006",
+   "slug": "alaska",
+   "act": "Alaska × Subcult — live coding",
+   "set": "Nov 4 · 1:50p · 60 min"
+  }
+ ],
+ "nodes": [
+  {
+   "node": "016",
+   "slug": "0xmentalist",
+   "name": "0xMentalist",
+   "emoji": "🎩",
+   "kind": "artist",
+   "set": "Nov 3–6 · 10 min daily · a trick",
+   "role": null,
+   "url": "/nodes/0xmentalist/"
+  },
+  {
+   "node": "017",
+   "slug": "jaydeepdan-gadhavi",
+   "name": "Jaydeepdan Gadhavi",
+   "emoji": "🎤🥁",
+   "kind": "artist",
+   "set": "Nov 3 · 11:50a · 30 min",
+   "role": "steward of the Music Space",
+   "url": "/nodes/jaydeepdan-gadhavi/"
+  },
+  {
+   "node": "018",
+   "slug": "nidhi-harihar",
+   "name": "Nidhi Harihar — Songs of India",
+   "emoji": "🎤🪷",
+   "kind": "artist",
+   "set": "Nov 3 · 12:30p · 30 min",
+   "role": null,
+   "url": "/nodes/nidhi-harihar/"
+  },
+  {
+   "node": "019",
+   "slug": "aniket-gundewar",
+   "name": "Aniket Gundewar",
+   "emoji": "🎸🪘",
+   "kind": "artist",
+   "set": "Nov 3 · 1:10p · 60 min",
+   "role": "opening ceremony",
+   "url": "/nodes/aniket-gundewar/"
+  },
+  {
+   "node": "020",
+   "slug": "vivek-teega",
+   "name": "Vivek Teegalapally",
+   "emoji": "🎸",
+   "kind": "artist",
+   "set": "Nov 3 · 2:30p · 30 min",
+   "role": null,
+   "url": "/nodes/vivek-teega/"
+  },
+  {
+   "node": "021",
+   "slug": "quefear",
+   "name": "Quefear",
+   "emoji": "🎛️",
+   "kind": "artist",
+   "set": "Nov 4 · 9:50a · 30 min",
+   "role": null,
+   "url": "/nodes/quefear/"
+  },
+  {
+   "node": "022",
+   "slug": "acoustic-avadh",
+   "name": "Acoustic Avadh",
+   "emoji": "🎸",
+   "kind": "artist",
+   "set": "Nov 4 · 10:25a · 30 min",
+   "role": null,
+   "url": "/nodes/acoustic-avadh/"
+  },
+  {
+   "node": "023",
+   "slug": "amerge-x-subcult",
+   "name": "Amerge Music Co-op",
+   "emoji": "✍️🎶",
+   "kind": "collective",
+   "set": "Nov 4 · 12:40p · 60 min",
+   "role": null,
+   "url": "/nodes/amerge-x-subcult/"
+  },
+  {
+   "node": "024",
+   "slug": "ayyussh",
+   "name": "Ayyussh",
+   "emoji": "🎤",
+   "kind": "artist",
+   "set": "Nov 4 · 2:55p · 15 min",
+   "role": null,
+   "url": "/nodes/ayyussh/"
+  },
+  {
+   "node": "025",
+   "slug": "devv-playz",
+   "name": "Devv Playz",
+   "emoji": "🎹",
+   "kind": "artist",
+   "set": "Nov 5 · 10:00a · 30 min",
+   "role": null,
+   "url": "/nodes/devv-playz/"
+  },
+  {
+   "node": "026",
+   "slug": "adegbenga",
+   "name": "Adegbenga",
+   "emoji": "🎤",
+   "kind": "artist",
+   "set": "Nov 5 · 10:40a · 30 min",
+   "role": null,
+   "url": "/nodes/adegbenga/"
+  },
+  {
+   "node": "027",
+   "slug": "sounya-sharma",
+   "name": "Sounya Sharma",
+   "emoji": "🎸🎤",
+   "kind": "artist",
+   "set": "Nov 5 · 1:00p · 30 min",
+   "role": "steward of the Music Space",
+   "url": "/nodes/sounya-sharma/"
+  },
+  {
+   "node": "028",
+   "slug": "thiru",
+   "name": "Thiru",
+   "emoji": "🎸",
+   "kind": "artist",
+   "set": "Nov 5 · 3:45p · 15 min",
+   "role": null,
+   "url": "/nodes/thiru/"
+  },
+  {
+   "node": "029",
+   "slug": "naman",
+   "name": "Naman",
+   "emoji": "💿🔗",
+   "kind": "artist",
+   "set": "Nov 5 · 4:00p–5:45p · 🤝 shared tag-team floor: all 9 DJs (Naman, mannuu, huzzhouse, Simulacra, itscharann, Ekant, DJ Chalk, Vedz, Dex)",
+   "role": null,
+   "url": "/nodes/naman/"
+  },
+  {
+   "node": "030",
+   "slug": "mannuu",
+   "name": "mannuu",
+   "emoji": "💿🎶",
+   "kind": "artist",
+   "set": "Nov 5 · 4:00p–5:45p · 🤝 shared tag-team floor: all 9 DJs (Naman, mannuu, huzzhouse, Simulacra, itscharann, Ekant, DJ Chalk, Vedz, Dex)",
+   "role": null,
+   "url": "/nodes/mannuu/"
+  },
+  {
+   "node": "031",
+   "slug": "huzzhouse",
+   "name": "huzzhouse",
+   "emoji": "💿",
+   "kind": "artist",
+   "set": "Nov 5 · 4:00p–5:45p · 🤝 shared tag-team floor: all 9 DJs (Naman, mannuu, huzzhouse, Simulacra, itscharann, Ekant, DJ Chalk, Vedz, Dex)",
+   "role": null,
+   "url": "/nodes/huzzhouse/"
+  },
+  {
+   "node": "032",
+   "slug": "simulacra",
+   "name": "Simulacra",
+   "emoji": "💿",
+   "kind": "artist",
+   "set": "Nov 5 · 4:00p–5:45p · 🤝 shared tag-team floor: all 9 DJs (Naman, mannuu, huzzhouse, Simulacra, itscharann, Ekant, DJ Chalk, Vedz, Dex)",
+   "role": null,
+   "url": "/nodes/simulacra/"
+  },
+  {
+   "node": "033",
+   "slug": "itscharann",
+   "name": "itscharann",
+   "emoji": "💿",
+   "kind": "artist",
+   "set": "Nov 5 · 4:00p–5:45p · 🤝 shared tag-team floor: all 9 DJs (Naman, mannuu, huzzhouse, Simulacra, itscharann, Ekant, DJ Chalk, Vedz, Dex)",
+   "role": null,
+   "url": "/nodes/itscharann/"
+  },
+  {
+   "node": "034",
+   "slug": "ekant",
+   "name": "Ekant",
+   "emoji": "💿",
+   "kind": "artist",
+   "set": "Nov 5 · 4:00p–5:45p · 🤝 shared tag-team floor: all 9 DJs (Naman, mannuu, huzzhouse, Simulacra, itscharann, Ekant, DJ Chalk, Vedz, Dex)",
+   "role": null,
+   "url": "/nodes/ekant/"
+  },
+  {
+   "node": "035",
+   "slug": "dj-chalk",
+   "name": "DJ Chalk",
+   "emoji": "💿",
+   "kind": "artist",
+   "set": "Nov 5 · 4:00p–5:45p · 🤝 shared tag-team floor: all 9 DJs (Naman, mannuu, huzzhouse, Simulacra, itscharann, Ekant, DJ Chalk, Vedz, Dex)",
+   "role": null,
+   "url": "/nodes/dj-chalk/"
+  },
+  {
+   "node": "036",
+   "slug": "vedz",
+   "name": "Vedz",
+   "emoji": "🎹",
+   "kind": "artist",
+   "set": "Nov 5 · 4:00p–5:45p · 🤝 shared tag-team floor: all 9 DJs (Naman, mannuu, huzzhouse, Simulacra, itscharann, Ekant, DJ Chalk, Vedz, Dex)",
+   "role": null,
+   "url": "/nodes/vedz/"
+  },
+  {
+   "node": "037",
+   "slug": "dex",
+   "name": "Dex (dextroalien)",
+   "emoji": "👽",
+   "kind": "artist",
+   "set": "Nov 5 · 4:00p–5:45p · 🤝 shared tag-team floor: all 9 DJs (Naman, mannuu, huzzhouse, Simulacra, itscharann, Ekant, DJ Chalk, Vedz, Dex)",
+   "role": null,
+   "url": "/nodes/dex/"
+  },
+  {
+   "node": "038",
+   "slug": "perrie",
+   "name": "Perrie",
+   "emoji": "💿",
+   "kind": "artist",
+   "set": "not yet on the stage schedule · time added once she confirms",
+   "role": null,
+   "url": "/nodes/perrie/"
+  },
+  {
+   "node": "039",
+   "slug": "atharv",
+   "name": "Atharv",
+   "emoji": "🎤",
+   "kind": "artist",
+   "set": "the Open Source Orchestra open floor · the garden",
+   "role": null,
+   "url": "/nodes/atharv/"
+  },
+  {
+   "node": "040",
+   "slug": "colorfly",
+   "name": "Colorfly",
+   "emoji": "💿",
+   "kind": "artist",
+   "set": "Colors Still Fly · in the garden circle · steward · not on the Devcon stage schedule this time",
+   "role": null,
+   "url": "/nodes/colorfly/"
+  },
+  {
+   "node": "041",
+   "slug": "even-notes",
+   "name": "Even Notes",
+   "emoji": "🎤",
+   "kind": "artist",
+   "set": "the Open Source Orchestra open floor · the garden",
+   "role": null,
+   "url": "/nodes/even-notes/"
+  },
+  {
+   "node": "042",
+   "slug": "lazy-ninja",
+   "name": "Lazy Ninja",
+   "emoji": "🎤",
+   "kind": "artist",
+   "set": "the Open Source Orchestra open floor · the garden",
+   "role": null,
+   "url": "/nodes/lazy-ninja/"
+  },
+  {
+   "node": "043",
+   "slug": "mayank",
+   "name": "Mayank",
+   "emoji": "🎸",
+   "kind": "artist",
+   "set": "the Open Source Orchestra open floor · the garden",
+   "role": null,
+   "url": "/nodes/mayank/"
+  },
+  {
+   "node": "044",
+   "slug": "miami-slice",
+   "name": "Miami Slice",
+   "emoji": "💿",
+   "kind": "artist",
+   "set": "the Open Source Orchestra open floor · the garden",
+   "role": null,
+   "url": "/nodes/miami-slice/"
+  },
+  {
+   "node": "045",
+   "slug": "prehook",
+   "name": "Prehook",
+   "emoji": "🎤",
+   "kind": "artist",
+   "set": "the Open Source Orchestra open floor · the garden",
+   "role": null,
+   "url": "/nodes/prehook/"
+  },
+  {
+   "node": "046",
+   "slug": "priyam",
+   "name": "Priyam",
+   "emoji": "🎤",
+   "kind": "artist",
+   "set": "the Open Source Orchestra open floor · the garden",
+   "role": null,
+   "url": "/nodes/priyam/"
+  },
+  {
+   "node": "047",
+   "slug": "sarath",
+   "name": "Sarath",
+   "emoji": "💿",
+   "kind": "artist",
+   "set": "the Open Source Orchestra open floor · the garden",
+   "role": null,
+   "url": "/nodes/sarath/"
+  },
+  {
+   "node": "048",
+   "slug": "amogh",
+   "name": "Amogh",
+   "emoji": "🎚️",
+   "kind": "steward",
+   "set": "on the floor Nov 3–6 · the person to ask",
+   "role": "Devcon Music Space steward · keeps the floor list, the riders and the vendors",
+   "url": "/nodes/amogh/"
+  }
+ ]
+}

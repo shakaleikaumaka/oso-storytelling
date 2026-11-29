@@ -21,7 +21,16 @@ The first full profile node is live: [Node 003 — Shaka Lei Kaumaka](/nodes/sha
    The orchestra never monetizes the nodes.
 5. **A node can be a person or a collective.** [Node 013 — MUSICA W3](/nodes/musica-w3/)
    is the first collective chair (`"kind": "collective"` in `node.json`; individual
-   nodes are `"kind": "artist"`, implicit when omitted).
+   nodes are `"kind": "artist"`, implicit when omitted). Since the Mumbai ring a chair can also be
+   `"kind": "steward"` — the one who held the room (Node 048).
+
+## Rings
+
+Nodes 016–048 are **the Mumbai ring**: one chair for every artist of the Devcon 8 Music Space
+(Mumbai, 3–6 Nov 2026), built from the garden's own public pages by `tools/devcon8-ring.py`
+(manifest: [`ring-devcon8.json`](/nodes/ring-devcon8.json)). A ring node carries `"ring"` and a
+`"devcon8"` block (the public schedule line) and nothing the artist has not already made public;
+the consent box on every page is the law — one word and it changes.
 
 ## v0 — today (folder nodes)
 

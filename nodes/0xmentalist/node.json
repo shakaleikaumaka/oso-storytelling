@@ -1,0 +1,38 @@
+{
+  "oso_node_spec": "0.1",
+  "node": "016",
+  "slug": "0xmentalist",
+  "name": "0xMentalist",
+  "emoji": "🎩",
+  "kind": "artist",
+  "ring": "mumbai-devcon8-2026",
+  "tagline": "Mentalism & close-up magic · web3 by day · a ten-minute trick every day of the week",
+  "headline": "The only act in the garden whose instrument is your own head",
+  "bio": "The only act in the garden whose instrument is your own head Mentalism & close-up magic · web3 by day · a ten-minute trick every day of the week. Devcon 8, Mumbai (3–6 Nov 2026): Nov 3–6 · 10 min daily · a trick.",
+  "links": [
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/0xmentalist"
+    },
+    {
+      "label": "X",
+      "url": "https://x.com/0xmentalist"
+    }
+  ],
+  "garden": {
+    "profile": "/garden/profiles/#0xmentalist",
+    "rider": "/garden/riders/0xmentalist.html",
+    "circle": "/garden/circle/?who=0xmentalist"
+  },
+  "devcon8": {
+    "set": "Nov 3–6 · 10 min daily · a trick",
+    "day": 3,
+    "dur": "10 min"
+  },
+  "songs": [],
+  "songs_note": "No chord charts until 0xMentalist blesses them, item by item.",
+  "media": [],
+  "license_default": "CC BY-SA 4.0 for node content — anything not listed here stays with the artist",
+  "source": "garden/circle/data/artists.json (the public Full Circle roster) · built by tools/devcon8-ring.py",
+  "updated": "2026-11-29"
+}

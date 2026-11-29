@@ -1,0 +1,44 @@
+{
+  "oso_node_spec": "0.1",
+  "node": "018",
+  "slug": "nidhi-harihar",
+  "name": "Nidhi Harihar — Songs of India",
+  "emoji": "🎤🪷",
+  "kind": "artist",
+  "ring": "mumbai-devcon8-2026",
+  "tagline": "Hindustani classical since the age of five · a 30-minute journey across India · born in Mumbai",
+  "headline": "Ten songs, ten languages, one country that refuses to be summarised",
+  "bio": "Ten songs, ten languages, one country that refuses to be summarised Hindustani classical since the age of five · a 30-minute journey across India · born in Mumbai. Devcon 8, Mumbai (3–6 Nov 2026): Nov 3 · 12:30p · 30 min.",
+  "links": [
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/nidiyia"
+    },
+    {
+      "label": "X",
+      "url": "https://x.com/NidhiHarihar"
+    },
+    {
+      "label": "Songs of India thread",
+      "url": "https://x.com/NidhiHarihar/status/2110363828064288940"
+    }
+  ],
+  "garden": {
+    "profile": "/garden/profiles/#nidhi-harihar",
+    "rider": "/garden/riders/nidhi-harihar.html",
+    "circle": "/garden/circle/?who=nidhi-harihar",
+    "photo": "/garden/circle/img/nidhi-harihar.jpg"
+  },
+  "devcon8": {
+    "set": "Nov 3 · 12:30p · 30 min",
+    "day": 3,
+    "time": "12:30p",
+    "dur": "30 min"
+  },
+  "songs": [],
+  "songs_note": "No chord charts until Nidhi Harihar blesses them, item by item.",
+  "media": [],
+  "license_default": "CC BY-SA 4.0 for node content — anything not listed here stays with the artist",
+  "source": "garden/circle/data/artists.json (the public Full Circle roster) · built by tools/devcon8-ring.py",
+  "updated": "2026-11-29"
+}

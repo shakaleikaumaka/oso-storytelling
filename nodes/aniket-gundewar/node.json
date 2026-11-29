@@ -1,0 +1,37 @@
+{
+  "oso_node_spec": "0.1",
+  "node": "019",
+  "slug": "aniket-gundewar",
+  "name": "Aniket Gundewar",
+  "emoji": "🎸🪘",
+  "kind": "artist",
+  "ring": "mumbai-devcon8-2026",
+  "tagline": "Indian classical on electric guitar · gayaki ang · jugalbandi with his tabla player Dhaivat",
+  "headline": "He released a raga about the Mumbai rains. Now he opens Devcon in Mumbai.",
+  "bio": "He released a raga about the Mumbai rains. Now he opens Devcon in Mumbai. Indian classical on electric guitar · gayaki ang · jugalbandi with his tabla player Dhaivat. Devcon 8, Mumbai (3–6 Nov 2026): Nov 3 · 1:10p · 60 min.",
+  "links": [
+    {
+      "label": "Linktree",
+      "url": "https://linktr.ee/aniketgofficial"
+    }
+  ],
+  "garden": {
+    "profile": "/garden/profiles/#aniket-gundewar",
+    "rider": "/garden/riders/aniket-gundewar.html",
+    "circle": "/garden/circle/?who=aniket-gundewar",
+    "photo": "/garden/circle/img/aniket-gundewar.jpg"
+  },
+  "devcon8": {
+    "set": "Nov 3 · 1:10p · 60 min",
+    "role": "opening ceremony",
+    "day": 3,
+    "time": "1:10p",
+    "dur": "60 min"
+  },
+  "songs": [],
+  "songs_note": "No chord charts until Aniket Gundewar blesses them, item by item.",
+  "media": [],
+  "license_default": "CC BY-SA 4.0 for node content — anything not listed here stays with the artist",
+  "source": "garden/circle/data/artists.json (the public Full Circle roster) · built by tools/devcon8-ring.py",
+  "updated": "2026-11-29"
+}

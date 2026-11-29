@@ -1,0 +1,41 @@
+{
+  "oso_node_spec": "0.1",
+  "node": "017",
+  "slug": "jaydeepdan-gadhavi",
+  "name": "Jaydeepdan Gadhavi",
+  "emoji": "🎤🥁",
+  "kind": "artist",
+  "ring": "mumbai-devcon8-2026",
+  "tagline": "Gujarati folk voice · steward of the Music Space · 30 minutes of living tradition",
+  "headline": "Raas-Garba, Dayro, Lagan Geet — the first voice in the room comes from Gujarat",
+  "bio": "Raas-Garba, Dayro, Lagan Geet — the first voice in the room comes from Gujarat Gujarati folk voice · steward of the Music Space · 30 minutes of living tradition. Devcon 8, Mumbai (3–6 Nov 2026): Nov 3 · 11:50a · 30 min.",
+  "links": [
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/jaydeepdan_gadhavi"
+    },
+    {
+      "label": "YouTube",
+      "url": "https://www.youtube.com/@jaydeepdangadhaviofficial"
+    }
+  ],
+  "garden": {
+    "profile": "/garden/profiles/#jaydeepdan-gadhavi",
+    "rider": "/garden/riders/jaydeepdan-gadhavi.html",
+    "circle": "/garden/circle/?who=jaydeepdan-gadhavi",
+    "photo": "/garden/circle/img/jaydeepdan-gadhavi.jpg"
+  },
+  "devcon8": {
+    "set": "Nov 3 · 11:50a · 30 min",
+    "role": "steward of the Music Space",
+    "day": 3,
+    "time": "11:50a",
+    "dur": "30 min"
+  },
+  "songs": [],
+  "songs_note": "No chord charts until Jaydeepdan Gadhavi blesses them, item by item.",
+  "media": [],
+  "license_default": "CC BY-SA 4.0 for node content — anything not listed here stays with the artist",
+  "source": "garden/circle/data/artists.json (the public Full Circle roster) · built by tools/devcon8-ring.py",
+  "updated": "2026-11-29"
+}

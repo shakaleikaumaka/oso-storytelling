@@ -1,0 +1,35 @@
+{
+  "oso_node_spec": "0.1",
+  "node": "034",
+  "slug": "ekant",
+  "name": "Ekant",
+  "emoji": "💿",
+  "kind": "artist",
+  "ring": "mumbai-devcon8-2026",
+  "tagline": "House × commercial × Bollywood × hip-hop · open format · 45 minutes of reading the room",
+  "headline": "\"26 | CA CFA | Your friendly neighborhood DJ\"",
+  "bio": "\"26 | CA CFA | Your friendly neighborhood DJ\" House × commercial × Bollywood × hip-hop · open format · 45 minutes of reading the room. Devcon 8, Mumbai (3–6 Nov 2026): Nov 5 · 4:00p–5:45p · 🤝 shared tag-team floor: all 9 DJs (Naman, mannuu, huzzhouse, Simulacra, itscharann, Ekant, DJ Chalk, Vedz, Dex).",
+  "links": [
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/ekantxmusic"
+    }
+  ],
+  "garden": {
+    "profile": "/garden/profiles/#ekant",
+    "rider": "/garden/riders/ekant.html",
+    "circle": "/garden/circle/?who=ekant"
+  },
+  "devcon8": {
+    "set": "Nov 5 · 4:00p–5:45p · 🤝 shared tag-team floor: all 9 DJs (Naman, mannuu, huzzhouse, Simulacra, itscharann, Ekant, DJ Chalk, Vedz, Dex)",
+    "day": "5",
+    "time": "4:00p",
+    "dur": "105 min"
+  },
+  "songs": [],
+  "songs_note": "No chord charts until Ekant blesses them, item by item.",
+  "media": [],
+  "license_default": "CC BY-SA 4.0 for node content — anything not listed here stays with the artist",
+  "source": "garden/circle/data/artists.json (the public Full Circle roster) · built by tools/devcon8-ring.py",
+  "updated": "2026-11-29"
+}

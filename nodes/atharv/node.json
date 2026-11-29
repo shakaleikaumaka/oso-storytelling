@@ -1,0 +1,27 @@
+{
+  "oso_node_spec": "0.1",
+  "node": "039",
+  "slug": "atharv",
+  "name": "Atharv",
+  "emoji": "🎤",
+  "kind": "artist",
+  "ring": "mumbai-devcon8-2026",
+  "tagline": "Bollywood × classical vocalist · ghazal in training · fifteen minutes, if he wants them",
+  "headline": "He told us exactly what he's here for: to lose the fear",
+  "bio": "He told us exactly what he's here for: to lose the fear Bollywood × classical vocalist · ghazal in training · fifteen minutes, if he wants them. Devcon 8, Mumbai (3–6 Nov 2026): the Open Source Orchestra open floor · the garden.",
+  "links": [],
+  "garden": {
+    "profile": "/garden/profiles/#atharv",
+    "rider": "/garden/riders/atharv.html",
+    "circle": "/garden/circle/?who=atharv"
+  },
+  "devcon8": {
+    "set": "the Open Source Orchestra open floor · the garden"
+  },
+  "songs": [],
+  "songs_note": "No chord charts until Atharv blesses them, item by item.",
+  "media": [],
+  "license_default": "CC BY-SA 4.0 for node content — anything not listed here stays with the artist",
+  "source": "garden/circle/data/artists.json (the public Full Circle roster) · built by tools/devcon8-ring.py",
+  "updated": "2026-11-29"
+}

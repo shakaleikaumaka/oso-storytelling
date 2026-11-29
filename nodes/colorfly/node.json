@@ -1,0 +1,34 @@
+{
+  "oso_node_spec": "0.1",
+  "node": "040",
+  "slug": "colorfly",
+  "name": "Colorfly",
+  "emoji": "💿",
+  "kind": "artist",
+  "ring": "mumbai-devcon8-2026",
+  "tagline": "Genre-fluid sets shaped by the room · IN05 Network · an open invitation, not a maybe",
+  "headline": "Dub, techno, psytrance, breakbeat, jungle — and the spaces in between",
+  "bio": "Dub, techno, psytrance, breakbeat, jungle — and the spaces in between Genre-fluid sets shaped by the room · IN05 Network · an open invitation, not a maybe. Devcon 8, Mumbai (3–6 Nov 2026): Colors Still Fly · in the garden circle · steward · not on the Devcon stage schedule this time.",
+  "links": [
+    {
+      "label": "SoundCloud",
+      "url": "https://soundcloud.com/colorflysounds"
+    }
+  ],
+  "garden": {
+    "profile": "/garden/profiles/#colorfly",
+    "rider": "/garden/riders/colorfly.html",
+    "circle": "/garden/circle/?who=colorfly",
+    "photo": "/garden/circle/img/colorfly.jpg"
+  },
+  "devcon8": {
+    "set": "Colors Still Fly · in the garden circle · steward · not on the Devcon stage schedule this time",
+    "day": "4"
+  },
+  "songs": [],
+  "songs_note": "No chord charts until Colorfly blesses them, item by item.",
+  "media": [],
+  "license_default": "CC BY-SA 4.0 for node content — anything not listed here stays with the artist",
+  "source": "garden/circle/data/artists.json (the public Full Circle roster) · built by tools/devcon8-ring.py",
+  "updated": "2026-11-29"
+}

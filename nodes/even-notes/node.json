@@ -1,0 +1,32 @@
+{
+  "oso_node_spec": "0.1",
+  "node": "041",
+  "slug": "even-notes",
+  "name": "Even Notes",
+  "emoji": "🎤",
+  "kind": "artist",
+  "ring": "mumbai-devcon8-2026",
+  "tagline": "Live vocals + guitar · popular songs, expressive delivery, a very fun room",
+  "headline": "\"Clear fog and my brain feels too much light if i sing\"",
+  "bio": "\"Clear fog and my brain feels too much light if i sing\" Live vocals + guitar · popular songs, expressive delivery, a very fun room. Devcon 8, Mumbai (3–6 Nov 2026): the Open Source Orchestra open floor · the garden.",
+  "links": [
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/evennotes.in/"
+    }
+  ],
+  "garden": {
+    "profile": "/garden/profiles/#even-notes",
+    "rider": "/garden/riders/even-notes.html",
+    "circle": "/garden/circle/?who=even-notes"
+  },
+  "devcon8": {
+    "set": "the Open Source Orchestra open floor · the garden"
+  },
+  "songs": [],
+  "songs_note": "No chord charts until Even Notes blesses them, item by item.",
+  "media": [],
+  "license_default": "CC BY-SA 4.0 for node content — anything not listed here stays with the artist",
+  "source": "garden/circle/data/artists.json (the public Full Circle roster) · built by tools/devcon8-ring.py",
+  "updated": "2026-11-29"
+}

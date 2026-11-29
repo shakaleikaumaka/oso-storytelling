@@ -1,0 +1,45 @@
+{
+  "oso_node_spec": "0.1",
+  "node": "027",
+  "slug": "sounya-sharma",
+  "name": "Sounya Sharma",
+  "emoji": "🎸🎤",
+  "kind": "artist",
+  "ring": "mumbai-devcon8-2026",
+  "tagline": "Original Hindi songwriting · voice & guitar · a steward holding the room three days running",
+  "headline": "Two words for what inspires her: emotions, and experience. Then ten songs explaining them.",
+  "bio": "Two words for what inspires her: emotions, and experience. Then ten songs explaining them. Original Hindi songwriting · voice & guitar · a steward holding the room three days running. Devcon 8, Mumbai (3–6 Nov 2026): Nov 5 · 1:00p · 30 min.",
+  "links": [
+    {
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/2VQBs1vyO2rCIKaMq5M5yV"
+    },
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/music_docsonyasharma"
+    },
+    {
+      "label": "YouTube",
+      "url": "https://www.youtube.com/channel/UCPhzpue73LDgLLFMiMJjLhQ"
+    }
+  ],
+  "garden": {
+    "profile": "/garden/profiles/#sounya-sharma",
+    "rider": "/garden/riders/sounya-sharma.html",
+    "circle": "/garden/circle/?who=sounya-sharma",
+    "photo": "/garden/circle/img/sounya-sharma.jpg"
+  },
+  "devcon8": {
+    "set": "Nov 5 · 1:00p · 30 min",
+    "role": "steward of the Music Space",
+    "day": 5,
+    "time": "1:00p",
+    "dur": "30 min"
+  },
+  "songs": [],
+  "songs_note": "No chord charts until Sounya Sharma blesses them, item by item.",
+  "media": [],
+  "license_default": "CC BY-SA 4.0 for node content — anything not listed here stays with the artist",
+  "source": "garden/circle/data/artists.json (the public Full Circle roster) · built by tools/devcon8-ring.py",
+  "updated": "2026-11-29"
+}

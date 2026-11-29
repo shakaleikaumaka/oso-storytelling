@@ -1,0 +1,32 @@
+{
+  "oso_node_spec": "0.1",
+  "node": "042",
+  "slug": "lazy-ninja",
+  "name": "Lazy Ninja",
+  "emoji": "🎤",
+  "kind": "artist",
+  "ring": "mumbai-devcon8-2026",
+  "tagline": "Rap / alt hip-hop · English and Hindi · a mic and his own backing",
+  "headline": "Rap music. Fifteen minutes. Ten songs already out, in two languages.",
+  "bio": "Rap music. Fifteen minutes. Ten songs already out, in two languages. Rap / alt hip-hop · English and Hindi · a mic and his own backing. Devcon 8, Mumbai (3–6 Nov 2026): the Open Source Orchestra open floor · the garden.",
+  "links": [
+    {
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/5Fu910bBMImzDRWvTBL9k9"
+    }
+  ],
+  "garden": {
+    "profile": "/garden/profiles/#lazy-ninja",
+    "rider": "/garden/riders/lazy-ninja.html",
+    "circle": "/garden/circle/?who=lazy-ninja"
+  },
+  "devcon8": {
+    "set": "the Open Source Orchestra open floor · the garden"
+  },
+  "songs": [],
+  "songs_note": "No chord charts until Lazy Ninja blesses them, item by item.",
+  "media": [],
+  "license_default": "CC BY-SA 4.0 for node content — anything not listed here stays with the artist",
+  "source": "garden/circle/data/artists.json (the public Full Circle roster) · built by tools/devcon8-ring.py",
+  "updated": "2026-11-29"
+}

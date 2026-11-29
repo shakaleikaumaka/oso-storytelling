@@ -1,0 +1,40 @@
+{
+  "oso_node_spec": "0.1",
+  "node": "031",
+  "slug": "huzzhouse",
+  "name": "huzzhouse",
+  "emoji": "💿",
+  "kind": "artist",
+  "ring": "mumbai-devcon8-2026",
+  "tagline": "House sundowners & techno afters · travels with his decks · grooves first",
+  "headline": "He started DJing at Devcon. Two Devcons later he is on our floor.",
+  "bio": "He started DJing at Devcon. Two Devcons later he is on our floor. House sundowners & techno afters · travels with his decks · grooves first. Devcon 8, Mumbai (3–6 Nov 2026): Nov 5 · 4:00p–5:45p · 🤝 shared tag-team floor: all 9 DJs (Naman, mannuu, huzzhouse, Simulacra, itscharann, Ekant, DJ Chalk, Vedz, Dex).",
+  "links": [
+    {
+      "label": "Mixcloud",
+      "url": "https://www.mixcloud.com/huzzhouse/"
+    },
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/huzzshouse/"
+    }
+  ],
+  "garden": {
+    "profile": "/garden/profiles/#huzzhouse",
+    "rider": "/garden/riders/huzzhouse.html",
+    "circle": "/garden/circle/?who=huzzhouse",
+    "photo": "/garden/circle/img/huzzhouse.jpg"
+  },
+  "devcon8": {
+    "set": "Nov 5 · 4:00p–5:45p · 🤝 shared tag-team floor: all 9 DJs (Naman, mannuu, huzzhouse, Simulacra, itscharann, Ekant, DJ Chalk, Vedz, Dex)",
+    "day": "5",
+    "time": "4:00p",
+    "dur": "105 min"
+  },
+  "songs": [],
+  "songs_note": "No chord charts until huzzhouse blesses them, item by item.",
+  "media": [],
+  "license_default": "CC BY-SA 4.0 for node content — anything not listed here stays with the artist",
+  "source": "garden/circle/data/artists.json (the public Full Circle roster) · built by tools/devcon8-ring.py",
+  "updated": "2026-11-29"
+}

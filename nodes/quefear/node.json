@@ -1,0 +1,48 @@
+{
+  "oso_node_spec": "0.1",
+  "node": "021",
+  "slug": "quefear",
+  "name": "Quefear",
+  "emoji": "🎛️",
+  "kind": "artist",
+  "ring": "mumbai-devcon8-2026",
+  "tagline": "Modular synths & amplified objects · electroacoustic improvisation · the first sound of Tuesday",
+  "headline": "Unstable sonic systems, material resonance, and water",
+  "bio": "Unstable sonic systems, material resonance, and water Modular synths & amplified objects · electroacoustic improvisation · the first sound of Tuesday. Devcon 8, Mumbai (3–6 Nov 2026): Nov 4 · 9:50a · 30 min.",
+  "links": [
+    {
+      "label": "Bandcamp",
+      "url": "https://quefear.bandcamp.com"
+    },
+    {
+      "label": "YouTube",
+      "url": "https://www.youtube.com/@quefear"
+    },
+    {
+      "label": "Spotify",
+      "url": "https://open.spotify.com/artist/6jy9SFsVnVsdQnRyqExiYA"
+    },
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/quefearrr/"
+    }
+  ],
+  "garden": {
+    "profile": "/garden/profiles/#quefear",
+    "rider": "/garden/riders/quefear.html",
+    "circle": "/garden/circle/?who=quefear",
+    "photo": "/garden/circle/img/quefear.jpg"
+  },
+  "devcon8": {
+    "set": "Nov 4 · 9:50a · 30 min",
+    "day": 4,
+    "time": "9:50a",
+    "dur": "30 min"
+  },
+  "songs": [],
+  "songs_note": "No chord charts until Quefear blesses them, item by item.",
+  "media": [],
+  "license_default": "CC BY-SA 4.0 for node content — anything not listed here stays with the artist",
+  "source": "garden/circle/data/artists.json (the public Full Circle roster) · built by tools/devcon8-ring.py",
+  "updated": "2026-11-29"
+}

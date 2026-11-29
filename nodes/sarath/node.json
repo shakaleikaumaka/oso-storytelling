@@ -1,0 +1,27 @@
+{
+  "oso_node_spec": "0.1",
+  "node": "047",
+  "slug": "sarath",
+  "name": "Sarath",
+  "emoji": "💿",
+  "kind": "artist",
+  "ring": "mumbai-devcon8-2026",
+  "tagline": "Melodic techno · live music too · blending whatever he's been listening to",
+  "headline": "A musician and a DJ from Bangalore, in that order",
+  "bio": "A musician and a DJ from Bangalore, in that order Melodic techno · live music too · blending whatever he's been listening to. Devcon 8, Mumbai (3–6 Nov 2026): the Open Source Orchestra open floor · the garden.",
+  "links": [],
+  "garden": {
+    "profile": "/garden/profiles/#sarath",
+    "rider": "/garden/riders/sarath.html",
+    "circle": "/garden/circle/?who=sarath"
+  },
+  "devcon8": {
+    "set": "the Open Source Orchestra open floor · the garden"
+  },
+  "songs": [],
+  "songs_note": "No chord charts until Sarath blesses them, item by item.",
+  "media": [],
+  "license_default": "CC BY-SA 4.0 for node content — anything not listed here stays with the artist",
+  "source": "garden/circle/data/artists.json (the public Full Circle roster) · built by tools/devcon8-ring.py",
+  "updated": "2026-11-29"
+}

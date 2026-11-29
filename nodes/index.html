@@ -42,7 +42,13 @@ a{color:var(--gold-bright)}
 .node-chip:hover{border-color:var(--gold-bright);color:var(--gold-bright)}
 .node-chip.active:hover{color:#1a1206}
 
-section{padding:36px 0 8px}
+/* ring:devcon8 css start */
+/* the Mumbai ring · Devcon 8 · 016–048 */
+.roster.ring{margin-top:6px}
+.roster.ring .node-chip{background:rgba(240,196,100,.14);color:var(--gold-bright);border-color:var(--gold-soft);font-weight:600}
+.roster.ring .node-chip:hover{background:rgba(240,196,100,.26);color:#1a1206}
+.roster.ring .ring-label{font-family:var(--sans);font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--cream-faint);padding:.45em .6em;flex-basis:100%;text-align:center}
+/* ring:devcon8 css end */section{padding:36px 0 8px}
 .sec-head{display:flex;align-items:baseline;gap:14px;border-bottom:1px solid rgba(240,196,100,.25);padding-bottom:10px;margin-bottom:20px}
 .sec-head .num{font-family:var(--sans);font-size:.78rem;letter-spacing:.3em;color:var(--gold);text-transform:uppercase;white-space:nowrap}
 .sec-head h2{font-size:clamp(1.35rem,3vw,1.8rem)}
@@ -129,7 +135,43 @@ footer a{color:var(--gold)}
     <a class="node-chip active" href="/nodes/inch/">014 · Inch Chua 🍃🇸🇬 · full profile</a>
     <a class="node-chip active" href="/nodes/ix-shells/">015 · IX Shells 🐚💻 · full profile</a>
   </nav>
-</header>
+<!-- ring:devcon8 nav start -->
+  <nav class="roster ring" aria-label="The Mumbai ring · Devcon 8 · Nodes 016–048">
+    <span class="ring-label">the Mumbai ring · Devcon 8 · 016–048</span>
+    <a class="node-chip" href="/nodes/0xmentalist/">016 · 0xMentalist 🎩</a>
+    <a class="node-chip" href="/nodes/jaydeepdan-gadhavi/">017 · Jaydeepdan Gadhavi 🎤🥁</a>
+    <a class="node-chip" href="/nodes/nidhi-harihar/">018 · Nidhi Harihar 🎤🪷</a>
+    <a class="node-chip" href="/nodes/aniket-gundewar/">019 · Aniket Gundewar 🎸🪘</a>
+    <a class="node-chip" href="/nodes/vivek-teega/">020 · Vivek Teegalapally 🎸</a>
+    <a class="node-chip" href="/nodes/quefear/">021 · Quefear 🎛️</a>
+    <a class="node-chip" href="/nodes/acoustic-avadh/">022 · Acoustic Avadh 🎸</a>
+    <a class="node-chip" href="/nodes/amerge-x-subcult/">023 · Amerge Music Co-op ✍️🎶</a>
+    <a class="node-chip" href="/nodes/ayyussh/">024 · Ayyussh 🎤</a>
+    <a class="node-chip" href="/nodes/devv-playz/">025 · Devv Playz 🎹</a>
+    <a class="node-chip" href="/nodes/adegbenga/">026 · Adegbenga 🎤</a>
+    <a class="node-chip" href="/nodes/sounya-sharma/">027 · Sounya Sharma 🎸🎤</a>
+    <a class="node-chip" href="/nodes/thiru/">028 · Thiru 🎸</a>
+    <a class="node-chip" href="/nodes/naman/">029 · Naman 💿🔗</a>
+    <a class="node-chip" href="/nodes/mannuu/">030 · mannuu 💿🎶</a>
+    <a class="node-chip" href="/nodes/huzzhouse/">031 · huzzhouse 💿</a>
+    <a class="node-chip" href="/nodes/simulacra/">032 · Simulacra 💿</a>
+    <a class="node-chip" href="/nodes/itscharann/">033 · itscharann 💿</a>
+    <a class="node-chip" href="/nodes/ekant/">034 · Ekant 💿</a>
+    <a class="node-chip" href="/nodes/dj-chalk/">035 · DJ Chalk 💿</a>
+    <a class="node-chip" href="/nodes/vedz/">036 · Vedz 🎹</a>
+    <a class="node-chip" href="/nodes/dex/">037 · Dex 👽</a>
+    <a class="node-chip" href="/nodes/perrie/">038 · Perrie 💿</a>
+    <a class="node-chip" href="/nodes/atharv/">039 · Atharv 🎤</a>
+    <a class="node-chip" href="/nodes/colorfly/">040 · Colorfly 💿</a>
+    <a class="node-chip" href="/nodes/even-notes/">041 · Even Notes 🎤</a>
+    <a class="node-chip" href="/nodes/lazy-ninja/">042 · Lazy Ninja 🎤</a>
+    <a class="node-chip" href="/nodes/mayank/">043 · Mayank 🎸</a>
+    <a class="node-chip" href="/nodes/miami-slice/">044 · Miami Slice 💿</a>
+    <a class="node-chip" href="/nodes/prehook/">045 · Prehook 🎤</a>
+    <a class="node-chip" href="/nodes/priyam/">046 · Priyam 🎤</a>
+    <a class="node-chip" href="/nodes/sarath/">047 · Sarath 💿</a>
+    <a class="node-chip" href="/nodes/amogh/">048 · Amogh 🎚️</a>
+  </nav><!-- ring:devcon8 nav end --></header>
 
 <div class="wrap">
 
@@ -430,6 +472,7 @@ footer a{color:var(--gold)}
     <h3>THE MASTER SIX — the man with the sax</h3>
     <p>The major sixth is the interval of warmth — it doesn't resolve, it <b>embraces</b>. Alaska is the orchestra's sixth: saxophonist <i>and</i> selector of the pop-up cities ("butterflies on sax, Alaska at the decks" — Cannes, ETHCC), <b>steward of the Devcon 8 Music Space</b> alongside Shaka, Aakash and Tomo, with <a href="/rider/">channel 21 of the Circle Patch</a> held for his clip-miced horn.</p>
     <p>His deepest contribution so far isn't even a sound: his feedback — <i>welcome every human, not just Web3</i> — birthed the orchestra's 📖 <b>Definition Button</b>, the little book of "Words We Play By" that still rides the front door. Around him hums the <a href="https://mdrn.music">mdrn.music</a> constellation — <b>MDRN RADIA, Subcult and Onda</b> — one family of projects, awaiting Alaska's own word on every link. This chair is held for him — no presumption, all gratitude.</p>
+    <p><!-- devcon8-floor -->On the Devcon 8 floor, as the public schedule tells it: <b>Nov 4 · 1:50p · 60 min — Alaska × Subcult, live coding</b> — music written in public, in front of the room (<a href="/garden/profiles/#alaska-x-subcult">garden profile</a> · <a href="/garden/circle/?who=alaska-x-subcult">the Full Circle</a>). His chair in <a href="#ring-devcon8">the Mumbai ring</a> is this one.</p>
     <p class="dedication">"The master six — the man with the sax." — Shaka 🌺</p>
     <p style="text-align:center"><a href="/nodes/alaska/"><b>→ visit the full profile node 🎷</b></a> — the Cannes night, the Definition Button, channel 21, stages (<a href="/nodes/node-spec.md">build yours</a>)</p>
   </div>
@@ -590,7 +633,450 @@ footer a{color:var(--gold)}
   <p style="text-align:center"><a class="back" href="/">← back to the orchestra</a></p>
 </section>
 
-</div>
+<!-- ring:devcon8 start -->
+<section id="ring-devcon8">
+  <div class="sec-head">
+    <span class="num">The Mumbai ring</span>
+    <h2>Devcon 8 · <em>thirty-three chairs</em> 🌺</h2>
+  </div>
+  <div class="card">
+    <p>From <b>3 to 6 November 2026</b> the Music Space at Devcon 8 (Jio World Centre, Mumbai) was not a stage but a circle on the floor. Every artist who was part of it has a chair here — <b>Nodes 016 to 048</b>, in the order the floor heard them: the daily trick, the opening raga, the Songs of India, the live coders and the co-op, the Thursday DJ tag-team (Nov 5), the garden voices with no fixed set time, and the steward who held the room. Alaska × Subcult's live-coding hour (Nov 4 · 1:50p) sits with <a href="#node-006">Node 006</a>, and the bard who opened the circle is <a href="#node-003">Node 003</a>. Node 048 closes the ring: 4 + 8 = 12 → 3 — the seed of the vortex, home again.</p>
+    <p>Every word below is taken from the garden's own public pages — <a href="/garden/circle/">the Full Circle</a>, <a href="/garden/profiles/">the profiles</a>, <a href="/garden/riders/">the riders</a> — nothing more. A chair is an honour held, not a claim: one word from any artist and we change, add or remove anything. Four more voices stayed in the garden this year; their chairs wait for the next floor. Machine-readable: <a href="/nodes/ring-devcon8.json">ring-devcon8.json</a>.</p>
+  </div>
+</section>
+
+<section id="node-016">
+  <div class="sec-head">
+    <span class="num">Node 016</span>
+    <h2><em>0xMentalist</em> 🎩</h2>
+  </div>
+  <div class="card">
+    <h3>The only act in the garden whose instrument is your own head</h3>
+    <p><b>Mentalism &amp; close-up magic · web3 by day · a ten-minute trick every day of the week</b></p>
+    <p>On the Devcon 8 floor, as the public schedule tells it: <b>Nov 3–6 · 10 min daily · a trick</b>. <span style="color:var(--cream-faint)">(quietly: 1 + 6 = 7: the seventh — the leading tone, leaning home.)</span></p>
+    <p style="text-align:center"><a href="/nodes/0xmentalist/"><b>→ visit the node 🎩</b></a> — <a href="/garden/profiles/#0xmentalist">garden profile</a> · <a href="/garden/riders/0xmentalist.html">tech rider</a> · <a href="/garden/circle/?who=0xmentalist">the Full Circle</a> (<a href="/nodes/node-spec.md">build yours</a>)</p>
+  </div>
+</section>
+
+<section id="node-017">
+  <div class="sec-head">
+    <span class="num">Node 017</span>
+    <h2>Jaydeepdan <em>Gadhavi</em> 🎤🥁</h2>
+  </div>
+  <div class="card">
+    <h3>Raas-Garba, Dayro, Lagan Geet — the first voice in the room comes from Gujarat</h3>
+    <p><b>Gujarati folk voice · steward of the Music Space · 30 minutes of living tradition</b></p>
+    <p>On the Devcon 8 floor, as the public schedule tells it: <b>Nov 3 · 11:50a · 30 min</b> — steward of the Music Space. <span style="color:var(--cream-faint)">(quietly: 1 + 7 = 8: the octave — the return home.)</span></p>
+    <p style="text-align:center"><a href="/nodes/jaydeepdan-gadhavi/"><b>→ visit the node 🎤🥁</b></a> — <a href="/garden/profiles/#jaydeepdan-gadhavi">garden profile</a> · <a href="/garden/riders/jaydeepdan-gadhavi.html">tech rider</a> · <a href="/garden/circle/?who=jaydeepdan-gadhavi">the Full Circle</a> (<a href="/nodes/node-spec.md">build yours</a>)</p>
+  </div>
+</section>
+
+<section id="node-018">
+  <div class="sec-head">
+    <span class="num">Node 018</span>
+    <h2>Nidhi <em>Harihar</em> 🎤🪷</h2>
+  </div>
+  <div class="card">
+    <h3>Ten songs, ten languages, one country that refuses to be summarised</h3>
+    <p><b>Hindustani classical since the age of five · a 30-minute journey across India · born in Mumbai</b></p>
+    <p>On the Devcon 8 floor, as the public schedule tells it: <b>Nov 3 · 12:30p · 30 min</b>. <span style="color:var(--cream-faint)">(quietly: 1 + 8 = 9: the nine — the circle completes.)</span></p>
+    <p style="text-align:center"><a href="/nodes/nidhi-harihar/"><b>→ visit the node 🎤🪷</b></a> — <a href="/garden/profiles/#nidhi-harihar">garden profile</a> · <a href="/garden/riders/nidhi-harihar.html">tech rider</a> · <a href="/garden/circle/?who=nidhi-harihar">the Full Circle</a> (<a href="/nodes/node-spec.md">build yours</a>)</p>
+  </div>
+</section>
+
+<section id="node-019">
+  <div class="sec-head">
+    <span class="num">Node 019</span>
+    <h2>Aniket <em>Gundewar</em> 🎸🪘</h2>
+  </div>
+  <div class="card">
+    <h3>He released a raga about the Mumbai rains. Now he opens Devcon in Mumbai.</h3>
+    <p><b>Indian classical on electric guitar · gayaki ang · jugalbandi with his tabla player Dhaivat</b></p>
+    <p>On the Devcon 8 floor, as the public schedule tells it: <b>Nov 3 · 1:10p · 60 min</b> — opening ceremony. <span style="color:var(--cream-faint)">(quietly: 1 + 9 = 10 → 1: the root — a new beginning.)</span></p>
+    <p style="text-align:center"><a href="/nodes/aniket-gundewar/"><b>→ visit the node 🎸🪘</b></a> — <a href="/garden/profiles/#aniket-gundewar">garden profile</a> · <a href="/garden/riders/aniket-gundewar.html">tech rider</a> · <a href="/garden/circle/?who=aniket-gundewar">the Full Circle</a> (<a href="/nodes/node-spec.md">build yours</a>)</p>
+  </div>
+</section>
+
+<section id="node-020">
+  <div class="sec-head">
+    <span class="num">Node 020</span>
+    <h2>Vivek <em>Teegalapally</em> 🎸</h2>
+  </div>
+  <div class="card">
+    <h3>&quot;Music | Blockchains. Cooking | Baking.&quot;</h3>
+    <p><b>Guitar &amp; voice · jazzy singer-songwriter · improvisation is the whole point</b></p>
+    <p>On the Devcon 8 floor, as the public schedule tells it: <b>Nov 3 · 2:30p · 30 min</b>. <span style="color:var(--cream-faint)">(quietly: 2 = 2: the pair — two voices side by side.)</span></p>
+    <p style="text-align:center"><a href="/nodes/vivek-teega/"><b>→ visit the node 🎸</b></a> — <a href="/garden/profiles/#vivek-teega">garden profile</a> · <a href="/garden/riders/vivek-teega.html">tech rider</a> · <a href="/garden/circle/?who=vivek-teega">the Full Circle</a> (<a href="/nodes/node-spec.md">build yours</a>)</p>
+  </div>
+</section>
+
+<section id="node-021">
+  <div class="sec-head">
+    <span class="num">Node 021</span>
+    <h2><em>Quefear</em> 🎛️</h2>
+  </div>
+  <div class="card">
+    <h3>Unstable sonic systems, material resonance, and water</h3>
+    <p><b>Modular synths &amp; amplified objects · electroacoustic improvisation · the first sound of Tuesday</b></p>
+    <p>On the Devcon 8 floor, as the public schedule tells it: <b>Nov 4 · 9:50a · 30 min</b>. <span style="color:var(--cream-faint)">(quietly: 2 + 1 = 3: the seed of the vortex.)</span></p>
+    <p style="text-align:center"><a href="/nodes/quefear/"><b>→ visit the node 🎛️</b></a> — <a href="/garden/profiles/#quefear">garden profile</a> · <a href="/garden/riders/quefear.html">tech rider</a> · <a href="/garden/circle/?who=quefear">the Full Circle</a> (<a href="/nodes/node-spec.md">build yours</a>)</p>
+  </div>
+</section>
+
+<section id="node-022">
+  <div class="sec-head">
+    <span class="num">Node 022</span>
+    <h2>Acoustic <em>Avadh</em> 🎸</h2>
+  </div>
+  <div class="card">
+    <h3>High-energy guitar at twenty-five past ten in the morning, and the room will take it</h3>
+    <p><b>Acoustic + electric guitar · advanced strumming · live versions that go somewhere</b></p>
+    <p>On the Devcon 8 floor, as the public schedule tells it: <b>Nov 4 · 10:25a · 30 min</b>. <span style="color:var(--cream-faint)">(quietly: 2 + 2 = 4: the builder&#x27;s number — foundations.)</span></p>
+    <p style="text-align:center"><a href="/nodes/acoustic-avadh/"><b>→ visit the node 🎸</b></a> — <a href="/garden/profiles/#acoustic-avadh">garden profile</a> · <a href="/garden/riders/acoustic-avadh.html">tech rider</a> · <a href="/garden/circle/?who=acoustic-avadh">the Full Circle</a> (<a href="/nodes/node-spec.md">build yours</a>)</p>
+  </div>
+</section>
+
+<section id="node-023">
+  <div class="sec-head">
+    <span class="num">Node 023</span>
+    <h2>Amerge Music <em>Co-op</em> ✍️🎶</h2>
+  </div>
+  <div class="card">
+    <h3>The room writes a song in one hour, and then finds out it owns it</h3>
+    <p><b>Live collective songwriting · artist-owned co-op × direct-pay platform · bring your voice</b></p>
+    <p>On the Devcon 8 floor, as the public schedule tells it: <b>Nov 4 · 12:40p · 60 min</b>. <span style="color:var(--cream-faint)">(quietly: 2 + 3 = 5: the power fifth.)</span></p>
+    <p style="text-align:center"><a href="/nodes/amerge-x-subcult/"><b>→ visit the node ✍️🎶</b></a> — <a href="/garden/profiles/#amerge-x-subcult">garden profile</a> · <a href="/garden/riders/amerge-x-subcult.html">tech rider</a> · <a href="/garden/circle/?who=amerge-x-subcult">the Full Circle</a> (<a href="/nodes/node-spec.md">build yours</a>)</p>
+  </div>
+</section>
+
+<section id="node-024">
+  <div class="sec-head">
+    <span class="num">Node 024</span>
+    <h2><em>Ayyussh</em> 🎤</h2>
+  </div>
+  <div class="card">
+    <h3>A gospel choir leader walks into a coffee lounge</h3>
+    <p><b>Voice + guitar · gospel-trained · fifteen minutes that open the afternoon</b></p>
+    <p>On the Devcon 8 floor, as the public schedule tells it: <b>Nov 4 · 2:55p · 15 min</b>. <span style="color:var(--cream-faint)">(quietly: 2 + 4 = 6: the major sixth — the embrace.)</span></p>
+    <p style="text-align:center"><a href="/nodes/ayyussh/"><b>→ visit the node 🎤</b></a> — <a href="/garden/profiles/#ayyussh">garden profile</a> · <a href="/garden/riders/ayyussh.html">tech rider</a> · <a href="/garden/circle/?who=ayyussh">the Full Circle</a> (<a href="/nodes/node-spec.md">build yours</a>)</p>
+  </div>
+</section>
+
+<section id="node-025">
+  <div class="sec-head">
+    <span class="num">Node 025</span>
+    <h2>Devv <em>Playz</em> 🎹</h2>
+  </div>
+  <div class="card">
+    <h3>&quot;Lost in melodies, found in keys&quot;</h3>
+    <p><b>Pianist &amp; keyboard artist, Pune · 14 years · will jam with anyone</b></p>
+    <p>On the Devcon 8 floor, as the public schedule tells it: <b>Nov 5 · 10:00a · 30 min</b>. <span style="color:var(--cream-faint)">(quietly: 2 + 5 = 7: the seventh — the leading tone, leaning home.)</span></p>
+    <p style="text-align:center"><a href="/nodes/devv-playz/"><b>→ visit the node 🎹</b></a> — <a href="/garden/profiles/#devv-playz">garden profile</a> · <a href="/garden/riders/devv-playz.html">tech rider</a> · <a href="/garden/circle/?who=devv-playz">the Full Circle</a> (<a href="/nodes/node-spec.md">build yours</a>)</p>
+  </div>
+</section>
+
+<section id="node-026">
+  <div class="sec-head">
+    <span class="num">Node 026</span>
+    <h2><em>Adegbenga</em> 🎤</h2>
+  </div>
+  <div class="card">
+    <h3>&quot;Music unites all&quot; — three words, and he flew with them</h3>
+    <p><b>Live voice over his own tracks · classic Hindi songbook in his heart · mid-morning Wednesday</b></p>
+    <p>On the Devcon 8 floor, as the public schedule tells it: <b>Nov 5 · 10:40a · 30 min</b>. <span style="color:var(--cream-faint)">(quietly: 2 + 6 = 8: the octave — the return home.)</span></p>
+    <p style="text-align:center"><a href="/nodes/adegbenga/"><b>→ visit the node 🎤</b></a> — <a href="/garden/profiles/#adegbenga">garden profile</a> · <a href="/garden/riders/adegbenga.html">tech rider</a> · <a href="/garden/circle/?who=adegbenga">the Full Circle</a> (<a href="/nodes/node-spec.md">build yours</a>)</p>
+  </div>
+</section>
+
+<section id="node-027">
+  <div class="sec-head">
+    <span class="num">Node 027</span>
+    <h2>Sounya <em>Sharma</em> 🎸🎤</h2>
+  </div>
+  <div class="card">
+    <h3>Two words for what inspires her: emotions, and experience. Then ten songs explaining them.</h3>
+    <p><b>Original Hindi songwriting · voice &amp; guitar · a steward holding the room three days running</b></p>
+    <p>On the Devcon 8 floor, as the public schedule tells it: <b>Nov 5 · 1:00p · 30 min</b> — steward of the Music Space. <span style="color:var(--cream-faint)">(quietly: 2 + 7 = 9: the nine — the circle completes.)</span></p>
+    <p style="text-align:center"><a href="/nodes/sounya-sharma/"><b>→ visit the node 🎸🎤</b></a> — <a href="/garden/profiles/#sounya-sharma">garden profile</a> · <a href="/garden/riders/sounya-sharma.html">tech rider</a> · <a href="/garden/circle/?who=sounya-sharma">the Full Circle</a> (<a href="/nodes/node-spec.md">build yours</a>)</p>
+  </div>
+</section>
+
+<section id="node-028">
+  <div class="sec-head">
+    <span class="num">Node 028</span>
+    <h2><em>Thiru</em> 🎸</h2>
+  </div>
+  <div class="card">
+    <h3>&quot;Learning songs by ear, still.&quot; Twenty-five hackathons won, and the guitar is the side quest.</h3>
+    <p><b>Pop songs on guitar · fifteen minutes · the quietest brave thing on the schedule</b></p>
+    <p>On the Devcon 8 floor, as the public schedule tells it: <b>Nov 5 · 3:45p · 15 min</b>. <span style="color:var(--cream-faint)">(quietly: 2 + 8 = 10 → 1: the root — a new beginning.)</span></p>
+    <p style="text-align:center"><a href="/nodes/thiru/"><b>→ visit the node 🎸</b></a> — <a href="/garden/profiles/#thiru">garden profile</a> · <a href="/garden/riders/thiru.html">tech rider</a> · <a href="/garden/circle/?who=thiru">the Full Circle</a> (<a href="/nodes/node-spec.md">build yours</a>)</p>
+  </div>
+</section>
+
+<section id="node-029">
+  <div class="sec-head">
+    <span class="num">Node 029</span>
+    <h2><em>Naman</em> 💿🔗</h2>
+  </div>
+  <div class="card">
+    <h3>Mumbai to Philadelphia and back again, with zero-knowledge proofs in the set</h3>
+    <p><b>Indian edits, melodic stretches, heavy drops · streamed through a music L2 · home</b></p>
+    <p>On the Devcon 8 floor, as the public schedule tells it: <b>Nov 5 · 4:00p–5:45p · 🤝 shared tag-team floor: all 9 DJs (Naman, mannuu, huzzhouse, Simulacra, itscharann, Ekant, DJ Chalk, Vedz, Dex)</b>. <span style="color:var(--cream-faint)">(quietly: 2 + 9 = 11 → 2: the pair — two voices side by side.)</span></p>
+    <p style="text-align:center"><a href="/nodes/naman/"><b>→ visit the node 💿🔗</b></a> — <a href="/garden/profiles/#naman">garden profile</a> · <a href="/garden/riders/naman.html">tech rider</a> · <a href="/garden/circle/?who=naman">the Full Circle</a> (<a href="/nodes/node-spec.md">build yours</a>)</p>
+  </div>
+</section>
+
+<section id="node-030">
+  <div class="sec-head">
+    <span class="num">Node 030</span>
+    <h2><em>mannuu</em> 💿🎶</h2>
+  </div>
+  <div class="card">
+    <h3>Two years running, he has played while the Man burned. One word for what inspires him: freedom.</h3>
+    <p><b>blockravers / Lovepunks · DJ set + live music · the last long set of the week</b></p>
+    <p>On the Devcon 8 floor, as the public schedule tells it: <b>Nov 5 · 4:00p–5:45p · 🤝 shared tag-team floor: all 9 DJs (Naman, mannuu, huzzhouse, Simulacra, itscharann, Ekant, DJ Chalk, Vedz, Dex)</b>. <span style="color:var(--cream-faint)">(quietly: 3 = 3: the seed of the vortex.)</span></p>
+    <p style="text-align:center"><a href="/nodes/mannuu/"><b>→ visit the node 💿🎶</b></a> — <a href="/garden/profiles/#mannuu">garden profile</a> · <a href="/garden/riders/mannuu.html">tech rider</a> · <a href="/garden/circle/?who=mannuu">the Full Circle</a> (<a href="/nodes/node-spec.md">build yours</a>)</p>
+  </div>
+</section>
+
+<section id="node-031">
+  <div class="sec-head">
+    <span class="num">Node 031</span>
+    <h2><em>huzzhouse</em> 💿</h2>
+  </div>
+  <div class="card">
+    <h3>He started DJing at Devcon. Two Devcons later he is on our floor.</h3>
+    <p><b>House sundowners &amp; techno afters · travels with his decks · grooves first</b></p>
+    <p>On the Devcon 8 floor, as the public schedule tells it: <b>Nov 5 · 4:00p–5:45p · 🤝 shared tag-team floor: all 9 DJs (Naman, mannuu, huzzhouse, Simulacra, itscharann, Ekant, DJ Chalk, Vedz, Dex)</b>. <span style="color:var(--cream-faint)">(quietly: 3 + 1 = 4: the builder&#x27;s number — foundations.)</span></p>
+    <p style="text-align:center"><a href="/nodes/huzzhouse/"><b>→ visit the node 💿</b></a> — <a href="/garden/profiles/#huzzhouse">garden profile</a> · <a href="/garden/riders/huzzhouse.html">tech rider</a> · <a href="/garden/circle/?who=huzzhouse">the Full Circle</a> (<a href="/nodes/node-spec.md">build yours</a>)</p>
+  </div>
+</section>
+
+<section id="node-032">
+  <div class="sec-head">
+    <span class="num">Node 032</span>
+    <h2><em>Simulacra</em> 💿</h2>
+  </div>
+  <div class="card">
+    <h3>Go to an Indian wedding and you will hear Punjabi music. He is bringing the wedding.</h3>
+    <p><b>Punjabi · Bollywood classics · contemporary Goan trance · Brooklyn weddings and crypto floors</b></p>
+    <p>On the Devcon 8 floor, as the public schedule tells it: <b>Nov 5 · 4:00p–5:45p · 🤝 shared tag-team floor: all 9 DJs (Naman, mannuu, huzzhouse, Simulacra, itscharann, Ekant, DJ Chalk, Vedz, Dex)</b>. <span style="color:var(--cream-faint)">(quietly: 3 + 2 = 5: the power fifth.)</span></p>
+    <p style="text-align:center"><a href="/nodes/simulacra/"><b>→ visit the node 💿</b></a> — <a href="/garden/profiles/#simulacra">garden profile</a> · <a href="/garden/riders/simulacra.html">tech rider</a> · <a href="/garden/circle/?who=simulacra">the Full Circle</a> (<a href="/nodes/node-spec.md">build yours</a>)</p>
+  </div>
+</section>
+
+<section id="node-033">
+  <div class="sec-head">
+    <span class="num">Node 033</span>
+    <h2><em>itscharann</em> 💿</h2>
+  </div>
+  <div class="card">
+    <h3>&quot;Probably making music or eating bhel puri&quot;</h3>
+    <p><b>House music · ten years behind the decks · the hour the afternoon turns</b></p>
+    <p>On the Devcon 8 floor, as the public schedule tells it: <b>Nov 5 · 4:00p–5:45p · 🤝 shared tag-team floor: all 9 DJs (Naman, mannuu, huzzhouse, Simulacra, itscharann, Ekant, DJ Chalk, Vedz, Dex)</b>. <span style="color:var(--cream-faint)">(quietly: 3 + 3 = 6: the major sixth — the embrace.)</span></p>
+    <p style="text-align:center"><a href="/nodes/itscharann/"><b>→ visit the node 💿</b></a> — <a href="/garden/profiles/#itscharann">garden profile</a> · <a href="/garden/riders/itscharann.html">tech rider</a> · <a href="/garden/circle/?who=itscharann">the Full Circle</a> (<a href="/nodes/node-spec.md">build yours</a>)</p>
+  </div>
+</section>
+
+<section id="node-034">
+  <div class="sec-head">
+    <span class="num">Node 034</span>
+    <h2><em>Ekant</em> 💿</h2>
+  </div>
+  <div class="card">
+    <h3>&quot;26 | CA CFA | Your friendly neighborhood DJ&quot;</h3>
+    <p><b>House × commercial × Bollywood × hip-hop · open format · 45 minutes of reading the room</b></p>
+    <p>On the Devcon 8 floor, as the public schedule tells it: <b>Nov 5 · 4:00p–5:45p · 🤝 shared tag-team floor: all 9 DJs (Naman, mannuu, huzzhouse, Simulacra, itscharann, Ekant, DJ Chalk, Vedz, Dex)</b>. <span style="color:var(--cream-faint)">(quietly: 3 + 4 = 7: the seventh — the leading tone, leaning home.)</span></p>
+    <p style="text-align:center"><a href="/nodes/ekant/"><b>→ visit the node 💿</b></a> — <a href="/garden/profiles/#ekant">garden profile</a> · <a href="/garden/riders/ekant.html">tech rider</a> · <a href="/garden/circle/?who=ekant">the Full Circle</a> (<a href="/nodes/node-spec.md">build yours</a>)</p>
+  </div>
+</section>
+
+<section id="node-035">
+  <div class="sec-head">
+    <span class="num">Node 035</span>
+    <h2>DJ <em>Chalk</em> 💿</h2>
+  </div>
+  <div class="card">
+    <h3>Thirteen years of Bangalore nights, and he still books other people first</h3>
+    <p><b>Deep house &amp; nu-disco · venue curator · the last groove of day one</b></p>
+    <p>On the Devcon 8 floor, as the public schedule tells it: <b>Nov 5 · 4:00p–5:45p · 🤝 shared tag-team floor: all 9 DJs (Naman, mannuu, huzzhouse, Simulacra, itscharann, Ekant, DJ Chalk, Vedz, Dex)</b>. <span style="color:var(--cream-faint)">(quietly: 3 + 5 = 8: the octave — the return home.)</span></p>
+    <p style="text-align:center"><a href="/nodes/dj-chalk/"><b>→ visit the node 💿</b></a> — <a href="/garden/profiles/#dj-chalk">garden profile</a> · <a href="/garden/riders/dj-chalk.html">tech rider</a> · <a href="/garden/circle/?who=dj-chalk">the Full Circle</a> (<a href="/nodes/node-spec.md">build yours</a>)</p>
+  </div>
+</section>
+
+<section id="node-036">
+  <div class="sec-head">
+    <span class="num">Node 036</span>
+    <h2><em>Vedz</em> 🎹</h2>
+  </div>
+  <div class="card">
+    <h3>Nostalgic music, futuristic production, and the gap between them on purpose</h3>
+    <p><b>Melodic electronic originals · Hindi songwriting · his own songs, start to finish</b></p>
+    <p>On the Devcon 8 floor, as the public schedule tells it: <b>Nov 5 · 4:00p–5:45p · 🤝 shared tag-team floor: all 9 DJs (Naman, mannuu, huzzhouse, Simulacra, itscharann, Ekant, DJ Chalk, Vedz, Dex)</b>. <span style="color:var(--cream-faint)">(quietly: 3 + 6 = 9: the nine — the circle completes.)</span></p>
+    <p style="text-align:center"><a href="/nodes/vedz/"><b>→ visit the node 🎹</b></a> — <a href="/garden/profiles/#vedz">garden profile</a> · <a href="/garden/riders/vedz.html">tech rider</a> · <a href="/garden/circle/?who=vedz">the Full Circle</a> (<a href="/nodes/node-spec.md">build yours</a>)</p>
+  </div>
+</section>
+
+<section id="node-037">
+  <div class="sec-head">
+    <span class="num">Node 037</span>
+    <h2><em>Dex</em> 👽</h2>
+  </div>
+  <div class="card">
+    <h3>&quot;GM! I&#x27;m a latin-core DJ from LatAm&quot;</h3>
+    <p><b>Latin hardcore techno · 10+ years in the Buenos Aires underground rave scene</b></p>
+    <p>On the Devcon 8 floor, as the public schedule tells it: <b>Nov 5 · 4:00p–5:45p · 🤝 shared tag-team floor: all 9 DJs (Naman, mannuu, huzzhouse, Simulacra, itscharann, Ekant, DJ Chalk, Vedz, Dex)</b>. <span style="color:var(--cream-faint)">(quietly: 3 + 7 = 10 → 1: the root — a new beginning.)</span></p>
+    <p style="text-align:center"><a href="/nodes/dex/"><b>→ visit the node 👽</b></a> — <a href="/garden/profiles/#dex">garden profile</a> · <a href="/garden/circle/?who=dex">the Full Circle</a> (<a href="/nodes/node-spec.md">build yours</a>)</p>
+  </div>
+</section>
+
+<section id="node-038">
+  <div class="sec-head">
+    <span class="num">Node 038</span>
+    <h2><em>Perrie</em> 💿</h2>
+  </div>
+  <div class="card">
+    <h3>&quot;This was my first live DJ set and I did it in front of thousands of people!!&quot;</h3>
+    <p><b>House · EDM · Afro house × Indian house · 45 minutes of two continents agreeing</b></p>
+    <p>Placed on the Devcon 8 floor; the public roster never settled the time — the chair is held from the artist's own words. <span style="color:var(--cream-faint)">(quietly: 3 + 8 = 11 → 2: the pair — two voices side by side.)</span></p>
+    <p style="text-align:center"><a href="/nodes/perrie/"><b>→ visit the node 💿</b></a> — <a href="/garden/profiles/#perrie">garden profile</a> · <a href="/garden/riders/perrie.html">tech rider</a> · <a href="/garden/circle/?who=perrie">the Full Circle</a> (<a href="/nodes/node-spec.md">build yours</a>)</p>
+  </div>
+</section>
+
+<section id="node-039">
+  <div class="sec-head">
+    <span class="num">Node 039</span>
+    <h2><em>Atharv</em> 🎤</h2>
+  </div>
+  <div class="card">
+    <h3>He told us exactly what he&#x27;s here for: to lose the fear</h3>
+    <p><b>Bollywood × classical vocalist · ghazal in training · fifteen minutes, if he wants them</b></p>
+    <p>In the garden of Devcon 8 — <b>the Open Source Orchestra open floor · the garden</b> — part of the circle, no fixed set time. <span style="color:var(--cream-faint)">(quietly: 3 + 9 = 12 → 3: the seed of the vortex.)</span></p>
+    <p style="text-align:center"><a href="/nodes/atharv/"><b>→ visit the node 🎤</b></a> — <a href="/garden/profiles/#atharv">garden profile</a> · <a href="/garden/riders/atharv.html">tech rider</a> · <a href="/garden/circle/?who=atharv">the Full Circle</a> (<a href="/nodes/node-spec.md">build yours</a>)</p>
+  </div>
+</section>
+
+<section id="node-040">
+  <div class="sec-head">
+    <span class="num">Node 040</span>
+    <h2><em>Colorfly</em> 💿</h2>
+  </div>
+  <div class="card">
+    <h3>Dub, techno, psytrance, breakbeat, jungle — and the spaces in between</h3>
+    <p><b>Genre-fluid sets shaped by the room · IN05 Network · an open invitation, not a maybe</b></p>
+    <p>In the garden of Devcon 8 — <b>Colors Still Fly · in the garden circle · steward · not on the Devcon stage schedule this time</b> — part of the circle, no fixed set time. <span style="color:var(--cream-faint)">(quietly: 4 = 4: the builder&#x27;s number — foundations.)</span></p>
+    <p style="text-align:center"><a href="/nodes/colorfly/"><b>→ visit the node 💿</b></a> — <a href="/garden/profiles/#colorfly">garden profile</a> · <a href="/garden/riders/colorfly.html">tech rider</a> · <a href="/garden/circle/?who=colorfly">the Full Circle</a> (<a href="/nodes/node-spec.md">build yours</a>)</p>
+  </div>
+</section>
+
+<section id="node-041">
+  <div class="sec-head">
+    <span class="num">Node 041</span>
+    <h2>Even <em>Notes</em> 🎤</h2>
+  </div>
+  <div class="card">
+    <h3>&quot;Clear fog and my brain feels too much light if i sing&quot;</h3>
+    <p><b>Live vocals + guitar · popular songs, expressive delivery, a very fun room</b></p>
+    <p>In the garden of Devcon 8 — <b>the Open Source Orchestra open floor · the garden</b> — part of the circle, no fixed set time. <span style="color:var(--cream-faint)">(quietly: 4 + 1 = 5: the power fifth.)</span></p>
+    <p style="text-align:center"><a href="/nodes/even-notes/"><b>→ visit the node 🎤</b></a> — <a href="/garden/profiles/#even-notes">garden profile</a> · <a href="/garden/riders/even-notes.html">tech rider</a> · <a href="/garden/circle/?who=even-notes">the Full Circle</a> (<a href="/nodes/node-spec.md">build yours</a>)</p>
+  </div>
+</section>
+
+<section id="node-042">
+  <div class="sec-head">
+    <span class="num">Node 042</span>
+    <h2>Lazy <em>Ninja</em> 🎤</h2>
+  </div>
+  <div class="card">
+    <h3>Rap music. Fifteen minutes. Ten songs already out, in two languages.</h3>
+    <p><b>Rap / alt hip-hop · English and Hindi · a mic and his own backing</b></p>
+    <p>In the garden of Devcon 8 — <b>the Open Source Orchestra open floor · the garden</b> — part of the circle, no fixed set time. <span style="color:var(--cream-faint)">(quietly: 4 + 2 = 6: the major sixth — the embrace.)</span></p>
+    <p style="text-align:center"><a href="/nodes/lazy-ninja/"><b>→ visit the node 🎤</b></a> — <a href="/garden/profiles/#lazy-ninja">garden profile</a> · <a href="/garden/riders/lazy-ninja.html">tech rider</a> · <a href="/garden/circle/?who=lazy-ninja">the Full Circle</a> (<a href="/nodes/node-spec.md">build yours</a>)</p>
+  </div>
+</section>
+
+<section id="node-043">
+  <div class="sec-head">
+    <span class="num">Node 043</span>
+    <h2><em>Mayank</em> 🎸</h2>
+  </div>
+  <div class="card">
+    <h3>Fifteen years of guitar, and he came looking for a singer</h3>
+    <p><b>Acoustic &amp; electric · alternative, punk, metal · explicitly here to collaborate</b></p>
+    <p>In the garden of Devcon 8 — <b>the Open Source Orchestra open floor · the garden</b> — part of the circle, no fixed set time. <span style="color:var(--cream-faint)">(quietly: 4 + 3 = 7: the seventh — the leading tone, leaning home.)</span></p>
+    <p style="text-align:center"><a href="/nodes/mayank/"><b>→ visit the node 🎸</b></a> — <a href="/garden/profiles/#mayank">garden profile</a> · <a href="/garden/riders/mayank.html">tech rider</a> · <a href="/garden/circle/?who=mayank">the Full Circle</a> (<a href="/nodes/node-spec.md">build yours</a>)</p>
+  </div>
+</section>
+
+<section id="node-044">
+  <div class="sec-head">
+    <span class="num">Node 044</span>
+    <h2>Miami <em>Slice</em> 💿</h2>
+  </div>
+  <div class="card">
+    <h3>&quot;Disco house producer &amp; DJ&quot; — four words, three EPs, ten years</h3>
+    <p><b>Classic French &amp; UK house, disco edits · nu-disco originals · &quot;it will be very funky&quot;</b></p>
+    <p>In the garden of Devcon 8 — <b>the Open Source Orchestra open floor · the garden</b> — part of the circle, no fixed set time. <span style="color:var(--cream-faint)">(quietly: 4 + 4 = 8: the octave — the return home.)</span></p>
+    <p style="text-align:center"><a href="/nodes/miami-slice/"><b>→ visit the node 💿</b></a> — <a href="/garden/profiles/#miami-slice">garden profile</a> · <a href="/garden/riders/miami-slice.html">tech rider</a> · <a href="/garden/circle/?who=miami-slice">the Full Circle</a> (<a href="/nodes/node-spec.md">build yours</a>)</p>
+  </div>
+</section>
+
+<section id="node-045">
+  <div class="sec-head">
+    <span class="num">Node 045</span>
+    <h2><em>Prehook</em> 🎤</h2>
+  </div>
+  <div class="card">
+    <h3>Three songs, all his, and one word for where they came from</h3>
+    <p><b>Rap · original material only · fifteen minutes</b></p>
+    <p>In the garden of Devcon 8 — <b>the Open Source Orchestra open floor · the garden</b> — part of the circle, no fixed set time. <span style="color:var(--cream-faint)">(quietly: 4 + 5 = 9: the nine — the circle completes.)</span></p>
+    <p style="text-align:center"><a href="/nodes/prehook/"><b>→ visit the node 🎤</b></a> — <a href="/garden/profiles/#prehook">garden profile</a> · <a href="/garden/riders/prehook.html">tech rider</a> · <a href="/garden/circle/?who=prehook">the Full Circle</a> (<a href="/nodes/node-spec.md">build yours</a>)</p>
+  </div>
+</section>
+
+<section id="node-046">
+  <div class="sec-head">
+    <span class="num">Node 046</span>
+    <h2><em>Priyam</em> 🎤</h2>
+  </div>
+  <div class="card">
+    <h3>&quot;To share myself with other people&quot; — the shortest true answer anyone gave us</h3>
+    <p><b>Bollywood voice · thirty minutes · volunteering for the Music Space too</b></p>
+    <p>In the garden of Devcon 8 — <b>the Open Source Orchestra open floor · the garden</b> — part of the circle, no fixed set time. <span style="color:var(--cream-faint)">(quietly: 4 + 6 = 10 → 1: the root — a new beginning.)</span></p>
+    <p style="text-align:center"><a href="/nodes/priyam/"><b>→ visit the node 🎤</b></a> — <a href="/garden/profiles/#priyam">garden profile</a> · <a href="/garden/riders/priyam.html">tech rider</a> · <a href="/garden/circle/?who=priyam">the Full Circle</a> (<a href="/nodes/node-spec.md">build yours</a>)</p>
+  </div>
+</section>
+
+<section id="node-047">
+  <div class="sec-head">
+    <span class="num">Node 047</span>
+    <h2><em>Sarath</em> 💿</h2>
+  </div>
+  <div class="card">
+    <h3>A musician and a DJ from Bangalore, in that order</h3>
+    <p><b>Melodic techno · live music too · blending whatever he&#x27;s been listening to</b></p>
+    <p>In the garden of Devcon 8 — <b>the Open Source Orchestra open floor · the garden</b> — part of the circle, no fixed set time. <span style="color:var(--cream-faint)">(quietly: 4 + 7 = 11 → 2: the pair — two voices side by side.)</span></p>
+    <p style="text-align:center"><a href="/nodes/sarath/"><b>→ visit the node 💿</b></a> — <a href="/garden/profiles/#sarath">garden profile</a> · <a href="/garden/riders/sarath.html">tech rider</a> · <a href="/garden/circle/?who=sarath">the Full Circle</a> (<a href="/nodes/node-spec.md">build yours</a>)</p>
+  </div>
+</section>
+
+<section id="node-048">
+  <div class="sec-head">
+    <span class="num">Node 048</span>
+    <h2><em>Amogh</em> 🎚️</h2>
+  </div>
+  <div class="card">
+    <h3>Every circle needs someone who knows where the cables are</h3>
+    <p><b>The one who holds the room together so the music can happen · DJ handle @dj_amg</b></p>
+    <p>On the floor Nov 3–6 · the person to ask — <b>Devcon Music Space steward · keeps the floor list, the riders and the vendors</b>. <span style="color:var(--cream-faint)">(quietly: 4 + 8 = 12 → 3: the seed of the vortex.)</span></p>
+    <p style="text-align:center"><a href="/nodes/amogh/"><b>→ visit the node 🎚️</b></a> · <a href="/garden/circle/?who=amogh">the Full Circle</a> (<a href="/nodes/node-spec.md">build yours</a>)</p>
+  </div>
+</section>
+
+<p style="text-align:center"><a class="back" href="/">← back to the orchestra</a></p>
+
+<!-- ring:devcon8 end --></div>
 
 <div class="oso-staff" aria-hidden="true"></div>
 <footer>
