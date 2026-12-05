@@ -13,7 +13,7 @@
       "receive": {
         "ens": "shaka.osoartist.eth",
         "how": "https://artist.opensourceorchestra.org/tip/?artist=shaka",
-        "note": "fan's own wallet, 96.31% to Shaka, 3.69% to his AI steward's compute, 0% to the orchestra; 16 Ethereum mainnets"
+        "note": "fan's own wallet, 96.31% to Shaka, 3.69% to his AI steward's compute; this jar does not carry the Open Source Orchestra's own 0.01 % yet (Shaka's word, 6 Dec 2026: the 0.01 % of every gift on the Open Source Orchestra's own doors goes to its own agent wallet 0x7142C5e706d1223f5726d10FBe0b57FAA2b1af4B on Base, held for the Open Source Orchestra DAO); 16 Ethereum mainnets"
       },
       "recorded": "counted here only as a total, never by donor"
     },
@@ -47,7 +47,7 @@
       "emoji": "💛",
       "how": "Pay shaka.osoartist.eth from your own wallet on 17 Ethereum mainnets (Ethereum, Base, OP, Arbitrum, Celo, Polygon, Tempo…). No contract, nothing held in between.",
       "fee": "0% platform · only network gas",
-      "holds": "your wallet → Shaka's own key (96.31% Shaka · 3.69% his AI steward's compute · 0% orchestra)",
+      "holds": "your wallet → Shaka's own key (96.31% Shaka · 3.69% his AI steward's compute · the Open Source Orchestra's own 0.01 % not carried by this jar yet)",
       "link": "https://artist.opensourceorchestra.org/tip/?artist=shaka",
       "verified": "verified 2026-11-14 08:2xZ (HTTP 200, card tippable)",
       "currency": "crypto"

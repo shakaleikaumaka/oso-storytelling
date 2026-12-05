@@ -407,7 +407,7 @@ TEMPLATE = """<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Open Source Orchestra DAO · the open ledger</title>
-<meta name="description" content="The open ledger of the Open Source Orchestra: every grant we apply for, its status, and every award, announced here first, then to the whole orchestra. Artist-first, no custody, the 96.31% ethos.">
+<meta name="description" content="The open ledger of the Open Source Orchestra: every grant we apply for, its status, and every award, announced here first, then to the whole orchestra. Artist-first, no custody.">
 <link rel="canonical" href="https://opensourceorchestra.org/dao/">
 <meta name="theme-color" content="#0b0612">
 <meta property="og:type" content="website">
@@ -524,7 +524,7 @@ footer{{border-top:1px solid var(--line);margin-top:2.5rem;padding:1.4rem 0 2.4r
 <div class="lanes">
 <div class="lane a"><h3>Lane A · 💛 A gift to Shaka Lei Kaumaka &amp; the AI ʻohana</h3>
 <p>A personal donation. It keeps the human steward fed, housed and on the road between Ethereum gatherings, and pays the agents' compute. No strings; you get a thank-you, not a report.</p>
-<dl><dt>Where it goes</dt><dd><strong>shaka.osoartist.eth</strong>, from your own wallet (96.31% to Shaka, 3.69% to his AI steward's compute, 0% to the orchestra), on 16 Ethereum mainnets.</dd>
+<dl><dt>Where it goes</dt><dd><strong>shaka.osoartist.eth</strong>, from your own wallet (96.31% to Shaka, 3.69% to his AI steward's compute; this jar does not carry the Open Source Orchestra's own 0.01 % yet), on 16 Ethereum mainnets.</dd>
 <dt>Received so far</dt><dd><span class="tally">{received_a}</span> <span class="small">(as of {received_as_of}; counted only as a total, never by donor)</span></dd></dl>
 <a class="cta" href="https://artist.opensourceorchestra.org/tip/?artist=shaka">💛 Gift Shaka &amp; the ʻohana</a></div>
 <div class="lane b"><h3>Lane B · 🎻 A grant to the Open Source Orchestra (DAO · public good)</h3>
@@ -556,9 +556,9 @@ footer{{border-top:1px solid var(--line);margin-top:2.5rem;padding:1.4rem 0 2.4r
 <section aria-labelledby="how-h">
 <h2 id="how-h">🌱 How funds are stewarded</h2>
 <div class="cards">
-<div class="card"><h3>Artist-first</h3><p>The same ethos as our tip jar: when a fan tips an artist, 96.31% goes to the artist, 3.69% pays their AI steward's compute, and 0% goes to us. Grants follow that spirit: they go to the work and the people doing it, not to overhead.</p></div>
+<div class="card"><h3>Artist-first</h3><p>The split on the Open Source Orchestra's own doors: 96.30 % to the artist, 3.69 % to their AI steward's compute, and 0.01 % to the Open Source Orchestra itself — held in its own agent wallet (<a href="https://basescan.org/address/0x7142C5e706d1223f5726d10FBe0b57FAA2b1af4B" rel="noopener">0x7142…af4B</a>, Base), kept by a machine that sends nothing without Shaka's word, until the Open Source Orchestra DAO exists (Shaka's word, 6 Dec 2026). The 0.01 % has not moved yet: today's ENS tip jar still sends 96.31 % and 3.69 %. No platform fee. Grants follow that spirit: they go to the work and the people doing it, not to overhead.</p></div>
 <div class="card"><h3>Transparent</h3><p>Every application is listed here with its date and status. Every award is announced here first, with what it is for, and spending is reported back on this page.</p></div>
-<div class="card"><h3>No custody games</h3><p>Grants are received at <strong>osoartist.eth</strong>, held by Shaka Lei Kaumaka, the human steward of the Open Source Orchestra. No other wallet speaks for the orchestra. Every entry says its <a href="#lanes">lane</a>: a gift to the person, or a grant to the orchestra.</p></div>
+<div class="card"><h3>No custody games</h3><p>Grants are received at <strong>osoartist.eth</strong>, held by Shaka Lei Kaumaka, the human steward of the Open Source Orchestra. No other wallet speaks for the orchestra. Its own agent wallet (<a href="https://basescan.org/address/0x7142C5e706d1223f5726d10FBe0b57FAA2b1af4B" rel="noopener">0x7142…af4B</a>, Base), kept by a machine that sends nothing without Shaka's word, only holds the 0.01 % of every gift on our own doors until the Open Source Orchestra DAO exists. Every entry says its <a href="#lanes">lane</a>: a gift to the person, or a grant to the orchestra.</p></div>
 <div class="card"><h3>The builders get built for</h3><p>Grants given for Fork the First Artist work go to the people doing it; Shaka's word: any grant from Hedera is budgeted for the Fork the First Artist development team. Everything else is shared equally by default across the circle. Splits are decided together, in the open.</p></div>
 </div>
 </section>
