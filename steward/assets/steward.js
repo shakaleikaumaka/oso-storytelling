@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) 2026 Shaka Lei Kaumaka & the Open Source Orchestra ʻohana
-// steward.js — the two /steward doors: (1) mount the living family into [data-ohana-family] (the wallet friends of
-// packages/wallet-friends, copied beside this file under friends/; the `family` lane had no report when this was built,
-// so its hook is the same and the friends are what it shows), (2) the split slider (arithmetic on the page, no request),
+// steward.js — the two /steward doors: (1) mount the living family into [data-ohana-family] (packages/ohana-family — every member
+// of the ʻohana, the wallet friends among them, copied beside this file under family/; friends/ stays as the older copy of the
+// wallet friends alone), (2) the split slider (arithmetic on the page, no request),
 // (3) computed counts (law L17: never a typed number). No rAF, no fetch beyond this folder, nothing before a tap but the page's own files (law L10).
 // Paths resolve from import.meta.url, so the module works under /steward/ and /steward/support/ alike.
 const SPLIT = { a: 0.963, s: 0.0369, n: 0.0001 }; // the canon split of the kit's Reserve — docs/WHY.md "The same split for everyone"
@@ -24,38 +24,17 @@ function slider() {
 }
 
 async function family() {
+  // THE SWAP (library-family lane, 5 Dec 2026): the whole ʻohana family — packages/ohana-family, copied beside this file under family/ — mounts itself into
+  // [data-ohana-family] (data-pages names this door); one classic script, zero requests of its own. The count is computed from the registry (L17).
   const host = document.querySelector('[data-ohana-family]');
   if (!host) return;
-  try {
-    const [{ mountFriend }, manifest] = await Promise.all([
-      import(new URL('./friends/src/friends.mjs', import.meta.url).href),
-      fetch(new URL('./friends/friends.json', import.meta.url)).then((r) => { if (!r.ok) throw new Error('friends.json ' + r.status); return r.json(); }),
-    ]);
-    const ids = Object.keys(manifest.friends);
-    const ul = document.createElement('ul');
-    ul.className = 'family';
-    for (const id of ids) {
-      const f = manifest.friends[id];
-      const li = document.createElement('li');
-      li.className = 'friend';
-      const art = document.createElement('div');
-      art.className = 'art';
-      li.appendChild(art);
-      const name = document.createElement('b'); name.textContent = `${f.emoji} ${f.name}`;
-      const kind = document.createElement('span'); kind.className = 'kind'; kind.textContent = f.kind;
-      const forw = document.createElement('span'); forw.className = 'for';
-      forw.textContent = f.inspiredBy ? `a friend for ${f.inspiredBy}` : (id === manifest.teacher ? 'a friend for people without a wallet yet' : 'a friend for any wallet we have not met yet');
-      const mach = document.createElement('span'); mach.className = 'mach'; mach.textContent = manifest.machine;
-      li.append(name, kind, forw, mach);
-      ul.appendChild(li);
-      try { mountFriend(art, id, { size: 'auto', manifest, decorative: true }); } catch (e) { art.textContent = f.emoji; }
-    }
-    host.replaceChildren(ul);
-    document.querySelectorAll('[data-count="friends"]').forEach((el) => { el.textContent = String(ids.length); });
-    host.setAttribute('data-ohana-family', 'wallet-friends:' + ids.length);
-  } catch (e) {
-    host.textContent = 'The family could not be drawn here (' + String(e && e.message || e).slice(0, 80) + '). The friends live in packages/wallet-friends of the kit.';
-  }
+  if (!host.dataset.pages) host.dataset.pages = 'steward';
+  const css = document.createElement('link'); css.rel = 'stylesheet'; css.href = new URL('./family/family.css', import.meta.url).href; document.head.appendChild(css);
+  const s = document.createElement('script'); s.src = new URL('./family/family.js', import.meta.url).href; s.defer = true;
+  s.onload = () => { const F = globalThis.OhanaFamily; if (!F) return; const n = F.select(host.dataset.pages).length;  // the mount itself: F.mount(host, { pages: 'steward' }) — family.js did it on load
+    document.querySelectorAll('[data-count="friends"]').forEach((el) => { el.textContent = String(n); }); host.setAttribute('data-ohana-family', 'ohana-family:' + n); };
+  s.onerror = () => { host.textContent = 'The family could not be drawn here. It lives in packages/ohana-family of the kit.'; };
+  document.head.appendChild(s);
 }
 
 slider();
