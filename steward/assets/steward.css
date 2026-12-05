@@ -18,7 +18,8 @@
   /* names the vibes box leans on */ --gold: var(--mango); --warn: var(--mango); --ok: var(--leaf);
 }
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; background: var(--bg); }
+html { background: var(--bg); }
+html:focus-within { scroll-behavior: smooth; } /* lane steward-3: smooth for a tap on an in-page link (focus is inside the page), instant on arrival from another page — /steward/#seat from support took ~1.5 s of smooth scroll over 20 000 px in Chromium */
 body { margin: 0; background: linear-gradient(180deg, var(--bg) 0%, var(--bg2) 60%, var(--bg) 100%); color: var(--ink); font: 18px/1.55 var(--body); -webkit-text-size-adjust: 100%; }
 main { max-width: 1040px; margin: 0 auto; padding: 0 16px 160px; }
 h1, h2, h3 { font-family: var(--display); line-height: 1.08; margin: 0 0 .4em; letter-spacing: -.015em; font-weight: 800; }
@@ -226,6 +227,8 @@ footer .door b { display: block; color: var(--ink); }
 .badge--proven { background: #DCFCE7; color: #166534; }
 .badge--built { background: #DCFCE7; color: #166534; }
 .badge--designed { background: #FEF3C7; color: #92400E; }
+.scene .cap { top: 10px; bottom: auto; max-width: 55%; } /* lane steward-3: the caption sits over the sun (a drawing), never over the drawn words "memory · encrypted" (bottom-left) or the ledger (right) at any phone width — law L9 */
+.badge--standin { background: #E0F2FE; color: #075985; white-space: normal; max-width: 100%; border-radius: 12px; } .rt .badge { max-width: 100%; } .rt li > * { min-width: 0; } /* lane steward-3: "built · tested against a stand-in / a mock" — its own colour, never the green of proven */
 .badge--idea { background: #EDE9FE; color: #5B21B6; }
 .steps .badge { margin-left: 6px; }
 .hosted { border-top: 6px solid var(--mango); }

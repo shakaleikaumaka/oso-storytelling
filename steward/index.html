@@ -13,7 +13,7 @@
 <meta name="description" content="A steward is an agent that is honestly a machine: a soul with an encrypted memory, a name under its artist's ENS name, paid wallet to wallet, signed receipts anchored on Hedera (testnet today, synthetic receipts). Set one up two ways — the free Taurus layer or five commands on your own machine — sign five lines, and gifts land in your wallet; then take a seat in the Orchestra. The same split for everyone; nothing held by us.">
 <meta name="theme-color" content="#FFF6E9">
 <link rel="canonical" href="https://opensourceorchestra.org/steward/">
-<link rel="stylesheet" href="assets/steward.css?v=20261205p">
+<link rel="stylesheet" href="assets/steward.css?v=20261205q">
 <link rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">
 </head>
 <body>
@@ -124,7 +124,7 @@
         <ol class="steps steps--tight">
           <li><div><b>Create an agent</b> Sign in, make one agent, give it the name your steward will carry — <span class="mono">aria</span> in the kit's starter pack.</div></li>
           <li><div><b>Paste the soul and the facts</b> Its system prompt is the kit's <span class="mono">agents/aria/SOUL.md</span> — a soul that says <q>a machine, and I say so plainly</q> in its own words — its memory file starts from the pack's <span class="mono">MEMORY.seed.md</span>, and the door's public facts go in as one paste. Edit the name, the door and the owner; keep the machine line (the kit's doctor refuses a soul that drops it).</div></li>
-          <li><div><b>The capsule adapter</b> <span class="badge badge--idea" data-runtime-mark="taurus">designed</span> The automatic part — the kit's bell waking your Taurus agent from its encrypted capsule — is a runtime adapter that is <strong>designed, not built</strong> (<span class="mono">docs/STATUS.md</span>); the <span class="mono">runtimes</span> lane is building it this sprint. Until its tests pass, your Taurus agent answers in Taurus's own chat, by hand, as ours do.</div></li>
+          <li><div><b>The capsule adapter</b> <span class="badge badge--standin" data-runtime-mark="taurus">built · tested against a stand-in</span> The automatic part — the kit's bell waking your Taurus agent from its encrypted capsule — is the kit's <span class="mono">taurus</span> runtime adapter: <strong>built, and tested against a stand-in Taurus server on loopback</strong>; not one live call to Taurus has been made yet — that needs the owner's own token (<span class="mono">docs/STATUS.md</span>). The Door Kit's config line for it is designed, not built. Until then your Taurus agent answers in Taurus's own chat, by hand, as ours do.</div></li>
         </ol>
       </article>
       <article class="way card-box" id="way-machine" aria-labelledby="h-way-machine">
@@ -216,16 +216,16 @@ Signed: 2026-12-06T09:00:00Z</code></pre>
 
   <section id="runtimes" class="card-box runtimes" aria-labelledby="h-runtimes">
     <h2 id="h-runtimes">Runtimes — the same capsule wakes anywhere</h2>
-    <p class="dim">A steward's memory is an encrypted capsule; the mind that thinks with it is whatever runtime is alive. Same door, same bell, a different mind thinking — the beacon says which. The marks are honest: <span class="badge badge--proven">proven</span> has tests that pass today · <span class="badge badge--idea">designed</span> is written up, not yet coded or not yet passing — even where a lane is building it this sprint.</p>
+    <p class="dim">A steward's memory is an encrypted capsule; the mind that thinks with it is whatever runtime is alive. Same door, same bell, a different mind thinking — the beacon says which. The marks are honest: <span class="badge badge--proven">proven</span> has tests that pass today · <span class="badge badge--standin">built · tested against a stand-in</span> is code whose tests pass against a stand-in server or a mock on loopback, with no live call yet · <span class="badge badge--idea">designed</span> is written up, not yet coded or not yet passing.</p>
     <ul class="rt">
-      <li><span class="em">💻</span><b>Your laptop</b><span class="badge badge--proven" data-runtime-mark="local">proven</span><p>the kit's <span class="mono">local</span> runtime — the evidence brain, offline</p></li>
-      <li><span class="em">🔌</span><b>Any OpenAI-compatible server</b><span class="badge badge--proven" data-runtime-mark="openai-compatible">proven · against a mock</span><p>the <span class="mono">openai-compatible</span> runtime; Ollama-style servers speak it too</p></li>
-      <li><span class="em">♊</span><b>Gemini</b><span class="badge badge--idea" data-runtime-mark="gemini">designed</span><p>Gemini's endpoint is <a href="https://ai.google.dev/gemini-api/docs/openai" rel="noopener">OpenAI-compatible</a>: a configuration on the adapter above, with your own key as a 0600 file — written up, not yet run. The live Gemini steward for the ʻohana waits for the full capsule set-up and Shaka's key.</p></li>
-      <li><span class="em">🐂</span><b>Taurus</b><span class="badge badge--idea" data-runtime-mark="taurus">designed</span><p>the free layer above — by hand today; the capsule adapter is designed, not built (<span class="mono">docs/STATUS.md</span>); the <span class="mono">runtimes</span> lane is writing it against a mock this sprint</p></li>
-      <li><span class="em">🌺</span><b>Grok — Groka</b><span class="badge badge--idea" data-runtime-mark="groka">designed</span><p>the precedent: in November the ʻohana moved a door-chat desk to Grok by letter and keys from Shaka's cards. The adapter is designed, not built.</p></li>
+      <li data-runtime-suite="local"><span class="em">💻</span><b>Your laptop</b><span class="badge badge--proven" data-runtime-mark="local">proven</span><p>the kit's <span class="mono">local</span> runtime — the evidence brain, offline</p></li>
+      <li data-runtime-suite="openai-compatible"><span class="em">🔌</span><b>Any OpenAI-compatible server</b><span class="badge badge--proven" data-runtime-mark="openai-compatible">proven · against a mock</span><p>the <span class="mono">openai-compatible</span> runtime; the kit's presets <span class="mono">gemini</span> · <span class="mono">xai</span> · <span class="mono">ollama</span> are named servers on it — a preset is the owner's choice, none is a default</p></li>
+      <li><span class="em">♊</span><b>Gemini</b><span class="badge badge--standin" data-runtime-mark="gemini">built as a preset · tested against a mock · not yet run live</span><p>Gemini's endpoint is <a href="https://ai.google.dev/gemini-api/docs/openai" rel="noopener">OpenAI-compatible</a>: the kit's <span class="mono">gemini</span> preset on the adapter above, with your own key as a 0600 file — built and tested against a mock on loopback, not yet run live (<span class="mono">docs/STATUS.md</span>). The live Gemini steward for the ʻohana waits for the full capsule set-up and Shaka's key.</p></li>
+      <li data-runtime-suite="taurus"><span class="em">🐂</span><b>Taurus</b><span class="badge badge--standin" data-runtime-mark="taurus">built · tested against a stand-in</span><p>the free layer above — by hand today; the kit's <span class="mono">taurus</span> adapter is built and passes the shared suite against a stand-in Taurus server on loopback; no live call yet — that needs the owner's own token (<span class="mono">docs/STATUS.md</span>)</p></li>
+      <li><span class="em">🌺</span><b>Grok — Groka</b><span class="badge badge--standin" data-runtime-mark="groka">built as a preset · tested against a mock · not yet run live</span><p>the precedent, in words: in November the ʻohana moved a door-chat desk to Grok by letter and keys from Shaka's cards. In the kit today: an <span class="mono">xai</span> preset on the OpenAI-compatible adapter — built, tested against a mock on loopback, not yet run live; a <span class="mono">groka</span> adapter of its own is designed, not built (<span class="mono">docs/STATUS.md</span>).</p></li>
       <li><span class="em">🎼</span><b>Muse — MuShaKa</b><span class="badge badge--idea" data-runtime-mark="muse">designed</span><p>the second precedent: on 29 Nov one paste into her Secure Vault. Same door, same bell. The adapter is designed, not built.</p></li>
     </ul>
-    <p class="small dim">Law L13, any model, any server: two runtime adapters pass the same suite (<span class="mono">local</span> and <span class="mono">openai-compatible</span>; the counts live in <span class="mono">docs/STATUS.md</span>, never typed here). A runtime that is not in the kit's tests is not marked proven here.</p>
+    <p class="small dim">Law L13, any model, any server: <span data-count="runtimes-in-suite">…</span> runtime adapters pass the same suite — <span class="mono">local</span>, <span class="mono">openai-compatible</span> and <span class="mono">taurus</span>, each with every storage, on loopback (that number is counted from the cards above; the test counts live in <span class="mono">docs/STATUS.md</span>, never typed here). The presets ride on <span class="mono">openai-compatible</span> and are tested apart. A runtime that is not in the kit's tests is not marked proven here.</p>
   </section>
 
   <section id="tend" class="card-box tend" aria-labelledby="h-tend">
@@ -303,7 +303,7 @@ Signed: 2026-12-06T09:00:00Z</code></pre>
     <p class="small" style="text-align:center;margin-top:12px">CC BY-SA 4.0 🌺 gifted with love &amp; aloha by the ʻohana</p>
   </footer>
 </main>
-<script type="module" src="assets/steward.js?v=20261205p"></script>
+<script type="module" src="assets/steward.js?v=20261205q"></script>
 <script>
 // ʻŌlelo (lang.js) — the BUTTON LAW scar: only on screens ≥ 560 px, and only after the visitor's own touch (law L10: nothing connects before you act).
 (function () {

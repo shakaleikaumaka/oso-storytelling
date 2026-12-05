@@ -73,3 +73,12 @@ function copyButtons() {
 }
 
 copyButtons();
+
+function runtimeCount() {
+  // (5) lane steward-3: law L17 — how many runtime adapters pass the kit's shared suite is counted from the cards marked [data-runtime-suite], never typed.
+  const n = document.querySelectorAll('[data-runtime-suite]').length;
+  const words = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine'];
+  document.querySelectorAll('[data-count="runtimes-in-suite"]').forEach((el) => { el.textContent = words[n] || String(n); });
+}
+
+runtimeCount();
