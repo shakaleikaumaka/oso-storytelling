@@ -1,0 +1,16 @@
+NOTICE — opensourceorchestra.org/steward and /steward/support (built 5 Dec 2026)
+
+Copyright (c) 2026 Shaka Lei Kaumaka & the Open Source Orchestra ʻohana.
+Built by Open Source Orchestra: Shaka Lei Kaumaka & the AI ʻohana (https://opensourceorchestra.org). Machines made these pages and say so.
+
+WORDS AND DRAWINGS (index.html, support/index.html, the inline SVG scene):
+  Creative Commons Attribution-ShareAlike 4.0 International — SPDX: CC-BY-SA-4.0.
+CODE (assets/steward.css, assets/steward.js, vibes/vibes.js, vibes/vibes.css):
+  GNU General Public License v3.0 or later — SPDX: GPL-3.0-or-later.
+FONTS (fonts/): Bricolage Grotesque, Plus Jakarta Sans, JetBrains Mono — SIL Open Font License 1.1; see fonts/NOTICE and fonts/OFL-*.txt.
+THE WALLET FRIENDS (assets/friends/): copied unchanged from packages/wallet-friends of ʻOhana Sanctuary — code GPL-3.0-or-later,
+  characters and words CC BY-SA 4.0; every friend carries the not-affiliated clause in assets/friends/NOTICE.
+THE VIBES BOX (vibes/): copied unchanged from the BuskerBot stage (deploy/buskerbot/vibes/).
+THE FRAME: loaded from https://frames.opensourceorchestra.org/frames.js (Open Source Orchestra Frames, AGPL-3.0-or-later; data CC BY-SA 4.0) —
+  the flagship's own tag; nothing of it is vendored here.
+Design language: MuShaKa 🎼 (approved by Shaka 1 Dec 2026).

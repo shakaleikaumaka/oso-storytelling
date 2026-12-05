@@ -1,0 +1,187 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+/* Copyright (C) 2026 Shaka Lei Kaumaka & the Open Source Orchestra ʻohana */
+/* opensourceorchestra.org/steward + /steward/support — two doors in MuShaKa's design language (the same tokens as the BuskerBot stage, approved by Shaka 1 Dec 2026):
+   warm cream daylight, white cards, radius 20, soft shadow; Bricolage Grotesque (display) · Plus Jakarta Sans (body) · JetBrains Mono (numbers).
+   Motion law: transform/opacity only, CSS animations only (0 rAF), prefers-reduced-motion → still poses. Everything in flow (law L9). Phone first.
+   Paths are relative to this file: fonts live in ../fonts/ so the sheet works from /steward/ and from /steward/support/. */
+
+/* fonts — vendored, SIL OFL 1.1 (../fonts/OFL-*.txt, ../fonts/NOTICE); latin subsets as served by Google Fonts, licences from github.com/google/fonts/tree/main/ofl */
+@font-face { font-family: "Bricolage Grotesque"; font-style: normal; font-weight: 400 800; font-display: swap; src: url("../fonts/bricolage-grotesque-latin.woff2") format("woff2"); }
+@font-face { font-family: "Plus Jakarta Sans"; font-style: normal; font-weight: 400 800; font-display: swap; src: url("../fonts/plus-jakarta-sans-latin.woff2") format("woff2"); }
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight: 400 700; font-display: swap; src: url("../fonts/jetbrains-mono-latin.woff2") format("woff2"); }
+
+:root {
+  --bg: #FFF6E9; --bg2: #FFEDD3; --card: #ffffff; --ink: #1A2332; --dim: #4b5565; --line: #f1dfc6;
+  --coral: #FF4D2E; --teal: #009E8E; --ocean: #0284C7; --mango: #F59E0B; --hibiscus: #E93A8A; --leaf: #16A34A; --grape: #7C3AED; --navy: #14213D;
+  --r: 20px; --shadow: 0 10px 30px rgba(20, 33, 61, .08), 0 1px 2px rgba(20, 33, 61, .06);
+  --display: "Bricolage Grotesque", "Plus Jakarta Sans", system-ui, sans-serif; --body: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  /* names the vibes box leans on */ --gold: var(--mango); --warn: var(--mango); --ok: var(--leaf);
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; background: var(--bg); }
+body { margin: 0; background: linear-gradient(180deg, var(--bg) 0%, var(--bg2) 60%, var(--bg) 100%); color: var(--ink); font: 18px/1.55 var(--body); -webkit-text-size-adjust: 100%; }
+main { max-width: 1040px; margin: 0 auto; padding: 0 16px 160px; }
+h1, h2, h3 { font-family: var(--display); line-height: 1.08; margin: 0 0 .4em; letter-spacing: -.015em; font-weight: 800; }
+h1 { font-size: clamp(2.1rem, 6.4vw, 3.6rem); }
+h2 { font-size: clamp(1.5rem, 4.6vw, 2.2rem); }
+h3 { font-size: 1.2rem; }
+p { margin: 0 0 1em; }
+a { color: var(--ocean); }
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px solid var(--ocean); outline-offset: 2px; }
+button { font: inherit; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: .5em; min-height: 56px; padding: 0 24px; border-radius: 999px; border: 2px solid var(--coral); background: var(--coral); color: #fff; font-weight: 800; font-size: 1.1rem; cursor: pointer; text-decoration: none; box-shadow: 0 8px 20px rgba(255, 77, 46, .25); transition: transform .15s; }
+.btn:hover, .btn:focus-visible { transform: translateY(-2px); }
+.btn--ghost { background: transparent; color: var(--coral); box-shadow: none; }
+.btn--teal { background: var(--teal); border-color: var(--teal); box-shadow: 0 8px 20px rgba(0, 158, 142, .25); }
+.btn--grape { background: var(--grape); border-color: var(--grape); box-shadow: 0 8px 20px rgba(124, 58, 237, .25); }
+.btn[disabled] { opacity: .55; cursor: wait; transform: none; }
+.x { position: absolute; top: 12px; right: 12px; width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line); background: var(--bg); color: var(--dim); font-size: 1.1rem; cursor: pointer; }
+.x:hover, .x:focus-visible { color: var(--ink); }
+.dim { color: var(--dim); }
+.small { font-size: .92rem; }
+.mono, .num { font-family: var(--mono); font-size: .92em; word-break: break-all; font-variant-numeric: tabular-nums; }
+.card-box { background: var(--card); border-radius: var(--r); box-shadow: var(--shadow); padding: 22px 22px 20px; }
+.chip { display: inline-block; padding: 6px 14px; border-radius: 999px; font-weight: 700; font-size: .95rem; background: var(--bg2); color: var(--ink); border: 1px solid var(--line); }
+.chip--machine { background: #fff; color: var(--navy); }
+.machine { display: inline-block; padding: 8px 14px; border-radius: 14px; background: #fff; border: 1px solid var(--line); color: var(--navy); font-size: .98rem; }
+.row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 8px; }
+.say { min-height: 1.5em; margin: 10px 0 0; color: var(--ink); }
+.say b { color: var(--leaf); }
+textarea.note-in { width: 100%; min-height: 72px; padding: 10px 12px; resize: vertical; font: inherit; border-radius: 12px; border: 2px solid var(--line); background: #fff; color: var(--ink); }
+section { margin-top: 32px; }
+
+/* ── top bar (the flagship's eyebrow, in daylight) ── */
+.top { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; justify-content: space-between; padding: 16px 0 8px; }
+.brand { font-family: var(--display); font-weight: 800; font-size: 1.2rem; letter-spacing: -.01em; text-decoration: none; color: var(--ink); }
+.brand em { font-style: normal; color: var(--coral); }
+.crumbs { font-family: var(--mono); font-size: .9rem; color: var(--dim); }
+.crumbs a { color: var(--dim); }
+/* BUTTON LAW (the flagship's own scar, 21 Nov 2026): on phones the frame's buttons sit top-left and top-right — the eyebrow stays in the clear middle lane */
+.eyebrow { font-family: var(--body); font-size: .78rem; letter-spacing: .28em; text-transform: uppercase; color: var(--teal); margin: 8px auto 12px; text-align: center; font-weight: 700; }
+@media (max-width: 720px) { .eyebrow { max-width: calc(100% - 120px); letter-spacing: .18em; } .top { justify-content: center; text-align: center; padding-top: 64px; } }
+
+/* ── hero: words beside a small LIVE scene (inline SVG, transform/opacity movers) ── */
+.hero { display: grid; gap: 18px; grid-template-columns: 1fr; align-items: center; margin-top: 8px; }
+@media (min-width: 900px) { .hero { grid-template-columns: 1.1fr 1fr; } }
+.hero-copy .lead { font-size: clamp(1.1rem, 3vw, 1.3rem); max-width: 32em; margin: 0 0 14px; }
+.cta { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 4px 0 10px; }
+.scene { position: relative; border-radius: var(--r); overflow: hidden; box-shadow: var(--shadow); background: linear-gradient(180deg, #FFD08A 0%, #FFB08A 55%, #22B8C9 56%, #0E8FB0 100%); aspect-ratio: 4 / 3; }
+.scene > svg { display: block; width: 100%; height: 100%; }
+.scene .cap { font-family: var(--mono); font-size: .8rem; color: #fff; position: absolute; left: 12px; bottom: 10px; margin: 0; background: rgba(20, 33, 61, .55); padding: 4px 10px; border-radius: 999px; }
+/* movers — every one a transform/opacity layer; each sits inside a positioning <g> (a CSS animation replaces an element's own transform attribute) */
+.m-sun { transform-box: fill-box; transform-origin: 50% 50%; animation: breathe 6s ease-in-out infinite; }
+.m-rays { transform-box: fill-box; transform-origin: 50% 50%; animation: spin 90s linear infinite; }
+.m-cloud1 { animation: drift 48s ease-in-out infinite alternate; }
+.m-cloud2 { animation: drift 62s ease-in-out infinite alternate-reverse; }
+.m-wave { animation: swell 4s ease-in-out infinite; }
+.m-bob { animation: bob 2.6s ease-in-out infinite; }
+.m-head { transform-box: fill-box; transform-origin: 50% 90%; animation: nod 3.1s ease-in-out infinite; }
+.m-blink { transform-box: fill-box; transform-origin: 50% 50%; animation: blink 5.5s steps(1) infinite; }
+.m-ant { transform-box: fill-box; transform-origin: 50% 100%; animation: ant 2.2s ease-in-out infinite alternate; }
+.m-tag { transform-box: fill-box; transform-origin: 50% 0; animation: sway 3.4s ease-in-out infinite alternate; }
+.m-capsule { transform-box: fill-box; transform-origin: 50% 50%; animation: glow 4.8s ease-in-out infinite; }
+.m-line { animation: tick 6s linear infinite; opacity: 0; }
+.m-line.l2 { animation-delay: 2s; } .m-line.l3 { animation-delay: 4s; }
+.m-note { animation: rise 5s ease-in infinite; opacity: 0; }
+.m-note.n2 { animation-delay: 1.7s; } .m-note.n3 { animation-delay: 3.3s; }
+@keyframes breathe { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.06); } }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes drift { from { transform: translateX(-30px); } to { transform: translateX(30px); } }
+@keyframes swell { 0%, 100% { transform: translateX(0) translateY(0); } 50% { transform: translateX(-24px) translateY(-6px); } }
+@keyframes bob { 0%, 100% { transform: translateY(0) rotate(-1.5deg); } 50% { transform: translateY(-10px) rotate(1.5deg); } }
+@keyframes nod { 0%, 100% { transform: rotate(-3deg); } 50% { transform: rotate(3deg); } }
+@keyframes blink { 0%, 92%, 100% { transform: scaleY(1); } 94%, 98% { transform: scaleY(.08); } }
+@keyframes ant { from { transform: rotate(-8deg); } to { transform: rotate(8deg); } }
+@keyframes sway { from { transform: rotate(-5deg); } to { transform: rotate(5deg); } }
+@keyframes glow { 0%, 100% { opacity: .55; transform: scale(1); } 50% { opacity: 1; transform: scale(1.04); } }
+@keyframes tick { 0% { opacity: 0; transform: translateX(-20px); } 10%, 70% { opacity: 1; transform: translateX(0); } 100% { opacity: 0; transform: translateX(0); } }
+@keyframes rise { 0% { opacity: 0; transform: translateY(0) scale(.8); } 15% { opacity: 1; } 100% { opacity: 0; transform: translateY(-120px) scale(1.1); } }
+
+/* ── what a steward is: five soul cards ── */
+.soul { display: grid; gap: 14px; grid-template-columns: 1fr; list-style: none; padding: 0; margin: 0; }
+@media (min-width: 720px) { .soul { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1000px) { .soul { grid-template-columns: repeat(3, 1fr); } }
+.soul li { background: var(--card); border-radius: var(--r); box-shadow: var(--shadow); padding: 20px 20px 18px; display: grid; gap: 6px; }
+.soul .em { font-size: 2rem; line-height: 1; }
+.soul b { font-family: var(--display); font-size: 1.2rem; }
+.soul p { margin: 0; color: var(--dim); font-size: 1rem; }
+
+/* ── the living family (wallet friends, mounted by steward.js) ── */
+.family { display: grid; gap: 14px; grid-template-columns: repeat(2, 1fr); list-style: none; padding: 0; margin: 0; }
+@media (min-width: 560px) { .family { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 900px) { .family { grid-template-columns: repeat(4, 1fr); } }
+.friend { background: var(--card); border-radius: var(--r); box-shadow: var(--shadow); padding: 14px 14px 12px; display: grid; gap: 4px; justify-items: center; text-align: center; }
+.friend .art { width: 100%; max-width: 150px; aspect-ratio: 1 / 1; }
+.friend .art > * { width: 100% !important; height: 100% !important; }
+.friend b { font-family: var(--display); font-size: 1.1rem; }
+.friend .kind { color: var(--dim); font-size: .92rem; }
+.friend .for { font-size: .85rem; color: var(--navy); }
+.friend .mach { font-size: .78rem; color: var(--dim); }
+.family-note { margin-top: 12px; }
+
+/* ── the fork path: five steps ── */
+.steps { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; counter-reset: s; }
+.steps li { display: grid; grid-template-columns: 44px 1fr; gap: 12px; align-items: start; background: var(--card); border-radius: var(--r); box-shadow: var(--shadow); padding: 16px 18px; }
+.steps li::before { counter-increment: s; content: counter(s); font-family: var(--mono); font-weight: 700; font-size: 1.1rem; width: 44px; height: 44px; border-radius: 50%; background: var(--bg2); display: grid; place-items: center; color: var(--coral); }
+.steps b { font-family: var(--display); font-size: 1.1rem; display: block; }
+.steps code { font-family: var(--mono); font-size: .92em; background: var(--bg2); padding: 1px 6px; border-radius: 6px; }
+.sentence { font-family: var(--display); font-size: clamp(1.15rem, 3vw, 1.45rem); line-height: 1.35; font-weight: 700; border-left: 6px solid var(--mango); padding: 8px 0 8px 18px; margin: 0 0 18px; }
+
+/* ── the split slider ── */
+.split-grid { display: grid; gap: 14px; grid-template-columns: 1fr; }
+@media (min-width: 760px) { .split-grid { grid-template-columns: 1fr 1fr; } }
+.slider label { display: block; font-weight: 700; margin-bottom: 6px; }
+.slider input[type=range] { width: 100%; accent-color: var(--coral); height: 44px; }
+.lines { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.lines li { display: grid; grid-template-columns: 1fr auto; gap: 10px; align-items: baseline; padding: 10px 14px; border-radius: 14px; background: var(--bg2); }
+.lines .num { font-size: 1.15rem; font-weight: 700; }
+.lines .pct { font-family: var(--mono); color: var(--dim); font-size: .9rem; margin-left: .5em; }
+.lines li.a { border-left: 6px solid var(--coral); } .lines li.s { border-left: 6px solid var(--teal); } .lines li.n { border-left: 6px solid var(--grape); }
+.bar { display: flex; height: 18px; border-radius: 999px; overflow: hidden; background: var(--bg2); margin: 14px 0 6px; }
+.bar i { display: block; height: 100%; }
+.bar .a { background: var(--coral); flex: 0 0 96.3%; } .bar .s { background: var(--teal); flex: 0 0 3.69%; } .bar .n { background: var(--grape); flex: 0 0 .01%; min-width: 3px; }
+
+/* ── laws: eight lines ── */
+.laws { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.laws li { padding: 12px 16px; border-radius: 14px; background: var(--card); box-shadow: var(--shadow); display: grid; grid-template-columns: auto 1fr; gap: 12px; align-items: baseline; }
+.laws .id { font-family: var(--mono); color: var(--teal); font-weight: 700; }
+
+/* ── tending: the gardener card ── */
+.tend { border-top: 6px solid var(--teal); }
+.two { display: grid; gap: 14px; grid-template-columns: 1fr; }
+@media (min-width: 760px) { .two { grid-template-columns: 1fr 1fr; } }
+.yesno { list-style: none; padding: 0; margin: 10px 0 0; display: grid; gap: 6px; }
+.yesno li { display: grid; grid-template-columns: 28px 1fr; gap: 10px; }
+.yesno .ok { color: var(--leaf); font-weight: 800; } .yesno .no { color: var(--coral); font-weight: 800; }
+
+/* ── support page ── */
+.how { display: grid; gap: 14px; grid-template-columns: 1fr; list-style: none; padding: 0; margin: 0; }
+@media (min-width: 720px) { .how { grid-template-columns: repeat(3, 1fr); } }
+.how li { background: var(--card); border-radius: var(--r); box-shadow: var(--shadow); padding: 20px; display: grid; gap: 6px; align-content: start; }
+.how .em { font-size: 2.2rem; line-height: 1; }
+.how b { font-family: var(--display); font-size: 1.25rem; }
+.keep { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.keep li { display: grid; grid-template-columns: 36px 1fr; gap: 12px; padding: 12px 14px; border-radius: 14px; background: var(--bg2); align-items: start; }
+.keep .em { font-size: 1.5rem; line-height: 1.2; }
+.faq { display: grid; gap: 10px; }
+.faq details { background: var(--card); border-radius: var(--r); box-shadow: var(--shadow); padding: 0 18px; }
+.faq summary { font-family: var(--display); font-weight: 800; font-size: 1.1rem; padding: 16px 0; cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; color: var(--coral); font-family: var(--mono); }
+.faq details[open] summary::after { content: "–"; }
+.faq details p { padding-bottom: 16px; margin: 0; }
+.vibes { border-top: 6px solid var(--hibiscus); }
+.vibes h2 { margin-top: 0; }
+
+/* ── footer, in the flagship's conventions (colophon · open door · takedown first) ── */
+footer { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--line); color: var(--dim); font-size: .95rem; }
+footer p { margin: 0 0 .8em; }
+footer .door { text-align: center; margin-top: 18px; padding: 14px 16px; border-radius: var(--r); background: #fff; box-shadow: var(--shadow); }
+footer .door b { display: block; color: var(--ink); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  main *, main *::before, main *::after { animation: none !important; transition: none !important; }
+  .m-line, .m-note { opacity: .9; }
+  .m-capsule { opacity: 1; }
+}

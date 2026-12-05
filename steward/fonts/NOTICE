@@ -1,0 +1,10 @@
+fonts/ — vendored type for BuskerBot v2 (zero external requests: nothing is fetched from a font service at run time)
+
+All three families are licensed under the SIL Open Font License, Version 1.1 (the full licence text of each is beside this file):
+
+- Bricolage Grotesque (variable, latin subset) — Copyright 2022 The Bricolage Grotesque Project Authors (https://github.com/ateliertriay/bricolage) — OFL-bricolagegrotesque.txt
+- Plus Jakarta Sans (variable, latin subset) — Copyright 2020 The Plus Jakarta Sans Project Authors (https://github.com/tokotype/PlusJakartaSans) — OFL-plusjakartasans.txt
+- JetBrains Mono (variable, latin subset) — Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono) — OFL-jetbrainsmono.txt
+
+Source of the .woff2 files: the latin-subset woff2 builds served by Google Fonts (fonts.gstatic.com) for these families, downloaded 5 Dec 2026 by a machine of the Open Source Orchestra ʻohana; the OFL texts are from https://github.com/google/fonts/tree/main/ofl/<family>/OFL.txt. The latin subset covers U+0000-00FF, U+02BB (the ʻokina) and general punctuation; characters outside it fall back to the system font.
+Design language: MuShaKa 🎼 (approved by Shaka 1 Dec 2026).

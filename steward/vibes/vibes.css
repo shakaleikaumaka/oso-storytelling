@@ -1,0 +1,27 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later */
+/* Copyright (C) 2026 Shaka Lei Kaumaka & the Open Source Orchestra ʻohana */
+/* THE VIBES BOX — extends stage.css tokens (--bg2, --card, --gold, --line, --r). Phone first (390 px); everything in flow (law L9). */
+.vibes { margin-top: 28px; }
+.vibes-pick { display: grid; gap: 14px; grid-template-columns: 1fr; margin: 0 0 14px; }
+@media (min-width: 720px) { .vibes-pick { grid-template-columns: repeat(3, 1fr); } }
+.vibe-btn { position: relative; width: 100%; text-align: left; padding: 20px 20px 18px; border-radius: var(--r, 18px); background: var(--card, #26201b); border: 2px solid var(--line, #3a312a); color: var(--ink, #f7efe2); cursor: pointer; display: grid; gap: 6px; min-height: 120px; }
+.vibe-btn:hover, .vibe-btn:focus-visible { border-color: var(--gold, #e8c476); outline: none; }
+.vibe-btn[aria-pressed="true"] { border-color: var(--gold, #e8c476); box-shadow: 0 0 0 3px rgba(232, 196, 118, .25) inset; }
+.vibe-btn .em { font-size: 2.2rem; line-height: 1; }
+.vibe-btn .nm { font-size: 1.35rem; font-weight: 800; }
+.vibe-btn .ln { color: var(--dim, #c9bba6); font-size: 1rem; }
+.vibe-box { position: relative; margin-top: 18px; padding: 22px 20px 20px; border-radius: var(--r, 18px); background: var(--bg2, #1f1a16); border: 2px solid var(--gold, #e8c476); }
+.vibe-box[hidden] { display: none; }
+.vibe-box h3 { padding-right: 48px; }
+.vibe-text, .vibe-name { display: block; width: 100%; font: inherit; font-size: 1.1rem; padding: 12px 14px; border-radius: 12px; border: 2px solid var(--line, #3a312a); background: var(--bg, #14110f); color: var(--ink, #f7efe2); margin: 6px 0 14px; }
+.vibe-text { min-height: 9em; resize: vertical; }
+.vibe-name { max-width: 22em; min-height: 52px; }
+.vibe-consent { display: flex; gap: 12px; align-items: flex-start; margin: 0 0 12px; font-size: 1rem; line-height: 1.4; cursor: pointer; }
+.vibe-consent input { width: 26px; height: 26px; flex: 0 0 26px; margin: 2px 0 0; accent-color: var(--gold, #e8c476); }
+.vibe-media { display: block; width: 100%; max-width: 480px; margin: 12px 0 0; border-radius: 12px; background: #000; }
+.vibe-media[hidden] { display: none; }
+video.vibe-media { aspect-ratio: 4 / 3; }
+.vibe-timer { font-size: 1.1rem; min-width: 4em; color: var(--warn, #f0a35e); }
+.vibe-rec-on { animation: vibe-pulse 1.2s ease-in-out infinite; }
+@keyframes vibe-pulse { 50% { opacity: .55; } }
+@media (prefers-reduced-motion: reduce) { .vibe-rec-on { animation: none; } }
