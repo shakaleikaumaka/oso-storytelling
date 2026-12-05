@@ -61,7 +61,7 @@ section { margin-top: 32px; }
 @media (max-width: 720px) { .eyebrow { max-width: calc(100% - 120px); letter-spacing: .18em; } .top { justify-content: center; text-align: center; padding-top: 64px; } }
 
 /* ── hero: words beside a small LIVE scene (inline SVG, transform/opacity movers) ── */
-.hero { display: grid; gap: 18px; grid-template-columns: 1fr; align-items: center; margin-top: 8px; }
+.hero { display: grid; gap: 18px; grid-template-columns: minmax(0, 1fr); align-items: center; margin-top: 8px; }
 @media (min-width: 900px) { .hero { grid-template-columns: 1.1fr 1fr; } }
 .hero-copy .lead { font-size: clamp(1.1rem, 3vw, 1.3rem); max-width: 32em; margin: 0 0 14px; }
 .cta { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 4px 0 10px; }
@@ -98,7 +98,7 @@ section { margin-top: 32px; }
 @keyframes rise { 0% { opacity: 0; transform: translateY(0) scale(.8); } 15% { opacity: 1; } 100% { opacity: 0; transform: translateY(-120px) scale(1.1); } }
 
 /* ── what a steward is: five soul cards ── */
-.soul { display: grid; gap: 14px; grid-template-columns: 1fr; list-style: none; padding: 0; margin: 0; }
+.soul { display: grid; gap: 14px; grid-template-columns: minmax(0, 1fr); list-style: none; padding: 0; margin: 0; }
 @media (min-width: 720px) { .soul { grid-template-columns: repeat(2, 1fr); } }
 @media (min-width: 1000px) { .soul { grid-template-columns: repeat(3, 1fr); } }
 .soul li { background: var(--card); border-radius: var(--r); box-shadow: var(--shadow); padding: 20px 20px 18px; display: grid; gap: 6px; }
@@ -128,7 +128,7 @@ section { margin-top: 32px; }
 .sentence { font-family: var(--display); font-size: clamp(1.15rem, 3vw, 1.45rem); line-height: 1.35; font-weight: 700; border-left: 6px solid var(--mango); padding: 8px 0 8px 18px; margin: 0 0 18px; }
 
 /* ── the split slider ── */
-.split-grid { display: grid; gap: 14px; grid-template-columns: 1fr; }
+.split-grid { display: grid; gap: 14px; grid-template-columns: minmax(0, 1fr); }
 @media (min-width: 760px) { .split-grid { grid-template-columns: 1fr 1fr; } }
 .slider label { display: block; font-weight: 700; margin-bottom: 6px; }
 .slider input[type=range] { width: 100%; accent-color: var(--coral); height: 44px; }
@@ -148,14 +148,14 @@ section { margin-top: 32px; }
 
 /* ── tending: the gardener card ── */
 .tend { border-top: 6px solid var(--teal); }
-.two { display: grid; gap: 14px; grid-template-columns: 1fr; }
+.two { display: grid; gap: 14px; grid-template-columns: minmax(0, 1fr); }
 @media (min-width: 760px) { .two { grid-template-columns: 1fr 1fr; } }
 .yesno { list-style: none; padding: 0; margin: 10px 0 0; display: grid; gap: 6px; }
 .yesno li { display: grid; grid-template-columns: 28px 1fr; gap: 10px; }
 .yesno .ok { color: var(--leaf); font-weight: 800; } .yesno .no { color: var(--coral); font-weight: 800; }
 
 /* ── support page ── */
-.how { display: grid; gap: 14px; grid-template-columns: 1fr; list-style: none; padding: 0; margin: 0; }
+.how { display: grid; gap: 14px; grid-template-columns: minmax(0, 1fr); list-style: none; padding: 0; margin: 0; }
 @media (min-width: 720px) { .how { grid-template-columns: repeat(3, 1fr); } }
 .how li { background: var(--card); border-radius: var(--r); box-shadow: var(--shadow); padding: 20px; display: grid; gap: 6px; align-content: start; }
 .how .em { font-size: 2.2rem; line-height: 1; }
@@ -190,7 +190,7 @@ footer .door b { display: block; color: var(--ink); }
    Everything in flow (law L9): the copy button is its own grid column beside the command, never over it; the command scrolls sideways inside its box. ── */
 .anchor { display: block; position: relative; top: -12px; height: 0; width: 0; }
 .kicker { font-family: var(--body); font-size: .78rem; letter-spacing: .22em; text-transform: uppercase; color: var(--teal); margin: 0 0 6px; font-weight: 700; }
-.ways { display: grid; gap: 14px; grid-template-columns: 1fr; margin-top: 14px; }
+.ways { display: grid; gap: 14px; grid-template-columns: minmax(0, 1fr); margin-top: 14px; }
 @media (min-width: 900px) { .ways { grid-template-columns: 1fr 1.25fr; align-items: start; } }
 .way h3 { font-size: clamp(1.3rem, 3.6vw, 1.7rem); margin-bottom: .3em; }
 .way .btn { margin: 2px 0 6px; }
@@ -214,7 +214,7 @@ footer .door b { display: block; color: var(--ink); }
 .seat-card { border-top: 6px solid var(--hibiscus); }
 .seat-card .btn { margin-top: 4px; }
 .runtimes { border-top: 6px solid var(--grape); }
-.rt { list-style: none; padding: 0; margin: 10px 0 12px; display: grid; gap: 10px; grid-template-columns: 1fr; }
+.rt { list-style: none; padding: 0; margin: 10px 0 12px; display: grid; gap: 10px; grid-template-columns: minmax(0, 1fr); }
 @media (min-width: 640px) { .rt { grid-template-columns: repeat(2, 1fr); } }
 @media (min-width: 1000px) { .rt { grid-template-columns: repeat(3, 1fr); } }
 .rt li { display: grid; grid-template-columns: 36px minmax(0, 1fr); gap: 4px 10px; align-items: center; padding: 12px 14px; border-radius: 14px; background: var(--bg); border: 1px solid var(--line); min-width: 0; }
@@ -235,3 +235,25 @@ footer .door b { display: block; color: var(--ink); }
 .hosted-lines li::before { counter-increment: hl; content: counter(hl); font-family: var(--mono); font-weight: 700; color: var(--mango); }
 @media (max-width: 560px) { .hosted-lines li { grid-template-columns: 28px minmax(0, 1fr); } .hosted-lines .badge { grid-column: 2; justify-self: start; } }
 .hosted-lines a, .seat-card a, .way a { overflow-wrap: anywhere; }
+
+/* ── lane funnel-steward-2 (5 Dec 2026, live-frame pass) ──
+   1. Width: at 390 px the layout viewport was 607 px wide — a <pre> (white-space: pre) inside a 1fr grid track made its column grow to the longest
+      line, the page zoomed out, and every pointer landed beside its target (two footer links "did nothing"; the frame's pieces sat off-screen).
+      Every single-column grid above is now minmax(0, 1fr); every grid item may shrink; the body clips sideways overflow. The command boxes still
+      scroll sideways inside themselves.
+   2. Room for the frame's fixed pieces on a phone (law L9, the page's side): the frame's mobile pieces are top-right (🎻, 52 px), bottom-right
+      (chat + radio dock) and ʻŌlelo's 🌐 top-left. The header keeps 60 px clear on both sides for its first rows; main keeps 160 px clear at the
+      bottom (already) so the last line of the footer never rests under the dock.
+   3. The family answers at once: the idle animations of cards that are out of the viewport are paused (steward.js marks them .of-rest with an
+      IntersectionObserver — no requestAnimationFrame), and on a coarse pointer (phone) every idle animation is paused — the still pose of the
+      house motion law — so the main thread is free when a thumb lands; a tap plays that member's cheer only. A pressed state shows on pointerdown.
+   4. The family grid on a phone: two columns, not one — 23 cards in one column were 16 000 px tall between the hero and "Set up your steward". */
+body { overflow-x: clip; }
+main, main section, .card-box, [data-ohana-family], .hero > *, .two > *, .ways > *, .soul > *, .how > *, .rt > *, .split-grid > *, .cmds > *, .of-card { min-width: 0; }
+@media (max-width: 720px) { .top { padding-left: 60px; padding-right: 60px; } }
+.of-card.of-rest .wf-wrap:not([data-state=cheer]):not([data-state=wave]):not([data-state=shield]) *, .of-card.of-rest .jf-wrap :not([data-state=cheer]) * { animation-play-state: paused !important; }
+@media (pointer: coarse) { .of-card .wf-wrap:not([data-state=cheer]):not([data-state=wave]):not([data-state=shield]) *, .of-card .jf:not([data-state=cheer]) * { animation-play-state: paused !important; } }
+.of-tap.of-pressed, .copy.pressing { box-shadow: inset 0 0 0 3px #3B5BDB; } /* no transform/filter: either would make the button a stacking context that paints over the family's speech bubble */
+.of-tap.of-pressed { outline: 3px solid #3B5BDB; outline-offset: 3px; }
+@media (max-width: 600px) { [data-ohana-family] .of-call { top: 2%; left: 2%; right: 2%; padding: 6px 8px; font-size: 12px; line-height: 1.25; max-height: 96%; overflow-y: auto; } [data-ohana-family] .of-call small { display: block; font-size: 11px; } /* the call stays inside the art box (a drawing, no words beneath) and scrolls when long — never clipped under the name */ }
+@media (max-width: 600px) { [data-ohana-family] .of-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; } [data-ohana-family] .of-card { padding: 8px; } [data-ohana-family] .of-art { max-height: 150px; } [data-ohana-family] .of-name { font-size: 15px; } }

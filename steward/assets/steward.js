@@ -38,6 +38,16 @@ async function family() {
     document.querySelectorAll('[data-count="family-total"]').forEach((el) => { el.textContent = String(all.length); });
     document.querySelectorAll('[data-list="family-away"]').forEach((el) => { el.textContent = away.length ? away.join('; ') : 'nobody lives'; });
     host.setAttribute('data-ohana-family', 'ohana-family:' + n + '/' + all.length); };
+  // (lane funnel-steward-2) rest the cards that are out of view — their idle animations pause (steward.css .of-rest) so the main thread is free the
+  // moment a thumb lands; an IntersectionObserver, not requestAnimationFrame (the motion law). A pressed state on pointerdown shows at once.
+  s.addEventListener('load', () => {
+    const cards = host.querySelectorAll('.of-card');
+    if ('IntersectionObserver' in globalThis) {
+      const io = new IntersectionObserver((es) => { for (const e of es) e.target.classList.toggle('of-rest', !e.isIntersecting); }, { rootMargin: '120px 0px' });
+      cards.forEach((c) => { c.classList.add('of-rest'); io.observe(c); });
+    }
+    host.addEventListener('pointerdown', (e) => { const t = e.target.closest('.of-tap'); if (t) { t.classList.add('of-pressed'); setTimeout(() => t.classList.remove('of-pressed'), 240); } }, { passive: true });
+  });
   s.onerror = () => { host.textContent = 'The family could not be drawn here. It lives in packages/ohana-family of the kit.'; };
   document.head.appendChild(s);
 }
@@ -53,6 +63,7 @@ function copyButtons() {
     const pre = document.getElementById(b.dataset.copy);
     if (!pre) return;
     const done = (ok) => { b.textContent = ok ? 'copied' : 'select it'; b.classList.toggle('did', ok); b.classList.toggle('miss', !ok); clearTimeout(b._t); b._t = setTimeout(() => { b.textContent = 'copy'; b.classList.remove('did', 'miss'); }, 2200); if (!ok) sel(pre); };
+    b.addEventListener('pointerdown', () => { b.classList.add('pressing'); setTimeout(() => b.classList.remove('pressing'), 240); }, { passive: true }); // pressed at once (lane funnel-steward-2)
     b.addEventListener('click', async () => {
       const text = pre.textContent.replace(/\n+$/, '');
       if (navigator.clipboard && navigator.clipboard.writeText) { try { await navigator.clipboard.writeText(text); return done(true); } catch { /* denied: fall through */ } }
