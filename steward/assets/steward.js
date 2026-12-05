@@ -32,10 +32,33 @@ async function family() {
   const css = document.createElement('link'); css.rel = 'stylesheet'; css.href = new URL('./family/family.css', import.meta.url).href; document.head.appendChild(css);
   const s = document.createElement('script'); s.src = new URL('./family/family.js', import.meta.url).href; s.defer = true;
   s.onload = () => { const F = globalThis.OhanaFamily; if (!F) return; const n = F.select(host.dataset.pages).length;  // the mount itself: F.mount(host, { pages: 'steward' }) — family.js did it on load
-    document.querySelectorAll('[data-count="friends"]').forEach((el) => { el.textContent = String(n); }); host.setAttribute('data-ohana-family', 'ohana-family:' + n); };
+    const all = Object.entries((F.registry && F.registry.members) || {}); const here = new Set(F.select(host.dataset.pages));
+    const away = all.filter(([id]) => !here.has(id)).map(([, m]) => m.name + (m.pages && m.pages.length ? ' (' + m.pages.join(', ') + ')' : '')); // who lives on other doors only — computed, never typed (L17)
+    document.querySelectorAll('[data-count="friends"]').forEach((el) => { el.textContent = String(n); });
+    document.querySelectorAll('[data-count="family-total"]').forEach((el) => { el.textContent = String(all.length); });
+    document.querySelectorAll('[data-list="family-away"]').forEach((el) => { el.textContent = away.length ? away.join('; ') : 'nobody lives'; });
+    host.setAttribute('data-ohana-family', 'ohana-family:' + n + '/' + all.length); };
   s.onerror = () => { host.textContent = 'The family could not be drawn here. It lives in packages/ohana-family of the kit.'; };
   document.head.appendChild(s);
 }
 
 slider();
 family();
+
+function copyButtons() {
+  // (4) copy buttons on the five commands (lane funnel-steward): a button is its own grid column beside the command — never over text (law L9).
+  // It says "copied" on success; when the clipboard is not available it says "select it" and selects the command so a long press copies it.
+  const sel = (pre) => { try { const r = document.createRange(); r.selectNodeContents(pre); const s = getSelection(); s.removeAllRanges(); s.addRange(r); pre.focus({ preventScroll: true }); } catch { /* no selection API */ } };
+  document.querySelectorAll('button.copy[data-copy]').forEach((b) => {
+    const pre = document.getElementById(b.dataset.copy);
+    if (!pre) return;
+    const done = (ok) => { b.textContent = ok ? 'copied' : 'select it'; b.classList.toggle('did', ok); b.classList.toggle('miss', !ok); clearTimeout(b._t); b._t = setTimeout(() => { b.textContent = 'copy'; b.classList.remove('did', 'miss'); }, 2200); if (!ok) sel(pre); };
+    b.addEventListener('click', async () => {
+      const text = pre.textContent.replace(/\n+$/, '');
+      if (navigator.clipboard && navigator.clipboard.writeText) { try { await navigator.clipboard.writeText(text); return done(true); } catch { /* denied: fall through */ } }
+      done(false);
+    });
+  });
+}
+
+copyButtons();

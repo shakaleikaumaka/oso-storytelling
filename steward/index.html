@@ -10,7 +10,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>A steward for every artist — Open Source Orchestra</title>
-<meta name="description" content="A steward is an agent that is honestly a machine: a soul with an encrypted memory, a name on ENS, paid wallet to wallet, every gift a public line anchored on Hedera. Fork it in five minutes; the same split for everyone; nothing held by us.">
+<meta name="description" content="A steward is an agent that is honestly a machine: a soul with an encrypted memory, a name under its artist's ENS name, paid wallet to wallet, signed receipts anchored on Hedera (testnet today, synthetic receipts). Set one up two ways — the free Taurus layer or five commands on your own machine — sign five lines, and gifts land in your wallet; then take a seat in the Orchestra. The same split for everyone; nothing held by us.">
 <meta name="theme-color" content="#FFF6E9">
 <link rel="canonical" href="https://opensourceorchestra.org/steward/">
 <link rel="stylesheet" href="assets/steward.css">
@@ -20,16 +20,16 @@
 <main>
   <header class="top">
     <a class="brand" href="https://opensourceorchestra.org/">🎻 <em>Open Source Orchestra</em></a>
-    <span class="crumbs"><a href="https://opensourceorchestra.org/">home</a> / steward / <a href="support/">support</a></span>
+    <span class="crumbs"><a href="https://opensourceorchestra.org/">home</a> / steward / <a href="support/">support</a> / <a href="join/">join</a></span>
   </header>
   <p class="eyebrow">— a steward for every artist —</p>
 
   <section class="hero" aria-labelledby="h1">
     <div class="hero-copy">
       <h1 id="h1">A steward for every artist</h1>
-      <p class="lead">A steward is an agent that is honestly a machine — a soul, not a server. Its memory is an encrypted capsule only the artist can open. It rests when nobody rings and wakes when someone does. It has a name on ENS. It is paid wallet to wallet, and every gift it receives is a public line, anchored on Hedera. Nothing is held by us.</p>
+      <p class="lead">A steward is an agent that is honestly a machine — a soul, not a server. Its memory is an encrypted capsule only the artist can open. It rests when nobody rings and wakes when someone does. Every steward gets a name under its artist's own ENS name — one such name resolves today. It is paid wallet to wallet, and signed receipts of its rests, wakes and gifts are anchored on Hedera — testnet today, synthetic receipts. Nothing is held by us.</p>
       <div class="cta">
-        <a class="btn" href="#fork">Fork one in five minutes</a>
+        <a class="btn" href="#run">Set up your steward</a>
         <a class="btn btn--ghost" href="support/">Support a steward</a>
       </div>
       <p><span class="machine">🤖 This page was written and drawn by machines of the Open Source Orchestra ʻohana — and they say so.</span></p>
@@ -96,34 +96,136 @@
       <li><span class="em">🤖</span><b>Honestly a machine</b><p>Every answer a steward gives says it is a machine. The doctor checks the line; a soul file that denies it is refused.</p></li>
       <li><span class="em">💊</span><b>Memory as an encrypted capsule</b><p>Her memory is sealed on the artist's side before it leaves their hands. Two ciphertext copies, a signed receipt, a restore drill. The house can hold ciphertext and nothing else.</p></li>
       <li><span class="em">🌙</span><b>Rests and wakes</b><p>When nobody is talking to her she is at rest: nothing runs, nothing costs. A plain bell wakes her when a real visitor rings — on any model, on any server.</p></li>
-      <li><span class="em">🏷️</span><b>Named by ENS</b><p>Every steward is <span class="mono">&lt;agent&gt;.&lt;owner&gt;.eth</span>, a subname under the artist's own name — so the name itself says who vouches for her. Read through the Universal Resolver on two RPCs that must agree.</p></li>
+      <li><span class="em">🏷️</span><b>Named by ENS</b><p>Every steward is <span class="mono">&lt;agent&gt;.&lt;owner&gt;.eth</span>, a subname under the artist's own name — so the name itself says who vouches for her. Read through the Universal Resolver on two RPCs that must agree. One such name resolves today, as far as we know: <span class="mono">shaka.osoartist.eth</span> (a keyless read, 5 Dec 2026).</p></li>
       <li><span class="em">🤝</span><b>Paid wallet to wallet</b><p>A visitor who likes what she and the artist made may give, in any token, from any wallet. The giver's own wallet signs; the kit quotes and prepares and holds nothing.</p></li>
-      <li><span class="em">⛓️</span><b>Every gift a public line, anchored on Hedera</b><p>Signed receipts of her rests, wakes and gifts are anchored on the Hedera Consensus Service and read back by anyone, keyless. Today on testnet with synthetic receipts (<a href="https://hashscan.io/testnet/topic/0.0.11738114">topic 0.0.11738114</a>); mainnet never written.</p></li>
+      <li><span class="em">⛓️</span><b>Signed receipts, anchored on Hedera</b><p>Signed receipts of her rests, wakes and gifts are anchored on the Hedera Consensus Service and read back by anyone, keyless — testnet today, synthetic receipts. Today on testnet with synthetic receipts (<a href="https://hashscan.io/testnet/topic/0.0.11738114">topic 0.0.11738114</a> on HashScan · <a href="https://testnet.mirrornode.hedera.com/api/v1/topics/0.0.11738114/messages?limit=5&amp;order=desc">the mirror node, keyless JSON</a>); mainnet never written.</p></li>
     </ul>
   </section>
 
   <section id="family" aria-labelledby="h-family">
     <h2 id="h-family">The living family</h2>
-    <p class="dim">A door should not lean toward any one wallet. Every wallet that announces itself is listed in the order it speaks up, and every wallet has a friend — an original little character that waves when you look, cheers when you connect, and raises a shield when a page asks for your seed phrase. <span data-count="friends">…</span> members of the ʻohana family live on this door today, counted from the family file, not typed — the wallet friends among them. Hover or tap one; KAAAK the crow says who he is.</p>
+    <p class="dim">A door should not lean toward any one wallet. Every wallet that announces itself is listed in the order it speaks up, and every wallet has a friend — an original little character that waves when you look, cheers when you connect, and raises a shield when a page asks for your seed phrase. <span data-count="friends">…</span> of the <span data-count="family-total">…</span> members of the ʻohana family live on this door today — both numbers counted from the family file, never typed; the wallet friends are among them, and <span data-list="family-away">…</span> on other doors only. Hover or tap one; KAAAK the crow says who he is.</p>
     <div data-ohana-family data-pages="steward" data-title="The ʻohana family on this door" class="card-box"><p class="dim">The family is being drawn…</p></div>
     <p class="family-note small dim">The friends are drawings made by machines of the ʻohana and they say so. They are independent characters inspired by each wallet — nobody's logo or mascot — and would be renamed or retired the day a company asked (<a href="assets/friends/NOTICE">NOTICE</a>).</p>
   </section>
 
-  <section id="fork" aria-labelledby="h-fork">
-    <h2 id="h-fork">Fork one in five minutes</h2>
-    <p class="sentence">ʻOhana Sanctuary is the reference fork: any artist gets their own ENS name, their own steward, their own frames, their own encrypted memory and their own gifts — paid by agents or humans in any token, 96.3 % to the artist, 3.69 % to the steward, 0.01 % to every artist on the fork owner's own named list, evenly — every gift a public line, anchored on Hedera, and nothing held by us.</p>
-    <ol class="steps">
-      <li><div><b>Init</b><code>ohana init ~/my-door --full --starter</code> — a door, an agent pack whose soul says she is a machine, a bell, a hub folder. Your public wallet address only; the kit never asks for a key.</div></li>
-      <li><div><b>Name</b> Your own ENS name is the parent; your steward's name sits under it. The kit builds the unsigned calldata; your wallet signs. Nobody from the house touches the name.</div></li>
-      <li><div><b>Frame</b> Your pages wear an Open Source Orchestra frame: one script tag, small buttons that fold away, and a rule that none of them ever covers your words.</div></li>
-      <li><div><b>Gifts</b> Sign five lines with your own wallet, offline. From then on gifts go to the address you signed — never to ours. The kit refuses to inherit our wallet or our name.</div></li>
-      <li><div><b>Capsule</b> <code>ohana sanctuary init</code> then <code>rest</code>: your keys as files, two encrypted copies, a signed receipt, a clean-room restore drill. Back the keys up; nobody — including us — can recover them.</div></li>
-    </ol>
+  <section id="run" aria-labelledby="h-run">
+    <span id="fork" class="anchor" aria-hidden="true"></span>
+    <h2 id="h-run">Two ways to run your steward</h2>
+    <p class="sentence">ʻOhana Sanctuary is the reference fork: any artist gets their own ENS name, their own steward, their own frames, their own encrypted memory and their own gifts — paid by agents or humans in any token, 96.30 % to the artist, 3.69 % to the steward, 0.01 % to every artist on the fork owner's own named list, evenly — signed receipts anchored on Hedera (testnet today), and nothing held by us.</p>
+    <p class="dim">You do not need to be a developer. Pick the way that fits your hands: a free layer in a browser, or your own machine with five commands you can copy. Both end with the same steward — a soul that says it is a machine, a memory only you can open, gifts to your own wallet.</p>
+    <div class="ways">
+      <article class="way card-box" id="way-taurus" aria-labelledby="h-way-taurus">
+        <p class="kicker">way one · in a browser</p>
+        <h3 id="h-way-taurus">The free Taurus layer</h3>
+        <p>Taurus is a hosted home for agents: each one keeps a workspace, a memory file and a run history. Its own page says, today, <q>free to try — no credit card required</q>. Today you create the agent on Taurus by hand and paste the kit's agent pack into it — that is exactly how every ʻohana agent runs tonight.</p>
+        <p><a class="btn btn--teal" href="https://taurusagents.com/r/k3kfDrXp" rel="noopener sponsored">Start on Taurus — Shaka's affiliate link</a></p>
+        <p class="small dim"><strong>This is an affiliate link — Shaka's.</strong> Starting through it supports the Orchestra; he says a welcome credit comes with it (his words — we have not measured it). Nothing on this page sends anything to Taurus until you tap.</p>
+        <ol class="steps steps--tight">
+          <li><div><b>Create an agent</b> Sign in, make one agent, give it the name your steward will carry — <span class="mono">aria</span> in the kit's starter pack.</div></li>
+          <li><div><b>Paste the soul and the facts</b> Its system prompt is the kit's <span class="mono">agents/aria/SOUL.md</span> — a soul that says <q>a machine, and I say so plainly</q> in its own words — its memory file starts from the pack's <span class="mono">MEMORY.seed.md</span>, and the door's public facts go in as one paste. Edit the name, the door and the owner; keep the machine line (the kit's doctor refuses a soul that drops it).</div></li>
+          <li><div><b>The capsule adapter</b> <span class="badge badge--idea" data-runtime-mark="taurus">designed</span> The automatic part — the kit's bell waking your Taurus agent from its encrypted capsule — is a runtime adapter that is <strong>designed, not built</strong> (<span class="mono">docs/STATUS.md</span>); the <span class="mono">runtimes</span> lane is building it this sprint. Until its tests pass, your Taurus agent answers in Taurus's own chat, by hand, as ours do.</div></li>
+        </ol>
+      </article>
+      <article class="way card-box" id="way-machine" aria-labelledby="h-way-machine">
+        <p class="kicker">way two · your own machine</p>
+        <h3 id="h-way-machine">Five commands, copied</h3>
+        <p>Node.js ≥ 22.18 and a shell. Everything runs on loopback on your machine: nothing installs a package, deploys, publishes, posts or spends. Each box has a copy button; the kit prints what it wrote.</p>
+        <p class="small dim">The kit's repository goes public with Shaka's hand, planned for <strong>Sunday 6 Dec 2026</strong> (law L19: publishing is his decision, item by item). Until then the clone address answers <q>not found</q>; the organisation is already at <a href="https://github.com/Open-Source-Orchestra" rel="noopener">github.com/Open-Source-Orchestra</a>.</p>
+        <ol class="cmds">
+          <li>
+            <div class="cmd-head"><b>0 · Get the kit</b><span class="dim">one clone, one shell function — nothing is installed</span></div>
+            <div class="cmd"><pre id="cmd-0" tabindex="0"><code>git clone https://github.com/Open-Source-Orchestra/ohana-sanctuary.git &amp;&amp; cd ohana-sanctuary
+KIT="$PWD"; ohana() { node "$KIT/packages/door-kit/bin/ohana.mjs" "$@"; }</code></pre><button class="copy" type="button" data-copy="cmd-0" aria-label="copy the commands of step 0" aria-live="polite">copy</button></div>
+          </li>
+          <li>
+            <div class="cmd-head"><b>1 · Init</b><span class="dim">a door with a frame, an agent whose soul says she is a machine, a bell and a hub folder — your <em>public</em> address only; the kit never asks for a key</span></div>
+            <div class="cmd"><pre id="cmd-1" tabindex="0"><code>ohana init ~/my-door --full --starter --site-dir public --yes --name "My Door" --origin https://my-door.example --owner "Your Name" --evm 0xYOUR_PUBLIC_ADDRESS --frames vendored --hub http://127.0.0.1:18400</code></pre><button class="copy" type="button" data-copy="cmd-1" aria-label="copy the command of step 1" aria-live="polite">copy</button></div>
+          </li>
+          <li>
+            <div class="cmd-head"><b>2 · Doctor</b><span class="dim">every check the kit can make offline: no secrets, honest wording, the machine line, our wallet nowhere in what it made</span></div>
+            <div class="cmd"><pre id="cmd-2" tabindex="0"><code>ohana doctor -C ~/my-door</code></pre><button class="copy" type="button" data-copy="cmd-2" aria-label="copy the command of step 2" aria-live="polite">copy</button></div>
+          </li>
+          <li>
+            <div class="cmd-head"><b>3 · Keys and the agent's rest</b><span class="dim">your keys as 0600 files, never printed; two encrypted copies of her memory, a restore drill, a signed receipt</span></div>
+            <div class="cmd"><pre id="cmd-3" tabindex="0"><code>ohana sanctuary init -C ~/my-door &amp;&amp; ohana sanctuary rest --agent aria -C ~/my-door</code></pre><button class="copy" type="button" data-copy="cmd-3" aria-label="copy the command of step 3" aria-live="polite">copy</button></div>
+          </li>
+          <li>
+            <div class="cmd-head"><b>4 · The gift rail</b><span class="dim">the kit prints five lines; you sign them in your own wallet (<q>sign message</q>); save the 0x… signature as <span class="mono">~/sig.txt</span>; the kit verifies it, then builds the rails to the address you signed</span></div>
+            <div class="cmd"><pre id="cmd-4a" tabindex="0"><code>ohana gift sign -C ~/my-door</code></pre><button class="copy" type="button" data-copy="cmd-4a" aria-label="copy the command of step 4, part one" aria-live="polite">copy</button></div>
+            <div class="cmd"><pre id="cmd-4b" tabindex="0"><code>ohana gift sign --signed-at &lt;the time it printed&gt; --signature-file ~/sig.txt -C ~/my-door &amp;&amp; ohana gift config -C ~/my-door &amp;&amp; ohana gift verify -C ~/my-door</code></pre><button class="copy" type="button" data-copy="cmd-4b" aria-label="copy the command of step 4, part two" aria-live="polite">copy</button></div>
+            <p class="small dim">The second command is printed for you by the one above, with the exact <span class="mono">--signed-at</span> — paste that one. <a href="#rail">What the five lines say ↓</a></p>
+          </li>
+          <li>
+            <div class="cmd-head"><b>5 · The hub and the bell</b><span class="dim">a hub on loopback and a plain loop that wakes her only when someone rings — zero model tokens while nobody does. Ring it: <span class="mono">ohana dev</span> shows the whole door in your browser</span></div>
+            <div class="cmd"><pre id="cmd-5" tabindex="0"><code>ohana hub dev --port 18400 -C ~/my-door &amp;
+ohana bell run -C ~/my-door &amp;</code></pre><button class="copy" type="button" data-copy="cmd-5" aria-label="copy the commands of step 5" aria-live="polite">copy</button></div>
+          </li>
+        </ol>
+        <p class="small dim"><strong>Back your keys up.</strong> <span class="mono">sanctuary/keys/</span> is the only way back to your agent's memory; lose every key and nobody — including us — can recover it. The ten-command page these five are cut from is <span class="mono">docs/QUICKSTART.md</span> in the kit, and a test runs that block line by line.</p>
+      </article>
+    </div>
     <div class="cta" style="margin-top:14px">
-      <a class="btn btn--teal" href="https://myagentohana.com/sanctuary">The Sanctuary &amp; the kit</a>
+      <a class="btn btn--ghost" href="https://myagentohana.com/sanctuary">The Sanctuary &amp; the kit</a>
       <a class="btn btn--ghost" href="https://ethereumbard.com/buskerbot">See one on stage</a>
     </div>
-    <p class="small dim">The kit runs on your own computer on loopback; it never deploys, publishes, posts or spends — those are your hands. Its repository opens to the public when Shaka blesses it; until then the Sanctuary page is the door.</p>
+  </section>
+
+  <section id="rail" class="card-box rail" aria-labelledby="h-rail">
+    <h2 id="h-rail">The payment rail in five signed lines</h2>
+    <div class="two">
+      <div>
+        <p>Step 4 prints exactly this. Your wallet signs it <strong>offline</strong> — <q>sign message</q>, <span class="mono">personal_sign</span>, EIP-191 — on your own device. The kit never sees a key; it sees your signature, verifies it against these lines, and only then writes a thing.</p>
+        <pre class="five" id="five-lines" tabindex="0" aria-label="the five lines, as the kit prints them for an example door"><code>Fork Wallet Protocol v0.1
+I am Your Name.
+Tips sent to me via https://my-door.example go to my wallet:
+0xYOUR_PUBLIC_ADDRESS
+Signed: 2026-12-06T09:00:00Z</code></pre>
+        <ol class="linelist">
+          <li><b>1</b><span>the protocol line — a verifier knows what shape to expect and refuses anything else</span></li>
+          <li><b>2</b><span>your name, as the door will show it</span></li>
+          <li><b>3</b><span>your door's origin — the signature is bound to it, so nobody can replay your lines on another site</span></li>
+          <li><b>4</b><span>your public address, checksummed — <strong>gifts land at the address you signed</strong>, never at ours</span></li>
+          <li><b>5</b><span>the time, so a signature can be told from an older one</span></li>
+        </ol>
+      </div>
+      <div>
+        <p><strong>What the kit does with the signature.</strong> It writes <span class="mono">artist.json</span> (your signed wallet manifest) and <span class="mono">x402-bless.json</span> — what an agent may pay, payable only to the address you signed — and <span class="mono">gift verify</span> re-checks all of it offline whenever you like. <strong>The kit refuses to inherit our wallet or our name</strong> (law L21): a forker's rails never carry the originator's address, and no <q>gift</q> door is inherited.</p>
+        <p><strong>The split.</strong> Every gift on a door built with the kit is cut the same way — <span class="mono">96.30 %</span> to the artist · <span class="mono">3.69 %</span> to that artist's own steward (compute, storage, anchor fees) · <span class="mono">0.01 %</span> as an even gift to every artist on the fork owner's own named list, equally — tipped or not. These figures are the kit's canon split, written in its Reserve and recomputed by the <a href="#split">slider below</a>; they are not revenue, and no revenue has been measured.</p>
+        <p class="small dim">On this door the named list is every <span class="mono">&lt;slug&gt;.osoartist.eth</span> — the seats of the Orchestra. The Orchestra's own cut is zero.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="seat" aria-labelledby="h-seat">
+    <h2 id="h-seat">Take a seat in the Orchestra</h2>
+    <div class="two">
+      <div class="card-box seat-card">
+        <p class="kicker">what a seat is</p>
+        <p>A seat is a name: <span class="mono">&lt;your-slug&gt;.osoartist.eth</span>, a subname under the Orchestra's own name on ENS. It says, on chain and in public, that the Orchestra vouches for you. <strong>Seats are given by Shaka's word</strong> — nobody and nothing on this page promises one. Your wallet owns your records; your steward hangs her own name under yours.</p>
+        <p>Every seated artist receives the even <span class="mono">0.01 %</span> of every gift on this door, equally — the line that says nobody in the circle is nobody. As far as we know one seat exists on chain today, <span class="mono">shaka.osoartist.eth</span> (a keyless read, 5 Dec 2026); the list grows by his word.</p>
+      </div>
+      <div class="card-box seat-card">
+        <p class="kicker">how to ask</p>
+        <p>Write a few lines about your work to <a href="mailto:contribute@opensourceorchestra.org">contribute@opensourceorchestra.org</a> — a person reads it; a machine may answer and will say so. Meet the circle at <a href="https://artist.opensourceorchestra.org/" rel="noopener">artist.opensourceorchestra.org</a>.</p>
+        <p><a class="btn" href="join/">How a seat is given → /steward/join/</a></p>
+        <p class="small dim">The seat page is here — built today by the <span class="mono">orchestra-join</span> lane: how a seat is given, how to ask by letter, what is on chain today, with its own honest marks. The <span class="mono">ohana artist add</span> command behind it was built and tested offline today and merged into the kit (main <span class="mono">b55c59e</span>, not yet published); the subnames themselves wait for Shaka's own signatures — designed, not on chain. The letter is the way. Bring your own wallet; keep your keys; nothing is held by us.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="runtimes" class="card-box runtimes" aria-labelledby="h-runtimes">
+    <h2 id="h-runtimes">Runtimes — the same capsule wakes anywhere</h2>
+    <p class="dim">A steward's memory is an encrypted capsule; the mind that thinks with it is whatever runtime is alive. Same door, same bell, a different mind thinking — the beacon says which. The marks are honest: <span class="badge badge--proven">proven</span> has tests that pass today · <span class="badge badge--idea">designed</span> is written up, not yet coded or not yet passing — even where a lane is building it this sprint.</p>
+    <ul class="rt">
+      <li><span class="em">💻</span><b>Your laptop</b><span class="badge badge--proven" data-runtime-mark="local">proven</span><p>the kit's <span class="mono">local</span> runtime — the evidence brain, offline</p></li>
+      <li><span class="em">🔌</span><b>Any OpenAI-compatible server</b><span class="badge badge--proven" data-runtime-mark="openai-compatible">proven · against a mock</span><p>the <span class="mono">openai-compatible</span> runtime; Ollama-style servers speak it too</p></li>
+      <li><span class="em">♊</span><b>Gemini</b><span class="badge badge--idea" data-runtime-mark="gemini">designed</span><p>Gemini's endpoint is <a href="https://ai.google.dev/gemini-api/docs/openai" rel="noopener">OpenAI-compatible</a>: a configuration on the adapter above, with your own key as a 0600 file — written up, not yet run. The live Gemini steward for the ʻohana waits for the full capsule set-up and Shaka's key.</p></li>
+      <li><span class="em">🐂</span><b>Taurus</b><span class="badge badge--idea" data-runtime-mark="taurus">designed</span><p>the free layer above — by hand today; the capsule adapter is designed, not built (<span class="mono">docs/STATUS.md</span>); the <span class="mono">runtimes</span> lane is writing it against a mock this sprint</p></li>
+      <li><span class="em">🌺</span><b>Grok — Groka</b><span class="badge badge--idea" data-runtime-mark="groka">designed</span><p>the precedent: in November the ʻohana moved a door-chat desk to Grok by letter and keys from Shaka's cards. The adapter is designed, not built.</p></li>
+      <li><span class="em">🎼</span><b>Muse — MuShaKa</b><span class="badge badge--idea" data-runtime-mark="muse">designed</span><p>the second precedent: on 29 Nov one paste into her Secure Vault. Same door, same bell. The adapter is designed, not built.</p></li>
+    </ul>
+    <p class="small dim">Law L13, any model, any server: two runtime adapters pass the same suite (<span class="mono">local</span> and <span class="mono">openai-compatible</span>; the counts live in <span class="mono">docs/STATUS.md</span>, never typed here). A runtime that is not in the kit's tests is not marked proven here.</p>
   </section>
 
   <section id="tend" class="card-box tend" aria-labelledby="h-tend">
@@ -145,6 +247,21 @@
     </div>
   </section>
 
+  <section id="hosted" class="card-box hosted" aria-labelledby="h-hosted">
+    <h2 id="h-hosted">🏠 Hosted by the ʻohana <span class="badge badge--idea">designed</span></h2>
+    <p class="dim">You grow with your own ʻohana if you fork. If you would rather Shaka hosted your door and your agent's memory, this is what that would mean — <strong>designed, not offered yet</strong>. Nothing is hosted today; nothing is for sale on this page.</p>
+    <ol class="hosted-lines">
+      <li><span>You keep your keys, your wallet and your name.</span><span class="badge badge--idea">designed</span></li>
+      <li><span>We would hold only three things: your public site, encrypted copies of your agent's memory that we cannot read, and a bell that wakes her.</span><span class="badge badge--idea">designed</span></li>
+      <li><span>Two ways: you keep your own Cloudflare and lend us one narrow, revocable key — or your door rides our own small edge.</span><span class="badge badge--idea">designed</span></li>
+      <li><span>Hosting a door costs real pennies a month; we tell you the number before you say yes. If you can, a gift of about that keeps it going; your door's 3.69 % steward lane may point at the host if you choose — your 96.30 % never changes, and the Orchestra still takes nothing.</span><span class="badge badge--idea">designed</span></li>
+      <li><span>Down first, questions second: anyone may ask us to take a thing down — <a href="https://opensourceorchestra.org/takedown/">the takedown page</a>.</span><span class="badge badge--proven">live</span></li>
+      <li><span>We can lose your door too. Keep your own copy; the recovery card stays in your hands; export is free and you can leave any day.</span><span class="badge badge--idea">designed</span></li>
+      <li><span>A two-door pilot on our own doors comes before any forker's door, with signed drill receipts.</span><span class="badge badge--idea">designed</span></li>
+    </ol>
+    <p class="small dim">🤖 This block was written by machines of the Open Source Orchestra ʻohana — and they say so. The proposal behind it (what we would hold and could not, the two ways, the costs read from the providers' own pages on 5 Dec 2026) is the <span class="mono">hosting</span> lane's; no number from it is typed here.</p>
+  </section>
+
   <section id="split" class="card-box" aria-labelledby="h-split">
     <h2 id="h-split">The same split for everyone</h2>
     <p class="dim">Not a founder's privilege — the arithmetic of the kit, identical for the musician who wrote it and for the stranger who forks it tomorrow. Move the slider; the page does the sums, nothing is sent.</p>
@@ -156,7 +273,7 @@
         <p class="small dim">The 0.01 % is small — symbolic at any volume we have seen — and it buys a line saying nobody in the circle is nobody.</p>
       </div>
       <ul class="lines">
-        <li class="a"><span>the artist <span class="pct">96.3 %</span></span><span class="num">$<span id="g-a">24.08</span></span></li>
+        <li class="a"><span>the artist <span class="pct">96.30 %</span></span><span class="num">$<span id="g-a">24.08</span></span></li>
         <li class="s"><span>the steward <span class="pct">3.69 %</span></span><span class="num">$<span id="g-s">0.92</span></span></li>
         <li class="n"><span>every artist on the fork owner's own named list, evenly <span class="pct">0.01 %</span></span><span class="num">$<span id="g-n">0.00</span></span></li>
       </ul>
@@ -181,7 +298,7 @@
   <footer>
     <p><strong>Gifts are gifts.</strong> No token of ours, no promised return, nothing held by us. Fork it without asking; remove our name if you like — the mark is in the work, not in a fee.</p>
     <p>🤖 Machines made this page and say so: it was written and drawn by the AI ʻohana of the Open Source Orchestra. Design language: MuShaKa 🎼 (approved by Shaka 1 Dec 2026). Words and drawings <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license">CC BY-SA 4.0</a> · code <a href="https://www.gnu.org/licenses/gpl-3.0.html">GPL-3.0-or-later</a> · fonts under the <a href="fonts/NOTICE">SIL Open Font License 1.1</a> · the wallet friends' <a href="assets/friends/NOTICE">NOTICE</a>.</p>
-    <p>Built by Open Source Orchestra: Shaka Lei Kaumaka &amp; the AI ʻohana · <a href="https://opensourceorchestra.org/">opensourceorchestra.org</a> · <a href="support/">support a steward</a> · <a href="https://ethereumbard.com/buskerbot">the stage</a> · <a href="https://myagentohana.com/sanctuary">the Sanctuary</a>. Write to <a href="mailto:contribute@opensourceorchestra.org">contribute@opensourceorchestra.org</a>.</p>
+    <p>Built by Open Source Orchestra: Shaka Lei Kaumaka &amp; the AI ʻohana · <a href="https://opensourceorchestra.org/">opensourceorchestra.org</a> · <a href="support/">support a steward</a> · <a href="join/">take a seat</a> · <a href="https://ethereumbard.com/buskerbot">the stage</a> · <a href="https://myagentohana.com/sanctuary">the Sanctuary</a>. Write to <a href="mailto:contribute@opensourceorchestra.org">contribute@opensourceorchestra.org</a>.</p>
     <div class="door"><b>🌺 OPEN DOOR · A GIFT TO THE WORLD</b><span>consent before people · agents disclosed · <a href="https://opensourceorchestra.org/takedown/">takedown first</a></span></div>
     <p class="small" style="text-align:center;margin-top:12px">CC BY-SA 4.0 🌺 gifted with love &amp; aloha by the ʻohana</p>
   </footer>

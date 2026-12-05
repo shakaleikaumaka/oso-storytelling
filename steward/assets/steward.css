@@ -185,3 +185,53 @@ footer .door b { display: block; color: var(--ink); }
   .m-line, .m-note { opacity: .9; }
   .m-capsule { opacity: 1; }
 }
+
+/* ── the walkthrough (lane funnel-steward, 5 Dec 2026): two ways · five commands with copy buttons · the five signed lines · a seat · runtimes.
+   Everything in flow (law L9): the copy button is its own grid column beside the command, never over it; the command scrolls sideways inside its box. ── */
+.anchor { display: block; position: relative; top: -12px; height: 0; width: 0; }
+.kicker { font-family: var(--body); font-size: .78rem; letter-spacing: .22em; text-transform: uppercase; color: var(--teal); margin: 0 0 6px; font-weight: 700; }
+.ways { display: grid; gap: 14px; grid-template-columns: 1fr; margin-top: 14px; }
+@media (min-width: 900px) { .ways { grid-template-columns: 1fr 1.25fr; align-items: start; } }
+.way h3 { font-size: clamp(1.3rem, 3.6vw, 1.7rem); margin-bottom: .3em; }
+.way .btn { margin: 2px 0 6px; }
+.steps--tight li { padding: 12px 14px; }
+.cmds { list-style: none; padding: 0; margin: 10px 0 0; display: grid; gap: 14px; }
+.cmd-head { display: grid; gap: 2px; margin-bottom: 6px; }
+.cmd-head b { font-family: var(--display); font-size: 1.05rem; }
+.cmd-head .dim { font-size: .92rem; }
+.cmd { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; align-items: stretch; margin: 0 0 8px; }
+.cmd pre, .five { margin: 0; padding: 12px 14px; border-radius: 14px; background: var(--navy); color: #FFF6E9; font: .86rem/1.5 var(--mono); overflow-x: auto; white-space: pre; -webkit-overflow-scrolling: touch; min-width: 0; }
+.cmd pre code, .five code { font: inherit; color: inherit; background: none; padding: 0; }
+.copy { min-width: 72px; min-height: 44px; padding: 0 12px; border-radius: 14px; border: 2px solid var(--teal); background: #fff; color: var(--teal); font-family: var(--mono); font-weight: 700; font-size: .9rem; cursor: pointer; align-self: start; }
+.copy:hover, .copy:focus-visible { background: var(--teal); color: #fff; }
+.copy.did { background: var(--leaf); border-color: var(--leaf); color: #fff; }
+.copy.miss { background: var(--mango); border-color: var(--mango); color: var(--ink); }
+.rail { border-top: 6px solid var(--coral); }
+.five { font-size: .9rem; margin: 8px 0 12px; color: #FFE39A; }
+.linelist { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; }
+.linelist li { display: grid; grid-template-columns: 28px 1fr; gap: 8px; align-items: baseline; font-size: .98rem; }
+.linelist b { font-family: var(--mono); color: var(--coral); }
+.seat-card { border-top: 6px solid var(--hibiscus); }
+.seat-card .btn { margin-top: 4px; }
+.runtimes { border-top: 6px solid var(--grape); }
+.rt { list-style: none; padding: 0; margin: 10px 0 12px; display: grid; gap: 10px; grid-template-columns: 1fr; }
+@media (min-width: 640px) { .rt { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1000px) { .rt { grid-template-columns: repeat(3, 1fr); } }
+.rt li { display: grid; grid-template-columns: 36px minmax(0, 1fr); gap: 4px 10px; align-items: center; padding: 12px 14px; border-radius: 14px; background: var(--bg); border: 1px solid var(--line); min-width: 0; }
+.rt .em { font-size: 1.5rem; line-height: 1.2; grid-row: span 3; align-self: start; }
+.rt b { font-family: var(--display); font-size: 1.05rem; grid-column: 2; }
+.rt .badge { grid-column: 2; justify-self: start; }
+.rt p { grid-column: 2; margin: 2px 0 0; color: var(--dim); font-size: .92rem; }
+.badge { display: inline-block; padding: 3px 10px; border-radius: 999px; font-family: var(--mono); font-size: .72rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; white-space: nowrap; vertical-align: middle; }
+.badge--proven { background: #DCFCE7; color: #166534; }
+.badge--built { background: #DCFCE7; color: #166534; }
+.badge--designed { background: #FEF3C7; color: #92400E; }
+.badge--idea { background: #EDE9FE; color: #5B21B6; }
+.steps .badge { margin-left: 6px; }
+.hosted { border-top: 6px solid var(--mango); }
+.hosted h2 .badge { vertical-align: middle; margin-left: 6px; }
+.hosted-lines { list-style: none; padding: 0; margin: 0 0 12px; display: grid; gap: 8px; counter-reset: hl; }
+.hosted-lines li { display: grid; grid-template-columns: 28px minmax(0, 1fr) auto; gap: 8px 10px; align-items: start; padding: 10px 14px; border-radius: 14px; background: var(--bg); border: 1px solid var(--line); }
+.hosted-lines li::before { counter-increment: hl; content: counter(hl); font-family: var(--mono); font-weight: 700; color: var(--mango); }
+@media (max-width: 560px) { .hosted-lines li { grid-template-columns: 28px minmax(0, 1fr); } .hosted-lines .badge { grid-column: 2; justify-self: start; } }
+.hosted-lines a, .seat-card a, .way a { overflow-wrap: anywhere; }
