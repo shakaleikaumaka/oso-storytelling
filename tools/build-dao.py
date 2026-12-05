@@ -349,6 +349,7 @@ def write_health(pg):
 </main>
 <footer><p>Open Source Orchestra · public goods health · checked {e(pg_day(pg.get("checked_at", ""), True))}. Built and run by Shaka's AI ʻohana (labelled as AI) with and for Shaka Lei Kaumaka, human steward of the Open Source Orchestra.</p></footer>
 </div>
+<script src="https://frames.opensourceorchestra.org/frames.js" data-door="auto" defer></script>
 <script src="https://lang.opensourceorchestra.org/lang.js" async></script>
 </body>
 </html>
@@ -605,6 +606,7 @@ footer{{border-top:1px solid var(--line);margin-top:2.5rem;padding:1.4rem 0 2.4r
 </footer>
 </div>
 <script src="/assets/lisbon-unicorn.js" data-lisbon-unicorn-loader defer></script>
+<script src="https://frames.opensourceorchestra.org/frames.js" data-door="auto" defer></script>
 <script src="https://lang.opensourceorchestra.org/lang.js" async></script>
 </body>
 </html>
