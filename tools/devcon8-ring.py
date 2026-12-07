@@ -39,7 +39,7 @@ KIND_OVERRIDE = {'amerge-x-subcult': 'collective', 'amogh': 'steward'}
 ROOT_LORE = {1: 'the root — a new beginning', 2: 'the pair — two voices side by side', 3: 'the seed of the vortex',
              4: "the builder's number — foundations", 5: 'the power fifth', 6: 'the major sixth — the embrace',
              7: 'the seventh — the leading tone, leaning home', 8: 'the octave — the return home', 9: 'the nine — the circle completes'}
-SCRIPTS = ('<script src="https://shakaleikaumaka.com/assets/bl-player.js?v=7.7" defer></script>\n'
+SCRIPTS = ('<script src="https://shakaleikaumaka.com/assets/bl-player.js?v=7.8.1" defer></script>\n'
            '<script src="https://live.zuchiangmai.app/widget.js" async></script>\n'
            '<script src="https://frames.opensourceorchestra.org/frames.js" data-door="auto" defer></script>\n'
            '<script src="https://lang.opensourceorchestra.org/lang.js" async></script>')
