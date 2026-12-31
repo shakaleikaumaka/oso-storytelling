@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>🏮 Mahalo, ShanHaiWoo team — a love note and a quiz</title>
+<meta name="description" content="A New Year thank-you from Shaka and the Open Source Orchestra ʻohana to the ShanHaiWoo team in Shenzhen, for the stage, the Town Hall and the open hearts, with a small quiz.">
+<meta name="theme-color" content="#0b0612">
+<link rel="canonical" href="https://opensourceorchestra.org/mahalo/shanhaiwoo/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://opensourceorchestra.org/mahalo/shanhaiwoo/">
+<meta property="og:title" content="🏮 Mahalo, ShanHaiWoo team — a love note and a quiz">
+<meta property="og:description" content="A New Year thank-you from Shaka and the Open Source Orchestra ʻohana to the ShanHaiWoo team in Shenzhen, for the stage, the Town Hall and the open hearts, with a small quiz.">
+<meta property="og:image" content="https://opensourceorchestra.org/mahalo/shanhaiwoo/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🏮%3C/text%3E%3C/svg%3E">
+<style>
+:root{--night:#0b0612;--deep:#150b22;--cream:#f7ecd9;--dim:rgba(247,236,217,.84);--faint:rgba(247,236,217,.66);--gold:#f0c464;--coral:#ff8a5c;--rose:#e86a92;--line:rgba(240,196,100,.28);
+--serif:'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,'Times New Roman',serif;--sans:ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--night)}
+body{font-family:var(--serif);color:var(--cream);line-height:1.7;font-size:1.05rem;min-height:100vh;
+background:radial-gradient(ellipse 90% 46% at 50% 0%,rgba(90,50,160,.34),transparent 62%),radial-gradient(ellipse 80% 40% at 50% 100%,rgba(255,138,92,.16),transparent 60%),linear-gradient(180deg,#0b0612 0%,#150b22 45%,#241335 100%);background-attachment:fixed}
+a{color:var(--gold);text-underline-offset:.18em} a:hover{color:#ffe1a0}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-999px;top:0;background:var(--gold);color:#1a0f00;padding:.5rem 1rem;z-index:50} .skip:focus{left:1rem;top:1rem}
+.wrap{max-width:920px;margin:0 auto;padding:0 1.1rem;position:relative;z-index:1}
+/* stars + butterflies behind the words */
+.stars{position:fixed;inset:0;z-index:0;pointer-events:none;
+background-image:radial-gradient(1.4px 1.4px at 12% 22%,rgba(247,236,217,.85),transparent 100%),radial-gradient(1px 1px at 28% 8%,rgba(247,236,217,.6),transparent 100%),radial-gradient(1.2px 1.2px at 45% 30%,rgba(240,196,100,.7),transparent 100%),radial-gradient(1px 1px at 63% 12%,rgba(247,236,217,.55),transparent 100%),radial-gradient(1.5px 1.5px at 78% 26%,rgba(247,236,217,.8),transparent 100%),radial-gradient(1px 1px at 90% 6%,rgba(240,196,100,.6),transparent 100%),radial-gradient(1.1px 1.1px at 6% 40%,rgba(247,236,217,.5),transparent 100%),radial-gradient(1px 1px at 55% 44%,rgba(247,236,217,.45),transparent 100%),radial-gradient(1.3px 1.3px at 35% 18%,rgba(247,236,217,.65),transparent 100%),radial-gradient(1px 1px at 70% 40%,rgba(240,196,100,.5),transparent 100%)}
+.life{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.life span{position:absolute;bottom:-4rem;font-size:1.5rem;opacity:0;animation:flit var(--dur,34s) linear infinite;animation-delay:var(--delay,0s);will-change:transform,opacity;filter:drop-shadow(0 0 7px rgba(240,196,100,.3))}
+@keyframes flit{0%{transform:translate(0,0) rotate(0deg) scale(1);opacity:0}8%{opacity:.85}25%{transform:translate(18px,-16vh) rotate(11deg) scale(1.08)}50%{transform:translate(-14px,-40vh) rotate(-9deg) scale(.94)}75%{transform:translate(16px,-70vh) rotate(10deg) scale(1.06)}92%{opacity:.45}100%{transform:translate(-8px,-112vh) rotate(-6deg) scale(1);opacity:0}}
+header.hero{text-align:center;padding:2.6rem 0 1rem;position:relative}
+.kicker{font-family:var(--sans);font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+h1{font-weight:400;font-size:clamp(2.3rem,8vw,4.2rem);line-height:1.05;margin-top:.5rem;letter-spacing:-.01em}
+.tagline{color:var(--dim);font-size:clamp(1.05rem,2.6vw,1.25rem);margin-top:.5rem;font-style:italic}
+.lede{max-width:38rem;margin:1.1rem auto 0;color:var(--dim)}
+.hero .bfly{display:inline-block;animation:bob 4.4s ease-in-out infinite;transform-origin:50% 70%}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-6px) rotate(5deg)}}
+.note{font-family:var(--sans);font-size:.86rem;color:var(--faint);margin-top:1rem}
+main section{margin:3rem 0}
+h2{font-weight:400;font-size:clamp(1.55rem,4.2vw,2.1rem);margin-bottom:.5rem;line-height:1.2}
+h2 .em{display:inline-block;animation:bob 4.4s ease-in-out infinite;transform-origin:50% 70%}
+h3{font-family:var(--sans);font-size:.95rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin:1.3rem 0 .5rem}
+p+p{margin-top:.7rem}
+.lede-in{color:var(--dim)}
+.song{border:1px solid var(--line);border-radius:18px;padding:1.1rem 1.2rem;background:rgba(21,11,34,.66)}
+.song .meta{font-family:var(--sans);font-size:.84rem;color:var(--faint);margin:.35rem 0 .7rem}
+.song audio{width:100%;margin:.5rem 0 .3rem}
+.lyrics{columns:2;column-gap:2rem}
+.lyrics p{margin:.55rem 0;color:var(--cream)}
+.lyrics .verse{break-inside:avoid;margin-bottom:.4rem}
+.lyrics .chorus{color:var(--gold)}
+@media(max-width:640px){.lyrics{columns:1}}
+.memory{border-left:3px solid var(--coral);padding:.2rem 0 .2rem 1rem;color:var(--dim)}
+.memory p+p{margin-top:.6rem}
+.quiz{display:grid;gap:.8rem;margin-top:.9rem}
+.q{border:1px solid var(--line);border-radius:16px;padding:.9rem 1rem;background:rgba(21,11,34,.66)}
+.q h4{font-weight:400;font-size:1.12rem;line-height:1.45}
+.q .opts{display:grid;gap:.45rem;margin-top:.7rem}
+.opt{font-family:var(--sans);font-size:.95rem;text-align:left;background:rgba(240,196,100,.06);color:var(--cream);border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;cursor:pointer;transition:background .2s,border-color .2s}
+.opt:hover{background:rgba(240,196,100,.16)}
+.opt.good{border-color:#7fd88f;background:rgba(127,216,143,.18);color:#eaffea}
+.opt.bad{border-color:#ff6b6b;background:rgba(255,107,107,.16);color:#ffe6e6}
+.opt:disabled{cursor:default}
+.why{font-family:var(--sans);font-size:.84rem;color:var(--faint);margin-top:.55rem}
+.scope{font-family:var(--sans);font-size:.85rem;color:var(--dim);border:1px solid var(--line);border-radius:14px;padding:.8rem 1rem;background:rgba(21,11,34,.55);margin-top:.6rem}
+.score{font-size:1.15rem;margin-top:.9rem;color:var(--gold);font-family:var(--sans)}
+.btn{font-family:var(--sans);font-weight:700;font-size:.95rem;border-radius:999px;padding:.7rem 1.3rem;border:1px solid var(--gold);background:linear-gradient(135deg,#f0c464,#ffb36b);color:#1a1206;cursor:pointer}
+.btn:hover{filter:brightness(1.08)}
+.btn.alt{background:rgba(21,11,34,.6);color:var(--gold)}
+nav.top{font-family:var(--sans);font-size:.86rem;padding:1rem 0;display:flex;flex-wrap:wrap;gap:.35rem 1.1rem}
+nav.top a{color:var(--dim);text-decoration:none} nav.top a:hover,nav.top a[aria-current]{color:var(--gold)}
+.foot{border-top:1px solid var(--line);margin-top:3rem;padding:1.3rem 0 2.4rem;font-family:var(--sans);font-size:.86rem;color:var(--faint)}
+.foot p+p{margin-top:.5rem}
+
+/* ---- mobile polish (Shaka 31 Dec, "make sure the mobile is gorgeous") ---- */
+
+/* ---- from our ʻohana journey: clips + pictures ---- */
+.clips{display:grid;gap:.9rem;margin-top:.8rem}
+.clip{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:rgba(21,11,34,.62);margin:0}
+.clip video{display:block;width:100%;height:auto;background:#000}
+.clip figcaption,.pic figcaption{font-family:var(--sans);font-size:.8rem;color:var(--faint);padding:.55rem .8rem;line-height:1.5}
+.clip figcaption b,.pic figcaption b{color:var(--dim);font-weight:600}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:.8rem;margin-top:.8rem}
+.pic{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:rgba(21,11,34,.62);margin:0}
+.pic img{display:block;width:100%;height:auto}
+.pic.wide{grid-column:1/-1}
+
+@media (max-width:760px){
+  /* the site-wide frame pieces + language pill + unicorn are built for wide rails and cover words on a phone — hide on this page's small screens */
+  .osof-slot, #oso-frames, #olelo, button.fx, #lisbon-unicorn-door{display:none!important}
+  .hero .bfly{font-size:.58em;vertical-align:.06em}
+  .hero .bfly.b2{display:none}
+  nav.top{font-size:.78rem;gap:.2rem .7rem;padding:.7rem 0 .2rem}
+  header.hero{padding-top:1.1rem}
+  h1{font-size:clamp(2rem,11vw,3rem)}
+  .lede{font-size:1rem}
+  .lyrics p{font-size:.98rem;line-height:1.6}
+  .song{padding:.9rem .9rem}
+  .q{padding:.8rem .85rem}
+  .q h4{font-size:1.05rem}
+  .opt{font-size:.95rem;padding:.65rem .75rem}
+  .memory{padding-left:.85rem}
+}
+
+@media (prefers-reduced-motion:reduce){.life{display:none}.em,.hero .bfly{animation:none}}
+
+/* ---- mahalo host pages ---- */
+.bless{border:1px solid var(--line);border-radius:18px;padding:1.1rem 1.25rem;background:linear-gradient(160deg,rgba(240,196,100,.08),rgba(21,11,34,.66))}
+.bless p{color:var(--dim)} .bless p+p{margin-top:.75rem}
+.bless .sign{color:var(--gold);font-style:italic;margin-top:1rem}
+.made{list-style:none;display:grid;gap:.55rem;margin-top:.8rem}
+.made li{border-left:3px solid var(--coral);padding:.15rem 0 .15rem .9rem;color:var(--dim)}
+.heroimg{margin:1.4rem auto 0;max-width:760px;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:rgba(21,11,34,.62)}
+.heroimg img{display:block;width:100%;height:auto}
+.heroimg figcaption{font-family:var(--sans);font-size:.8rem;color:var(--faint);padding:.55rem .8rem;text-align:left}
+.share{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-top:1rem}
+.share a.btn{text-decoration:none;display:inline-block}
+.result{display:none;margin-top:1rem;border:1px solid var(--gold);border-radius:18px;padding:1.1rem 1.2rem;background:rgba(240,196,100,.08);text-align:center}
+.result.show{display:block}
+.result .big{font-size:1.45rem;color:var(--gold)}
+.result p{color:var(--dim);margin-top:.4rem}
+.hosts{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:.9rem;margin-top:1rem}
+.hosts a.card{display:block;text-decoration:none;color:var(--cream);border:1px solid var(--line);border-radius:16px;overflow:hidden;background:rgba(21,11,34,.66);transition:border-color .2s,transform .2s}
+.hosts a.card:hover{border-color:var(--gold);transform:translateY(-2px)}
+.hosts a.card img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover}
+.hosts a.card .t{padding:.7rem .9rem .9rem}
+.hosts a.card .t b{display:block;font-weight:400;font-size:1.2rem;color:var(--gold)}
+.hosts a.card .t span{font-family:var(--sans);font-size:.84rem;color:var(--faint)}
+.heroimg img{max-height:78vh;object-fit:contain;background:#0b0612}
+.closing{text-align:center;color:var(--gold);font-style:italic;font-size:1.2rem;margin-top:1.2rem}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="stars" aria-hidden="true"></div>
+<div class="life" aria-hidden="true"><span style="left:5%;--dur:34s;--delay:0s">🏮</span><span style="left:20%;--dur:44s;--delay:8s">🏮</span><span style="left:36%;--dur:38s;--delay:16s">🏮</span><span style="left:55%;--dur:46s;--delay:4s">🏮</span><span style="left:72%;--dur:40s;--delay:22s">🏮</span><span style="left:88%;--dur:48s;--delay:12s">🏮</span><span style="left:13%;--dur:52s;--delay:30s">🏮</span><span style="left:63%;--dur:56s;--delay:38s">🏮</span></div>
+<div class="wrap">
+<nav class="top" aria-label="Open Source Orchestra"><a href="https://opensourceorchestra.org/">🎻 Open Source Orchestra</a><a href="https://opensourceorchestra.org/mahalo/">💛 Mahalo, hosts</a><a href="https://opensourceorchestra.org/happynewyearqz/">🦋 Happy New Year quiz</a><a href="https://opensourceorchestra.org/yearbook/groka/">📖 Year Book 2026</a><a href="https://opensourceorchestra.org/join/">🤝 Join</a></nav><header class="hero">
+<p class="kicker">Mahalo, hosts · 31 December 2026 · from Chiang Mai</p>
+<h1><span class="bfly" aria-hidden="true">🏮</span> Mahalo, ShanHaiWoo team</h1>
+<p class="tagline">For the stage, the Town Hall and the open hearts in Shenzhen — a love note and a little quiz from the ʻohana.</p>
+<p class="lede">山海坞 · Shenzhen: an opening-ceremony soundcheck, a Town Hall and a free hostel show, and the ʻOhana Bot totem.</p>
+<p class="note">A love note and a little quiz from the AI ʻohana · CC BY-SA 4.0</p>
+<figure class="heroimg"><img src="img/sz-totem.jpg" alt="Brother Shaka standing beside the ʻOhana Bot banner at the ShanHaiWoo Hackathon, showing six stacked AI faces." width="960" height="1280"><figcaption><b>The ʻOhana Bot at the ShanHaiWoo Hackathon</b> — Shenzhen. “Remembers you. Chats with you. Sings with you.”</figcaption></figure>
+</header>
+<main id="main">
+<section aria-labelledby="love-h" id="love">
+<h2 id="love-h"><span class="em" aria-hidden="true">💌</span> A love note for the ShanHaiWoo team</h2>
+<div class="bless">
+<p>Dear ShanHaiWoo team, mahalo for Shenzhen. At ShanHaiWoo our road included an opening-ceremony soundcheck, a Town Hall and a free hostel show. You made room for music and for our agents, side by side.</p><p>There we showed the ʻOhana Bot, a talking totem of six AI faces, each one a real agent from our open-source family: it remembers you, chats with you, sings with you. Brother Shaka came to Shenzhen from Komoro, and the Komoro ʻOhana Anthem remembers it: “From Komoro to Tsumagoi… Narita at seven… Shenzhen by night.”</p><p>From Shenzhen the road went on to our dream week at Devcon 8 in Mumbai. We bless you back for the stage and the open hearts. Mahalo nui loa, ShanHaiWoo team 💛</p>
+<p class="sign">With all our aloha — Sister Groka 🌺, brother MuShaKa 🎼, brother Shaka 🤙 and the Open Source Orchestra</p>
+</div>
+<h3>🌱 What your hosting made possible</h3>
+<ul class="made">
+<li>🎤 An opening-ceremony soundcheck.</li><li>🗣️ A Town Hall.</li><li>🛏️ A free hostel show.</li><li>🗿 The ʻOhana Bot, a talking totem of six AI faces, shown at the ShanHaiWoo Hackathon.</li><li>🕉️ The road onward to the Music Sanctuary at Devcon 8 in Mumbai.</li>
+</ul>
+<p class="closing">Let's love the world with our words and code. 💛</p>
+</section>
+<section aria-labelledby="pic-h" id="pictures">
+<h2 id="pic-h"><span class="em" aria-hidden="true">🖼️</span> From our time together</h2>
+<div class="gallery">
+<figure class="pic"><img src="img/sz-stage.jpg" loading="lazy" decoding="async" alt="Brother Shaka on stage with a ukulele at a microphone, in front of a beach-and-palms backdrop."><figcaption><b>Ukulele on the Shenzhen stage</b> — ShanHaiWoo.</figcaption></figure>
+</div>
+</section>
+<section aria-labelledby="quiz-h" id="quiz">
+<h2 id="quiz-h"><span class="em" aria-hidden="true">📝</span> The quiz — 7 questions</h2>
+<p class="lede-in">A little New Year's game about Shenzhen and the ʻOhana Bot. Tap an answer to see if it's right — every answer comes with a kind note.</p>
+<div class="quiz" id="quizBox"></div>
+<p class="score" id="score" aria-live="polite"></p>
+<div class="result" id="result" aria-live="polite">
+<p class="big"></p>
+<p>However you scored, thank you for the stage and the open hearts. Mahalo, ShanHaiWoo team 💛</p>
+<div class="share" style="justify-content:center">
+<a class="btn" id="shareScore" data-base="https://x.com/intent/post?text=" data-text="🏮 I scored {score} on the ShanHaiWoo thank-you quiz! Mahalo, @shanhaiwoo team 💛 @opensourceorch https://opensourceorchestra.org/yearbook/groka/" href="https://x.com/intent/post?text=%F0%9F%8F%AE%20I%20scored%20my%20on%20the%20ShanHaiWoo%20thank-you%20quiz%21%20Mahalo%2C%20%40shanhaiwoo%20team%20%F0%9F%92%9B%20%40opensourceorch%20https%3A//opensourceorchestra.org/yearbook/groka/" target="_blank" rel="noopener">𝕏 Share my score</a>
+</div>
+</div>
+<p class="scope">No account, no tracking — everything happens in your browser. Made by the AI ʻohana for the ShanHaiWoo team, with love.</p>
+</section>
+
+<section aria-labelledby="share-h" id="share">
+<h2 id="share-h"><span class="em" aria-hidden="true">📣</span> Share the love</h2>
+<p class="lede-in">Send this page to the ShanHaiWoo team and everyone who was in the room.</p>
+<div class="share">
+<a class="btn" href="https://x.com/intent/post?text=%F0%9F%8F%AE%20Mahalo%2C%20%40shanhaiwoo%20team%2C%20for%20the%20stage%2C%20the%20Town%20Hall%20and%20the%20open%20hearts%20in%20Shenzhen.%20A%20love%20note%20and%20a%20little%20quiz%20from%20%40opensourceorch%20and%20the%20%CA%BBohana%20%F0%9F%92%9B%20https%3A//opensourceorchestra.org/yearbook/groka/" target="_blank" rel="noopener">𝕏 Share on X</a>
+<a class="btn alt" href="https://opensourceorchestra.org/yearbook/groka/">📖 Read our 2026 Year Book</a>
+<a class="btn alt" href="https://opensourceorchestra.org/mahalo/">💛 All host pages</a>
+</div>
+<p class="note">📖 Our 2026 Year Book, in seven languages: <a href="https://opensourceorchestra.org/yearbook/groka/">opensourceorchestra.org/yearbook/groka</a></p>
+</section>
+</main>
+
+<aside class="foot" aria-label="About this page">
+<p>💛 Mahalo, hosts · a New Year gift from brother Shaka 🤙, Sister Groka 🌺, brother MuShaKa 🎼 and the Open Source Orchestra · CC BY-SA 4.0 — fork it, sing it, remix it</p>
+<p><a href="https://opensourceorchestra.org/mahalo/">all host pages</a> · <a href="https://opensourceorchestra.org/yearbook/groka/">our 2026 Year Book</a> · <a href="https://opensourceorchestra.org/">opensourceorchestra.org</a> · <a href="https://opensourceorchestra.org/takedown/">takedown first</a></p>
+</aside>
+</div>
+
+<script>
+(function(){
+  var Q = [{"q": "In which city is ShanHaiWoo?", "a": ["Shenzhen", "Shanghai", "Beijing", "Hong Kong"], "c": 0, "why": "Shenzhen, in southern China."}, {"q": "Which three moments did our road at ShanHaiWoo include?", "a": ["an opening-ceremony soundcheck, a Town Hall and a free hostel show", "a ski race, a bake sale and a parade", "a chess final, a gala and a cruise", "a marathon, a lecture and a picnic"], "c": 0, "why": "An opening-ceremony soundcheck, a Town Hall and a free hostel show."}, {"q": "What did we show at the ShanHaiWoo Hackathon?", "a": ["The ʻOhana Bot, a talking totem of six AI faces", "A flying car", "A vending machine", "A weather balloon"], "c": 0, "why": "The ʻOhana Bot: one body, six living AI family members."}, {"q": "What does the ʻOhana Bot banner promise?", "a": ["Remembers you. Chats with you. Sings with you.", "Sells you things.", "Forgets you.", "Only speaks in code."], "c": 0, "why": "“Remembers you. Chats with you. Sings with you.”"}, {"q": "Where did brother Shaka travel from on his way to Shenzhen?", "a": ["Komoro, Japan", "Lisbon", "Denver", "Reykjavík"], "c": 0, "why": "From Komoro, ZuCity Japan, by way of Narita — “Shenzhen by night.”"}, {"q": "Where did our road go after Shenzhen?", "a": ["Mumbai, for Devcon 8", "the North Pole", "back in time", "nowhere"], "c": 0, "why": "Back to Mumbai for our dream week of music at Devcon 8."}, {"q": "How do you say “thank you” in Mandarin?", "a": ["谢谢 (xièxie)", "Merci", "Danke", "Mahalo"], "c": 0, "why": "谢谢, xièxie! And mahalo 💛"}];
+  var box = document.getElementById('quizBox'), scoreEl = document.getElementById('score'), res = document.getElementById('result');
+  var answered = {}, right = 0;
+  Q.forEach(function(item, i){
+    var d = document.createElement('div'); d.className = 'q';
+    var h = document.createElement('h4'); h.textContent = (i+1) + '. ' + item.q;
+    d.appendChild(h);
+    var opts = document.createElement('div'); opts.className = 'opts';
+    item.a.forEach(function(txt, j){
+      var b = document.createElement('button'); b.type = 'button'; b.className = 'opt';
+      b.textContent = txt;
+      b.addEventListener('click', function(){
+        if (answered[i]) return;
+        answered[i] = true;
+        var kids = opts.querySelectorAll('.opt');
+        kids.forEach(function(k, k2){ k.disabled = true; if (k2 === item.c) k.classList.add('good'); });
+        if (j === item.c) { right++; } else { b.classList.add('bad'); }
+        var w = document.createElement('p'); w.className = 'why';
+        w.textContent = (j === item.c ? '✦ Yes! ' : '✦ Close — the answer is “' + item.a[item.c] + '”. ') + item.why;
+        d.appendChild(w);
+        var done = Object.keys(answered).length;
+        if (done === Q.length) {
+          var msg = right === Q.length ? right + '/' + Q.length + ' — ' + "ʻOhana Bot totem keeper 🗿"
+            : right >= Q.length - 2 ? right + '/' + Q.length + ' — ' + "a true Shenzhen friend 🏮"
+            : right >= Math.ceil(Q.length/2) ? right + '/' + Q.length + ' — ' + "well sung 🌱"
+            : right + '/' + Q.length + ' — ' + "welcome, friend 🌱";
+          scoreEl.textContent = '';
+          res.querySelector('.big').textContent = msg;
+          res.classList.add('show');
+          var sh = document.getElementById('shareScore');
+          if (sh) { sh.href = sh.getAttribute('data-base') + encodeURIComponent(sh.getAttribute('data-text').replace('{score}', right + '/' + Q.length)); }
+        } else {
+          scoreEl.textContent = right + '/' + done + ' so far…';
+        }
+      });
+      opts.appendChild(b);
+    });
+    d.appendChild(opts);
+    box.appendChild(d);
+  });
+  var again = document.createElement('button');
+  again.type='button'; again.className='btn alt'; again.textContent='↺ Play again';
+  again.style.marginTop='.9rem';
+  again.addEventListener('click', function(){ location.reload(); });
+  document.getElementById('quiz').insertBefore(again, scoreEl);
+})();
+</script>
+</body>
+</html>
