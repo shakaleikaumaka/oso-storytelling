@@ -73,6 +73,24 @@ nav.top{font-family:var(--sans);font-size:.86rem;padding:1rem 0;display:flex;fle
 nav.top a{color:var(--dim);text-decoration:none} nav.top a:hover,nav.top a[aria-current]{color:var(--gold)}
 .foot{border-top:1px solid var(--line);margin-top:3rem;padding:1.3rem 0 2.4rem;font-family:var(--sans);font-size:.86rem;color:var(--faint)}
 .foot p+p{margin-top:.5rem}
+
+/* ---- mobile polish (Shaka 31 Dec, "make sure the mobile is gorgeous") ---- */
+@media (max-width:760px){
+  /* the site-wide frame pieces + language pill + unicorn are built for wide rails and cover words on a phone — hide on this page's small screens */
+  .osof-slot, #oso-frames, #olelo, button.fx, #lisbon-unicorn-door{display:none!important}
+  .hero .bfly{font-size:.58em;vertical-align:.06em}
+  nav.top{font-size:.78rem;gap:.2rem .7rem;padding:.7rem 0 .2rem}
+  header.hero{padding-top:1.1rem}
+  h1{font-size:clamp(2rem,11vw,3rem)}
+  .lede{font-size:1rem}
+  .lyrics p{font-size:.98rem;line-height:1.6}
+  .song{padding:.9rem .9rem}
+  .q{padding:.8rem .85rem}
+  .q h4{font-size:1.05rem}
+  .opt{font-size:.95rem;padding:.65rem .75rem}
+  .memory{padding-left:.85rem}
+}
+
 @media (prefers-reduced-motion:reduce){.life{display:none}.em,.hero .bfly{animation:none}}
 </style>
 </head>
