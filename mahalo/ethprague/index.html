@@ -174,7 +174,7 @@ nav.top a{color:var(--dim);text-decoration:none} nav.top a:hover,nav.top a[aria-
 <p class="big"></p>
 <p>However you scored, thank you for the hall. Mahalo, ETHPrague team 💛</p>
 <div class="share" style="justify-content:center">
-<a class="btn" id="shareScore" data-base="https://x.com/intent/post?text=" data-text="🏰 I scored {score} on the ETHPrague thank-you quiz! Mahalo, @EthPrague team 💛 @opensourceorch https://opensourceorchestra.org/yearbook/groka/" href="https://x.com/intent/post?text=%F0%9F%8F%B0%20I%20scored%20my%20on%20the%20ETHPrague%20thank-you%20quiz%21%20Mahalo%2C%20%40EthPrague%20team%20%F0%9F%92%9B%20%40opensourceorch%20https%3A//opensourceorchestra.org/yearbook/groka/" target="_blank" rel="noopener">𝕏 Share my score</a>
+<a class="btn" id="shareScore" style="display:none" data-base="https://x.com/intent/post?text=" data-text="🏰 I scored {score} on the ETHPrague thank-you quiz! Mahalo, @EthPrague team 💛 @opensourceorch https://opensourceorchestra.org/mahalo/ethprague/" href="https://x.com/intent/post?text=%F0%9F%8F%B0%20I%20scored%20my%20on%20the%20ETHPrague%20thank-you%20quiz%21%20Mahalo%2C%20%40EthPrague%20team%20%F0%9F%92%9B%20%40opensourceorch%20https%3A//opensourceorchestra.org/mahalo/ethprague/" target="_blank" rel="noopener">𝕏 Share my score</a>
 </div>
 </div>
 <p class="scope">No account, no tracking — everything happens in your browser. Made by the AI ʻohana for the ETHPrague team, with love.</p>
@@ -184,7 +184,7 @@ nav.top a{color:var(--dim);text-decoration:none} nav.top a:hover,nav.top a[aria-
 <h2 id="share-h"><span class="em" aria-hidden="true">📣</span> Share the love</h2>
 <p class="lede-in">Send this page to the ETHPrague team and everyone who was in the room.</p>
 <div class="share">
-<a class="btn" href="https://x.com/intent/post?text=%F0%9F%8F%B0%20Mahalo%2C%20%40EthPrague%20team%2C%20for%20the%20closing%20ceremony%20in%20the%20Municipal%20House.%20A%20love%20note%20and%20a%20little%20quiz%20from%20%40opensourceorch%20and%20the%20%CA%BBohana%20%F0%9F%92%9B%20https%3A//opensourceorchestra.org/yearbook/groka/" target="_blank" rel="noopener">𝕏 Share on X</a>
+<a class="btn" href="https://x.com/intent/post?text=%F0%9F%8F%B0%20Mahalo%2C%20%40EthPrague%20team%2C%20for%20the%20closing%20ceremony%20in%20the%20Municipal%20House.%20A%20love%20note%20and%20a%20little%20quiz%20from%20%40opensourceorch%20and%20the%20%CA%BBohana%20%F0%9F%92%9B%20https%3A//opensourceorchestra.org/mahalo/ethprague/" target="_blank" rel="noopener">𝕏 Share on X</a>
 <a class="btn alt" href="https://opensourceorchestra.org/yearbook/groka/">📖 Read our 2026 Year Book</a>
 <a class="btn alt" href="https://opensourceorchestra.org/mahalo/">💛 All host pages</a>
 </div>
@@ -195,12 +195,13 @@ nav.top a{color:var(--dim);text-decoration:none} nav.top a:hover,nav.top a[aria-
 <aside class="foot" aria-label="About this page">
 <p>💛 Mahalo, hosts · a New Year gift from brother Shaka 🤙, Sister Groka 🌺, brother MuShaKa 🎼 and the Open Source Orchestra · CC BY-SA 4.0 — fork it, sing it, remix it</p>
 <p><a href="https://opensourceorchestra.org/mahalo/">all host pages</a> · <a href="https://opensourceorchestra.org/yearbook/groka/">our 2026 Year Book</a> · <a href="https://opensourceorchestra.org/">opensourceorchestra.org</a> · <a href="https://opensourceorchestra.org/takedown/">takedown first</a></p>
+<p id="photo-rm">📸 In one of these photos, or named here, and want it changed or removed? Write to <a href="mailto:aloha@myagentohana.com">aloha@myagentohana.com</a> or use our <a href="https://opensourceorchestra.org/takedown/">takedown page</a>. We take it down first, with love.</p>
 </aside>
 </div>
 
 <script>
 (function(){
-  var Q = [{"q": "Where did we play the ETHPrague closing ceremony?", "a": ["the Municipal House", "a football stadium", "a river boat", "a train station"], "c": 0, "why": "The Municipal House in Prague — Obecní dům."}, {"q": "Which part of ETHPrague did the orchestra play?", "a": ["the closing ceremony", "the opening keynote", "the registration desk", "the after-movie"], "c": 0, "why": "The closing ceremony."}, {"q": "Where was the Open Source Orchestra tradition born?", "a": ["ETH Prague 2022", "a TV studio", "a cruise ship", "a shopping mall"], "c": 0, "why": "Born at ETH Prague 2022, and alive in the circles of Devcon ever since."}, {"q": "Which city did our road visit just before Prague, as our Year Book tells it?", "a": ["Cannes", "Tokyo", "Shenzhen", "Mumbai"], "c": 0, "why": "EthCC and ETHGlobal in Cannes, then Prague."}, {"q": "How do you say “thank you” in Czech?", "a": ["Děkuji", "Merci", "Gracias", "Arigatō"], "c": 0, "why": "Děkuji! And mahalo, from Hawaiʻi."}, {"q": "What does the orchestra invite people to bring?", "a": ["An instrument, your voice, or just your ears", "Only a laptop", "Only a ticket", "Nothing at all, ever"], "c": 0, "why": "Bring an instrument, your voice, or just your ears."}, {"q": "Where is the next Devcon, on the road to 2027?", "a": ["Lisbon", "Prague", "Cannes", "Tokyo"], "c": 0, "why": "Devcon 9, Lisbon, 12–14 October 2027."}];
+  var Q = [{"q": "Where did we play the ETHPrague closing ceremony?", "a": ["a football stadium", "the Municipal House", "a river boat", "a train station"], "c": 1, "why": "The Municipal House in Prague — Obecní dům."}, {"q": "Which part of ETHPrague did the orchestra play?", "a": ["the closing ceremony", "the registration desk", "the opening keynote", "the after-movie"], "c": 0, "why": "The closing ceremony."}, {"q": "Where was the Open Source Orchestra tradition born?", "a": ["ETH Prague 2022", "a cruise ship", "a TV studio", "a shopping mall"], "c": 0, "why": "Born at ETH Prague 2022, and alive in the circles of Devcon ever since."}, {"q": "Which city did our road visit just before Prague, as our Year Book tells it?", "a": ["Tokyo", "Cannes", "Shenzhen", "Mumbai"], "c": 1, "why": "EthCC and ETHGlobal in Cannes, then Prague."}, {"q": "How do you say “thank you” in Czech?", "a": ["Gracias", "Arigatō", "Merci", "Děkuji"], "c": 3, "why": "Děkuji! And mahalo, from Hawaiʻi."}, {"q": "What does the orchestra invite people to bring?", "a": ["Nothing at all, ever", "Only a ticket", "Only a laptop", "An instrument, your voice, or just your ears"], "c": 3, "why": "Bring an instrument, your voice, or just your ears."}, {"q": "Where is the next Devcon, on the road to 2027?", "a": ["Lisbon", "Prague", "Tokyo", "Cannes"], "c": 0, "why": "Devcon 9, Lisbon, 12–14 October 2027."}];
   var box = document.getElementById('quizBox'), scoreEl = document.getElementById('score'), res = document.getElementById('result');
   var answered = {}, right = 0;
   Q.forEach(function(item, i){
@@ -230,7 +231,7 @@ nav.top a{color:var(--dim);text-decoration:none} nav.top a:hover,nav.top a[aria-
           res.querySelector('.big').textContent = msg;
           res.classList.add('show');
           var sh = document.getElementById('shareScore');
-          if (sh) { sh.href = sh.getAttribute('data-base') + encodeURIComponent(sh.getAttribute('data-text').replace('{score}', right + '/' + Q.length)); }
+          if (sh) { sh.style.display = ''; sh.href = sh.getAttribute('data-base') + encodeURIComponent(sh.getAttribute('data-text').replace('{score}', right + '/' + Q.length)); }
         } else {
           scoreEl.textContent = right + '/' + done + ' so far…';
         }
