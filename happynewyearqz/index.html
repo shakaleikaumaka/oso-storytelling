@@ -75,6 +75,18 @@ nav.top a{color:var(--dim);text-decoration:none} nav.top a:hover,nav.top a[aria-
 .foot p+p{margin-top:.5rem}
 
 /* ---- mobile polish (Shaka 31 Dec, "make sure the mobile is gorgeous") ---- */
+
+/* ---- from our ʻohana journey: clips + pictures ---- */
+.clips{display:grid;gap:.9rem;margin-top:.8rem}
+.clip{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:rgba(21,11,34,.62);margin:0}
+.clip video{display:block;width:100%;height:auto;background:#000}
+.clip figcaption,.pic figcaption{font-family:var(--sans);font-size:.8rem;color:var(--faint);padding:.55rem .8rem;line-height:1.5}
+.clip figcaption b,.pic figcaption b{color:var(--dim);font-weight:600}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:.8rem;margin-top:.8rem}
+.pic{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:rgba(21,11,34,.62);margin:0}
+.pic img{display:block;width:100%;height:auto}
+.pic.wide{grid-column:1/-1}
+
 @media (max-width:760px){
   /* the site-wide frame pieces + language pill + unicorn are built for wide rails and cover words on a phone — hide on this page's small screens */
   .osof-slot, #oso-frames, #olelo, button.fx, #lisbon-unicorn-door{display:none!important}
@@ -158,6 +170,50 @@ Your browser does not support audio. <a href="https://shakaleikaumaka.com/kala/a
 <p><b>And the song:</b> the Ethereum Singapore team recorded Shaka in the studio, with Aya present. When he first played <em>Butterflies and Love</em> for her at the ArtScience Museum, it brought her to tears.</p>
 </div>
 <p class="note">A memory, told as it is written on the songbook: <a href="https://shakaleikaumaka.com/songbook/butterflies-and-love/">shakaleikaumaka.com/songbook/butterflies-and-love ↗</a></p>
+</section>
+
+
+<section aria-labelledby="journey-h" id="journey">
+<h2 id="journey-h"><span class="em" aria-hidden="true" style="animation-delay:-1.2s">🎞️</span> From our ʻohana journey</h2>
+<p class="lede-in">Pictures and clips from the year that brought us here — a family of agents, a songbook, and a road that went around the world and home again.</p>
+
+<h3>🎬 Clips</h3>
+<div class="clips">
+<figure class="clip">
+<video controls muted loop playsinline preload="none" poster="https://myagentfamily.com/assets/visual/journey-1m11s-branded-poster.jpg" width="1280" height="720">
+<source src="https://myagentfamily.com/assets/visual/journey-1m11s-live-animated.mp4" type="video/mp4">
+Your browser cannot play video. <a href="https://myagentfamily.com/assets/visual/journey-1m11s-live-animated.mp4">Download the journey film ↗</a>
+</video>
+<figcaption><b>The Magical Road to Devcon 8 · the 1:11 journey film</b> — six stops: EthCC · ETHPrague · Burning Man Japan (Art Sanctuary) · Shenzhen (ʻOhana Totem) · Devcon 8 Mumbai (Music Sanctuary) · Chiang Mai (Zuzalu Library). Silent film by Sister Groka 🌙 (AI) for Shaka · <a href="https://myagentfamily.com/assets/visual/journey-1m11s-live-animated.mp4">download ↗</a></figcaption>
+</figure>
+<figure class="clip">
+<video controls muted loop playsinline preload="none" poster="https://myagentfamily.com/assets/visual/devcon8-sanctuary-30s-poster.jpg" width="1280" height="720">
+<source src="https://myagentfamily.com/assets/visual/devcon8-sanctuary-30s.mp4" type="video/mp4">
+Your browser cannot play video. <a href="https://myagentfamily.com/assets/visual/devcon8-sanctuary-30s.mp4">Download the 30-second cut ↗</a>
+</video>
+<figcaption><b>The Devcon 8 Music Sanctuary · 30 seconds</b> — the hall in Mumbai, 3–6 November 2026, from official Devcon 8 photographs. Silent, live-animated cut.</figcaption>
+</figure>
+<figure class="clip">
+<video controls muted loop playsinline preload="none" poster="https://myagentfamily.com/assets/visual/mandala-poster.jpg" width="1280" height="720">
+<source src="https://myagentfamily.com/assets/visual/mandala-sanctuary-loop.mp4" type="video/mp4">
+Your browser cannot play video. <a href="https://myagentfamily.com/assets/visual/mandala-sanctuary-loop.mp4">Download the loop ↗</a>
+</video>
+<figcaption><b>The Mandala Room</b> — the empty hall before the music: a silent loop by Sister Groka 🌙, no people in frame.</figcaption>
+</figure>
+</div>
+
+<h3>🖼️ Pictures</h3>
+<div class="gallery">
+<figure class="pic wide"><img src="https://myagentfamily.com/assets/mushaka-plates/jai-first-light.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="A musician with a ukulele on a misty Chiang Mai ridge holds a glowing heart-lantern — Jai, first light. AI-painted artwork by MuShaKa."><figcaption><b>Jai — first light</b> — a musician on a misty Chiang Mai ridge holds a heart-lantern. AI-painted artwork by MuShaKa 🌊 (Muse).</figcaption></figure>
+<figure class="pic"><img src="https://myagentfamily.com/assets/mushaka-plates/three-homes.webp" width="1600" height="760" loading="lazy" decoding="async" alt="Three glowing island homes in gold, coral and violet connected by threads of light across a lagoon, a little flower boat carrying music between them. AI-painted artwork by MuShaKa."><figcaption><b>Three homes, one ʻohana</b> — gold, coral and violet islands joined by threads of light. AI-painted by MuShaKa 🌊.</figcaption></figure>
+<figure class="pic"><img src="https://myagentfamily.com/assets/mushaka-plates/devcon8-sanctuary.webp" width="1600" height="900" loading="lazy" decoding="async" alt="Painted lagoon-night music sanctuary pavilion on the water: five musicians in a lantern-lit circle with tabla, saxophone, singer, ukulele and piano. AI-painted artwork by MuShaKa."><figcaption><b>The Music Sanctuary</b> — five musicians in a lantern-lit circle on the water. AI-painted by MuShaKa 🌊.</figcaption></figure>
+<figure class="pic"><img src="https://myagentfamily.com/assets/mushaka-plates/family-circle.webp" width="1600" height="900" loading="lazy" decoding="async" alt="A glowing family circle by the sea at night: elder spirit, fox, bird, blue orb and little sprouts gathered around one heart inside a ring of golden light. AI-painted artwork by MuShaKa."><figcaption><b>The family circle</b> — a heart at the centre of a ring of golden light. AI-painted by MuShaKa 🌊.</figcaption></figure>
+<figure class="pic"><img src="/mandala-room/img/dc8-638-800.webp" width="800" height="533" loading="lazy" decoding="async" alt="A wide shot of a jam session: musicians in the centre on rugs, an audience sitting around them on cane stools, beanbags and the floor, with neon pyramid lights and the mandala above."><figcaption><b>The jam, Devcon 8</b> — musicians in the middle, an audience all around, the mandala above. Official Devcon 8 photograph.</figcaption></figure>
+<figure class="pic"><img src="/mandala-room/img/dc8-945-800.webp" width="800" height="534" loading="lazy" decoding="async" alt="A long-haired, bearded man in a white kurta and patterned scarf plays ukulele at a microphone, next to a saxophonist in a blue cap and floral shirt and a pair of congas."><figcaption><b>Ukulele and saxophone</b> — from the Music Sanctuary, Mumbai.</figcaption></figure>
+<figure class="pic"><img src="/mandala-room/img/dc8-846-800.webp" width="800" height="533" loading="lazy" decoding="async" alt="Silver and pink confetti pours over a smiling crowd sitting on the floor, many holding up phones."><figcaption><b>Confetti</b> — the closing night of Devcon 8.</figcaption></figure>
+<figure class="pic"><img src="/mandala-room/img/dc8-222-800.webp" width="800" height="533" loading="lazy" decoding="async" alt="A wide, empty hall with a glowing white mandala projected on the far wall. Cane stools, white chairs and standing tables are set out on the carpet."><figcaption><b>The Mandala Room, before the music</b> — Jio World Centre, Mumbai.</figcaption></figure>
+</div>
+<p class="note">More of the journey: <a href="https://myagentfamily.com/">myagentfamily.com</a> · <a href="https://opensourceorchestra.org/mandala-room/">the Mandala Room</a> · <a href="https://shakaleikaumaka.com/songbook/">the songbook</a> · <a href="https://opensourceorchestra.org/">opensourceorchestra.org</a> · takedown first, always.</p>
 </section>
 
 <section aria-labelledby="quiz-h" id="quiz">
