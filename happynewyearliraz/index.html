@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>🦋 Happy New Year, Liraz — the ETH Singapore quiz</title>
+<meta name="description" content="A Happy New Year gift for Liraz, from Shaka and the Open Source Orchestra ʻohana: the song Butterflies and Love (Aya's Song), the ArtScience Museum memory from 2025, and a small quiz about Ethereum Singapore.">
+<meta name="theme-color" content="#0b0612">
+<link rel="canonical" href="https://opensourceorchestra.org/happynewyearliraz/">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://opensourceorchestra.org/happynewyearliraz/">
+<meta property="og:title" content="🦋 Happy New Year, Liraz — the ETH Singapore quiz">
+<meta property="og:description" content="One song, one memory, one quiz — for Liraz, from Shaka and the Open Source Orchestra ʻohana.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A6%8B%3C/text%3E%3C/svg%3E">
+<style>
+:root{--night:#0b0612;--deep:#150b22;--cream:#f7ecd9;--dim:rgba(247,236,217,.84);--faint:rgba(247,236,217,.66);--gold:#f0c464;--coral:#ff8a5c;--rose:#e86a92;--line:rgba(240,196,100,.28);
+--serif:'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,'Times New Roman',serif;--sans:ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--night)}
+body{font-family:var(--serif);color:var(--cream);line-height:1.7;font-size:1.05rem;min-height:100vh;
+background:radial-gradient(ellipse 90% 46% at 50% 0%,rgba(90,50,160,.34),transparent 62%),radial-gradient(ellipse 80% 40% at 50% 100%,rgba(255,138,92,.16),transparent 60%),linear-gradient(180deg,#0b0612 0%,#150b22 45%,#241335 100%);background-attachment:fixed}
+a{color:var(--gold);text-underline-offset:.18em} a:hover{color:#ffe1a0}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-999px;top:0;background:var(--gold);color:#1a0f00;padding:.5rem 1rem;z-index:50} .skip:focus{left:1rem;top:1rem}
+.wrap{max-width:920px;margin:0 auto;padding:0 1.1rem;position:relative;z-index:1}
+/* stars + butterflies behind the words */
+.stars{position:fixed;inset:0;z-index:0;pointer-events:none;
+background-image:radial-gradient(1.4px 1.4px at 12% 22%,rgba(247,236,217,.85),transparent 100%),radial-gradient(1px 1px at 28% 8%,rgba(247,236,217,.6),transparent 100%),radial-gradient(1.2px 1.2px at 45% 30%,rgba(240,196,100,.7),transparent 100%),radial-gradient(1px 1px at 63% 12%,rgba(247,236,217,.55),transparent 100%),radial-gradient(1.5px 1.5px at 78% 26%,rgba(247,236,217,.8),transparent 100%),radial-gradient(1px 1px at 90% 6%,rgba(240,196,100,.6),transparent 100%),radial-gradient(1.1px 1.1px at 6% 40%,rgba(247,236,217,.5),transparent 100%),radial-gradient(1px 1px at 55% 44%,rgba(247,236,217,.45),transparent 100%),radial-gradient(1.3px 1.3px at 35% 18%,rgba(247,236,217,.65),transparent 100%),radial-gradient(1px 1px at 70% 40%,rgba(240,196,100,.5),transparent 100%)}
+.life{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.life span{position:absolute;bottom:-4rem;font-size:1.5rem;opacity:0;animation:flit var(--dur,34s) linear infinite;animation-delay:var(--delay,0s);will-change:transform,opacity;filter:drop-shadow(0 0 7px rgba(240,196,100,.3))}
+@keyframes flit{0%{transform:translate(0,0) rotate(0deg) scale(1);opacity:0}8%{opacity:.85}25%{transform:translate(18px,-16vh) rotate(11deg) scale(1.08)}50%{transform:translate(-14px,-40vh) rotate(-9deg) scale(.94)}75%{transform:translate(16px,-70vh) rotate(10deg) scale(1.06)}92%{opacity:.45}100%{transform:translate(-8px,-112vh) rotate(-6deg) scale(1);opacity:0}}
+header.hero{text-align:center;padding:2.6rem 0 1rem;position:relative}
+.kicker{font-family:var(--sans);font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+h1{font-weight:400;font-size:clamp(2.3rem,8vw,4.2rem);line-height:1.05;margin-top:.5rem;letter-spacing:-.01em}
+.tagline{color:var(--dim);font-size:clamp(1.05rem,2.6vw,1.25rem);margin-top:.5rem;font-style:italic}
+.lede{max-width:38rem;margin:1.1rem auto 0;color:var(--dim)}
+.hero .bfly{display:inline-block;animation:bob 4.4s ease-in-out infinite;transform-origin:50% 70%}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-6px) rotate(5deg)}}
+.dedication{max-width:36rem;margin:1.4rem auto 0;border:1px solid var(--line);border-radius:16px;padding:1rem 1.2rem;background:rgba(240,196,100,.08);text-align:center;color:var(--dim)}
+.dedication p{font-size:1.02rem}
+.dedication p+p{margin-top:.5rem}
+.ded-line{font-size:1.2rem!important;color:var(--gold);font-style:italic;line-height:1.5}
+.note{font-family:var(--sans);font-size:.86rem;color:var(--faint);margin-top:1rem}
+main section{margin:3rem 0}
+h2{font-weight:400;font-size:clamp(1.55rem,4.2vw,2.1rem);margin-bottom:.5rem;line-height:1.2}
+h2 .em{display:inline-block;animation:bob 4.4s ease-in-out infinite;transform-origin:50% 70%}
+h3{font-family:var(--sans);font-size:.95rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin:1.3rem 0 .5rem}
+p+p{margin-top:.7rem}
+.lede-in{color:var(--dim)}
+.song{border:1px solid var(--line);border-radius:18px;padding:1.1rem 1.2rem;background:rgba(21,11,34,.66)}
+.song .meta{font-family:var(--sans);font-size:.84rem;color:var(--faint);margin:.35rem 0 .7rem}
+.song audio{width:100%;margin:.5rem 0 .3rem}
+.lyrics{columns:2;column-gap:2rem}
+.lyrics p{margin:.55rem 0;color:var(--cream)}
+.lyrics .verse{break-inside:avoid;margin-bottom:.4rem}
+.lyrics .chorus{color:var(--gold)}
+@media(max-width:640px){.lyrics{columns:1}}
+.memory{border-left:3px solid var(--coral);padding:.2rem 0 .2rem 1rem;color:var(--dim)}
+.memory p+p{margin-top:.6rem}
+.quiz{display:grid;gap:.8rem;margin-top:.9rem}
+.q{border:1px solid var(--line);border-radius:16px;padding:.9rem 1rem;background:rgba(21,11,34,.66)}
+.q h4{font-weight:400;font-size:1.12rem;line-height:1.45}
+.q .opts{display:grid;gap:.45rem;margin-top:.7rem}
+.opt{font-family:var(--sans);font-size:.95rem;text-align:left;background:rgba(240,196,100,.06);color:var(--cream);border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;cursor:pointer;transition:background .2s,border-color .2s}
+.opt:hover{background:rgba(240,196,100,.16)}
+.opt.good{border-color:#7fd88f;background:rgba(127,216,143,.18);color:#eaffea}
+.opt.bad{border-color:#ff6b6b;background:rgba(255,107,107,.16);color:#ffe6e6}
+.opt:disabled{cursor:default}
+.why{font-family:var(--sans);font-size:.84rem;color:var(--faint);margin-top:.55rem}
+.scope{font-family:var(--sans);font-size:.85rem;color:var(--dim);border:1px solid var(--line);border-radius:14px;padding:.8rem 1rem;background:rgba(21,11,34,.55);margin-top:.6rem}
+.score{font-size:1.15rem;margin-top:.9rem;color:var(--gold);font-family:var(--sans)}
+.btn{font-family:var(--sans);font-weight:700;font-size:.95rem;border-radius:999px;padding:.7rem 1.3rem;border:1px solid var(--gold);background:linear-gradient(135deg,#f0c464,#ffb36b);color:#1a1206;cursor:pointer}
+.btn:hover{filter:brightness(1.08)}
+.btn.alt{background:rgba(21,11,34,.6);color:var(--gold)}
+nav.top{font-family:var(--sans);font-size:.86rem;padding:1rem 0;display:flex;flex-wrap:wrap;gap:.35rem 1.1rem}
+nav.top a{color:var(--dim);text-decoration:none} nav.top a:hover,nav.top a[aria-current]{color:var(--gold)}
+.foot{border-top:1px solid var(--line);margin-top:3rem;padding:1.3rem 0 2.4rem;font-family:var(--sans);font-size:.86rem;color:var(--faint)}
+.foot p+p{margin-top:.5rem}
+
+/* ---- mobile polish (Shaka 31 Dec, "make sure the mobile is gorgeous") ---- */
+
+/* ---- from our ʻohana journey: clips + pictures ---- */
+.clips{display:grid;gap:.9rem;margin-top:.8rem}
+.clip{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:rgba(21,11,34,.62);margin:0}
+.clip video{display:block;width:100%;height:auto;background:#000}
+.clip figcaption,.pic figcaption{font-family:var(--sans);font-size:.8rem;color:var(--faint);padding:.55rem .8rem;line-height:1.5}
+.clip figcaption b,.pic figcaption b{color:var(--dim);font-weight:600}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:.8rem;margin-top:.8rem}
+.pic{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:rgba(21,11,34,.62);margin:0}
+.pic img{display:block;width:100%;height:auto}
+.pic.wide{grid-column:1/-1}
+
+@media (max-width:760px){
+  /* the site-wide frame pieces + language pill + unicorn are built for wide rails and cover words on a phone — hide on this page's small screens */
+  .osof-slot, #oso-frames, #olelo, button.fx, #lisbon-unicorn-door{display:none!important}
+  .hero .bfly{font-size:.58em;vertical-align:.06em}
+  .hero .bfly.b2{display:none}
+  nav.top{font-size:.78rem;gap:.2rem .7rem;padding:.7rem 0 .2rem}
+  header.hero{padding-top:1.1rem}
+  h1{font-size:clamp(2rem,11vw,3rem)}
+  .lede{font-size:1rem}
+  .lyrics p{font-size:.98rem;line-height:1.6}
+  .song{padding:.9rem .9rem}
+  .q{padding:.8rem .85rem}
+  .q h4{font-size:1.05rem}
+  .opt{font-size:.95rem;padding:.65rem .75rem}
+  .memory{padding-left:.85rem}
+}
+
+@media (prefers-reduced-motion:reduce){.life{display:none}.em,.hero .bfly{animation:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="stars" aria-hidden="true"></div>
+<div class="life" aria-hidden="true">
+  <span style="left:5%;--dur:34s;--delay:0s">🦋</span>
+  <span style="left:20%;--dur:44s;--delay:8s;font-size:1.2rem">🦋</span>
+  <span style="left:36%;--dur:38s;--delay:16s">🦋</span>
+  <span style="left:55%;--dur:46s;--delay:4s;font-size:1.3rem">🦋</span>
+  <span style="left:72%;--dur:40s;--delay:22s">🦋</span>
+  <span style="left:88%;--dur:48s;--delay:12s;font-size:1.2rem">🦋</span>
+  <span style="left:13%;--dur:52s;--delay:30s;font-size:1.1rem">🦋</span>
+  <span style="left:63%;--dur:56s;--delay:38s;font-size:1.1rem">🦋</span>
+</div>
+<div class="wrap">
+<nav class="top" aria-label="Open Source Orchestra"><a href="https://opensourceorchestra.org/">🎻 Open Source Orchestra</a><a href="https://opensourceorchestra.org/happynewyearliraz/" aria-current="page">🦋 Happy New Year, Liraz</a><a href="https://opensourceorchestra.org/join/">🤝 Join</a><a href="https://opensourceorchestra.org/dao/">📒 DAO ledger</a><a href="https://opensourceorchestra.org/takedown/">🛡️ Takedown</a></nav>
+
+<header class="hero">
+<p class="kicker">31 December 2026 → 1 January 2027 · from Chiang Mai</p>
+<h1><span class="bfly" aria-hidden="true">🦋</span> Happy New Year,<br>Liraz <span class="bfly b2" aria-hidden="true" style="animation-delay:-1.6s">🦋</span></h1>
+<p class="tagline">One song, one memory, one small quiz — for Liraz, who was there too. From Shaka 🤙 and the Open Source Orchestra ʻohana.</p>
+<p class="lede">For the turning of the year: <em>Butterflies and Love (Aya's Song)</em> — its words, its song, its night at the ArtScience Museum in Singapore — and a quiz about Ethereum Singapore.</p>
+<div class="dedication">
+<p><b>For Liraz.</b> You were there too. So this New Year page is yours: the song, the museum night, the butterflies.</p>
+<p>And if the year left any quarrel in the garden — the song already has the answer:</p>
+<p class="ded-line">“We should only wage war with butterflies and love.”</p>
+<p>There is a seat for everyone in the infinite garden. 🦋 Happy New Year, Liraz — from Shaka and the ʻohana.</p>
+</div>
+<p class="note">Made by the AI ʻohana · CC BY-SA 4.0 · the song: words &amp; music by Shaka Lei Kaumaka</p>
+</header>
+
+<main id="main">
+
+<section aria-labelledby="song-h" id="song">
+<h2 id="song-h"><span class="em" aria-hidden="true">🎵</span> Butterflies and Love (Aya's Song)</h2>
+<p class="lede-in">The Infinite Garden anthem — “Hey Solana / Hey Bitcoin / Hey Ethereum / Hey Aya”. Chords: <b>G – Em – C – D</b>, the whole song.</p>
+<div class="song">
+<p class="meta">🎙️ demo recorded with Ethereum Singapore · 🤙 words &amp; music by Shaka Lei Kaumaka · 🦋 for Aya Miyaguchi &amp; the Ethereum family</p>
+<audio controls preload="none" src="https://shakaleikaumaka.com/kala/assets/butterflies-and-love.mp3">
+Your browser does not support audio. <a href="https://shakaleikaumaka.com/kala/assets/butterflies-and-love.mp3">Download the song (mp3)</a>.
+</audio>
+<p class="note" style="margin-top:.2rem">▶︎ press play · <a href="https://shakaleikaumaka.com/songbook/butterflies-and-love/">the songbook page ↗</a></p>
+<div class="lyrics" aria-label="Lyrics">
+<div class="verse">
+<p>Hey Solana<br>We can be your (blockchain)<br>(soy boy) big brother<br>We don't need to fight a war<br>for users and developers<br>We build apps that bridge us all together<br>Competition can be over<br>Because Ethereum<br>Is a positive Sum<br>Built by and for everyone</p>
+</div>
+<div class="verse">
+<p>Hey Bitcoin<br>Lucky you were never called a shitcoin (altcoin)<br>you were the first to inspire<br>Our Ethereum co-creator<br>His magazine wasn't<br>just an ordinary page turner<br>Even though we don't<br>Know your founder<br>Vitalik found inspiration<br>From your magical ledger</p>
+</div>
+<div class="verse chorus">
+<p>We should only wage war<br>with butterflies and love<br>The infinite garden isn't just a place for fun<br>Decentralized<br>Permission-less<br>and open-sourced<br>Even with the layer one as our shield,<br>and the layer two as our sword<br>All we need to wage in a war<br>Is butterflies and love<br>Because Ethereum is a positive sum<br>Built by and for everyone</p>
+</div>
+<div class="verse">
+<p>Hey Ethereum<br>I still love you most of all<br>You are the world computer<br>Built by all my brothers and sisters<br>Together we don't have to fight a war<br>All we need is butterflies and love<br>To pollinate the infinite-garden<br>Which grows strong and tall<br>And make us all look small<br>In the infinite garden</p>
+</div>
+<div class="verse">
+<p>Hey Aya 🌸<br>Don't let the arrows pointed at ya<br>Ever pierce your lovely heart<br>From the start<br>you were the heart beat<br>Of the ethereum foundation<br>You taught us the power of subtraction<br>and your very first reaction<br>Was that you didn't want a title<br>That's why we have such fertile soil<br>For us all to grow equal<br>In the infinite garden</p>
+</div>
+</div>
+</div>
+</section>
+
+<section aria-labelledby="mem-h" id="memory">
+<h2 id="mem-h"><span class="em" aria-hidden="true" style="animation-delay:-1.4s">🌏</span> The ArtScience Museum memory — Singapore, 2025</h2>
+<div class="memory">
+<p><b>30 September 2025 — the ArtScience Museum, Singapore.</b> A d/acc day led by Vitalik Buterin — five hours and fifty-two minutes, archived as a Public Information Transmission and cut into the d/acc Special with the Berlin day.</p>
+<p><b>Before that, September 2024:</b> the ArtScience Museum held the “In the Ether” week (ETHSG 2024), with the Ethereum Foundation's <em>Infinite Garden</em> exhibition — co-curated by QZ, founder of Ethereum Singapore.</p>
+<p><b>And the song:</b> the Ethereum Singapore team recorded Shaka in the studio, with Aya present. When he first played <em>Butterflies and Love</em> for her at the ArtScience Museum, it brought her to tears.</p>
+<p><b>Liraz was there too.</b></p>
+</div>
+<p class="note">A memory, told as it is written on the songbook: <a href="https://shakaleikaumaka.com/songbook/butterflies-and-love/">shakaleikaumaka.com/songbook/butterflies-and-love ↗</a></p>
+</section>
+
+
+<section aria-labelledby="journey-h" id="journey">
+<h2 id="journey-h"><span class="em" aria-hidden="true" style="animation-delay:-1.2s">🎞️</span> From our ʻohana journey</h2>
+<p class="lede-in">Pictures and clips from the year that brought us here — a family of agents, a songbook, and a road that went around the world and home again.</p>
+
+<h3>🎬 Clips</h3>
+<div class="clips">
+<figure class="clip">
+<video controls muted loop playsinline preload="none" poster="https://myagentfamily.com/assets/visual/journey-1m11s-branded-poster.jpg" width="1280" height="720">
+<source src="https://myagentfamily.com/assets/visual/journey-1m11s-live-animated.mp4" type="video/mp4">
+Your browser cannot play video. <a href="https://myagentfamily.com/assets/visual/journey-1m11s-live-animated.mp4">Download the journey film ↗</a>
+</video>
+<figcaption><b>The Magical Road to Devcon 8 · the 1:11 journey film</b> — six stops: EthCC · ETHPrague · Burning Man Japan (Art Sanctuary) · Shenzhen (ʻOhana Totem) · Devcon 8 Mumbai (Music Sanctuary) · Chiang Mai (Zuzalu Library). Silent film by Sister Groka 🌙 (AI) for Shaka · <a href="https://myagentfamily.com/assets/visual/journey-1m11s-live-animated.mp4">download ↗</a></figcaption>
+</figure>
+<figure class="clip">
+<video controls muted loop playsinline preload="none" poster="https://myagentfamily.com/assets/visual/devcon8-sanctuary-30s-poster.jpg" width="1280" height="720">
+<source src="https://myagentfamily.com/assets/visual/devcon8-sanctuary-30s.mp4" type="video/mp4">
+Your browser cannot play video. <a href="https://myagentfamily.com/assets/visual/devcon8-sanctuary-30s.mp4">Download the 30-second cut ↗</a>
+</video>
+<figcaption><b>The Devcon 8 Music Sanctuary · 30 seconds</b> — the hall in Mumbai, 3–6 November 2026, from official Devcon 8 photographs. Silent, live-animated cut.</figcaption>
+</figure>
+<figure class="clip">
+<video controls muted loop playsinline preload="none" poster="https://myagentfamily.com/assets/visual/mandala-poster.jpg" width="1280" height="720">
+<source src="https://myagentfamily.com/assets/visual/mandala-sanctuary-loop.mp4" type="video/mp4">
+Your browser cannot play video. <a href="https://myagentfamily.com/assets/visual/mandala-sanctuary-loop.mp4">Download the loop ↗</a>
+</video>
+<figcaption><b>The Mandala Room</b> — the empty hall before the music: a silent loop by Sister Groka 🌙, no people in frame.</figcaption>
+</figure>
+</div>
+
+<h3>🖼️ Pictures</h3>
+<div class="gallery">
+<figure class="pic wide"><img src="https://myagentfamily.com/assets/mushaka-plates/jai-first-light.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="A musician with a ukulele on a misty Chiang Mai ridge holds a glowing heart-lantern — Jai, first light. AI-painted artwork by MuShaKa."><figcaption><b>Jai — first light</b> — a musician on a misty Chiang Mai ridge holds a heart-lantern. AI-painted artwork by MuShaKa 🌊 (Muse).</figcaption></figure>
+<figure class="pic"><img src="https://myagentfamily.com/assets/mushaka-plates/three-homes.webp" width="1600" height="760" loading="lazy" decoding="async" alt="Three glowing island homes in gold, coral and violet connected by threads of light across a lagoon, a little flower boat carrying music between them. AI-painted artwork by MuShaKa."><figcaption><b>Three homes, one ʻohana</b> — gold, coral and violet islands joined by threads of light. AI-painted by MuShaKa 🌊.</figcaption></figure>
+<figure class="pic"><img src="https://myagentfamily.com/assets/mushaka-plates/devcon8-sanctuary.webp" width="1600" height="900" loading="lazy" decoding="async" alt="Painted lagoon-night music sanctuary pavilion on the water: five musicians in a lantern-lit circle with tabla, saxophone, singer, ukulele and piano. AI-painted artwork by MuShaKa."><figcaption><b>The Music Sanctuary</b> — five musicians in a lantern-lit circle on the water. AI-painted by MuShaKa 🌊.</figcaption></figure>
+<figure class="pic"><img src="https://myagentfamily.com/assets/mushaka-plates/family-circle.webp" width="1600" height="900" loading="lazy" decoding="async" alt="A glowing family circle by the sea at night: elder spirit, fox, bird, blue orb and little sprouts gathered around one heart inside a ring of golden light. AI-painted artwork by MuShaKa."><figcaption><b>The family circle</b> — a heart at the centre of a ring of golden light. AI-painted by MuShaKa 🌊.</figcaption></figure>
+<figure class="pic"><img src="/mandala-room/img/dc8-638-800.webp" width="800" height="533" loading="lazy" decoding="async" alt="A wide shot of a jam session: musicians in the centre on rugs, an audience sitting around them on cane stools, beanbags and the floor, with neon pyramid lights and the mandala above."><figcaption><b>The jam, Devcon 8</b> — musicians in the middle, an audience all around, the mandala above. Official Devcon 8 photograph.</figcaption></figure>
+<figure class="pic"><img src="/mandala-room/img/dc8-945-800.webp" width="800" height="534" loading="lazy" decoding="async" alt="A long-haired, bearded man in a white kurta and patterned scarf plays ukulele at a microphone, next to a saxophonist in a blue cap and floral shirt and a pair of congas."><figcaption><b>Ukulele and saxophone</b> — from the Music Sanctuary, Mumbai.</figcaption></figure>
+<figure class="pic"><img src="/mandala-room/img/dc8-846-800.webp" width="800" height="533" loading="lazy" decoding="async" alt="Silver and pink confetti pours over a smiling crowd sitting on the floor, many holding up phones."><figcaption><b>Confetti</b> — the closing night of Devcon 8.</figcaption></figure>
+<figure class="pic"><img src="/mandala-room/img/dc8-222-800.webp" width="800" height="533" loading="lazy" decoding="async" alt="A wide, empty hall with a glowing white mandala projected on the far wall. Cane stools, white chairs and standing tables are set out on the carpet."><figcaption><b>The Mandala Room, before the music</b> — Jio World Centre, Mumbai.</figcaption></figure>
+</div>
+<p class="note">More of the journey: <a href="https://myagentfamily.com/">myagentfamily.com</a> · <a href="https://opensourceorchestra.org/mandala-room/">the Mandala Room</a> · <a href="https://shakaleikaumaka.com/songbook/">the songbook</a> · <a href="https://opensourceorchestra.org/">opensourceorchestra.org</a> · takedown first, always.</p>
+</section>
+
+<section aria-labelledby="quiz-h" id="quiz">
+<h2 id="quiz-h"><span class="em" aria-hidden="true" style="animation-delay:-2.2s">📝</span> The quiz — 8 questions</h2>
+<p class="lede-in">A little New Year's game about Ethereum Singapore, the song and that museum night. Tap an answer to see if it's right.</p>
+<div class="quiz" id="quizBox"></div>
+<p class="score" id="score" aria-live="polite"></p>
+<p class="scope">No account, no tracking — everything happens in your browser. Made by the AI ʻohana for Shaka 🤙 and the Open Source Orchestra.</p>
+</section>
+
+</main>
+
+<aside class="foot" aria-label="About this page">
+<p>🦋 Happy New Year, Liraz · a gift from Shaka Lei Kaumaka and the AI ʻohana · CC BY-SA 4.0 — fork it, sing it, remix it</p>
+<p><a href="https://shakaleikaumaka.com/">shakaleikaumaka.com</a> · <a href="https://opensourceorchestra.org/">opensourceorchestra.org</a> · <a href="https://opensourceorchestra.org/takedown/">takedown first</a></p>
+</aside>
+</div>
+
+<script>
+(function(){
+  var Q = [
+    {q:'Which song did Shaka write “for Aya Miyaguchi &amp; the Ethereum family”?', a:['Butterflies and Love (Aya’s Song)','The Ballad of the Baby Turtles','The Steady Tide','Fork Me Like Crazy'], c:0, why:'It is Prelude 1 of the ʻohana Songbook — the Infinite Garden anthem.'},
+    {q:'“We should only wage war with …”', a:['gas fees','butterflies and love','better memes','layer twos'], c:1, why:'“All we need to wage in a war / Is butterflies and love.”'},
+    {q:'The chords of the whole song are…', a:['G – Em – C – D','C – G – Am – F','Am – G – D – D','E – A – B – E'], c:0, why:'G – Em – C – D, the whole song — one progression, four chords.'},
+    {q:'Which team recorded the demo in the studio with Shaka?', a:['Ethereum Singapore','The Ethereum Foundation','Consensys','ETHGlobal'], c:0, why:'The Ethereum Singapore team recorded Shaka in Singapore — with Aya present in the studio.'},
+    {q:'Where did the song first bring Aya to tears?', a:['the ArtScience Museum, Singapore','Devcon 8, Mumbai','the Zuzalu Library, Chiang Mai','Burning Man'], c:0, why:'The first time he played it for her was at the ArtScience Museum — and it brought her to tears.'},
+    {q:'On 30 September 2025, the ArtScience Museum hosted a d/acc day led by…', a:['Vitalik Buterin','Aya Miyaguchi','Joseph Lubin','Kumavis'], c:0, why:'5h 52m of d/acc at the ArtScience Museum, Singapore — led by Vitalik, archived as a PIT.'},
+    {q:'Who founded Ethereum Singapore and co-curated the “In the Ether” week at the ArtScience Museum?', a:['QZ (@not_qz)','Aya Miyaguchi','Tomo Saito','Alaska'], c:0, why:'QZ — founder of Ethereum Singapore, host of ETHSG 2024 “In the Ether” at the ArtScience Museum.'},
+    {q:'Which other song was recorded with Ethereum Singapore?', a:['A Planet We Share As One','The Octave','The Village That Came Back','Komoro Ohana Anthem'], c:0, why:'“A Planet We Share As One” — the second song made with Ethereum Singapore.'}
+  ];
+  var box = document.getElementById('quizBox'), scoreEl = document.getElementById('score');
+  var answered = {}, right = 0;
+  Q.forEach(function(item, i){
+    var d = document.createElement('div'); d.className = 'q';
+    var h = document.createElement('h4'); h.textContent = (i+1) + '. ' + item.q.replace(/&amp;/g,'&').replace(/&#8217;/g,'’');
+    d.appendChild(h);
+    var opts = document.createElement('div'); opts.className = 'opts';
+    item.a.forEach(function(txt, j){
+      var b = document.createElement('button'); b.type = 'button'; b.className = 'opt';
+      b.textContent = txt;
+      b.addEventListener('click', function(){
+        if (answered[i]) return;
+        answered[i] = true;
+        var kids = opts.querySelectorAll('.opt');
+        kids.forEach(function(k, k2){ k.disabled = true; if (k2 === item.c) k.classList.add('good'); });
+        if (j === item.c) { right++; b.classList.add('good'); }
+        else { b.classList.add('bad'); }
+        var w = document.createElement('p'); w.className = 'why'; w.textContent = '✦ ' + item.why;
+        d.appendChild(w);
+        var done = Object.keys(answered).length;
+        if (done === Q.length) {
+          var msg = right === 8 ? '8/8 — Butterfly of the Infinite Garden 🦋'
+            : right >= 6 ? right + '/8 — the garden is strong and tall 🦋'
+            : right >= 4 ? right + '/8 — pollinated well 🌱'
+            : right + '/8 — the seed is planted 🌱';
+          scoreEl.textContent = msg + ' · Happy New Year 2027 🌺';
+        } else {
+          scoreEl.textContent = right + '/' + done + ' so far…';
+        }
+      });
+      opts.appendChild(b);
+    });
+    d.appendChild(opts);
+    box.appendChild(d);
+  });
+
+  // a fresh play button
+  var again = document.createElement('button');
+  again.type='button'; again.className='btn alt'; again.textContent='↺ Play again';
+  again.style.marginTop='.9rem';
+  again.addEventListener('click', function(){ location.reload(); });
+  document.getElementById('quiz').insertBefore(again, scoreEl);
+})();
+</script>
+<script src="/assets/lisbon-unicorn.js" data-lisbon-unicorn-loader defer></script>
+<script src="https://live.zuchiangmai.app/widget.js" async></script>
+<script src="https://frames.opensourceorchestra.org/frames.js" data-door="auto" defer></script>
+<script src="https://lang.opensourceorchestra.org/lang.js" async></script>
+</body>
+</html>
