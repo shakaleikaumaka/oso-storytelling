@@ -304,13 +304,13 @@ body.vrfull .vr-head p{font-size:.8rem}
 
 /* ================= THE STEWARD'S POP QUIZ ================= */
 (function(){
-  var Q=[
-    {q:'In LibreSBX, where does your access token stay?', a:['On the host','Inside the microVM','In the git repo'], c:0, why:'Your access token stays on the host — the agent never sees it.'},
-    {q:'When an agent commits inside the LibreSBX sandbox, what comes back?', a:['A remote branch to review (e.g. sbx/main)','A direct push to your main branch','An email summary'], c:0, why:'Committed changes return as remote branches — review before you merge.'},
-    {q:'Before you sandbox a repo, what must never sit in its folder?', a:['.env secret files','The README','The tests'], c:0, why:'The sandbox gets a snapshot that includes untracked and ignored files — keep secrets out.'},
-    {q:'Which of these repos should never be run?', a:['lightgate','bwrapwrap','autotmux'], c:0, why:'lightgate (2011) opens a shell anyone on the network can use — never run it.'},
-    {q:'The lighter sandbox, for quick offline tests only?', a:['bwrapwrap','homebrew-tap','awesome-microvm'], c:0, why:'bwrapwrap is the lighter bubblewrap sandbox — weaker than LibreSBX, so quick tests only.'},
-    {q:'The open engine underneath LibreSBX is…', a:['microsandbox','lightgate','autotmux'], c:0, why:'microsandbox (superradcompany/microsandbox) — use the original project, not the fork.'}
+  var Q = [
+    {"q":"In LibreSBX, where does your access token stay?","a":["In the git repo","On the host","Inside the microVM"],"c":1,"why":"Your access token stays on the host — the agent never sees it."},
+    {"q":"When an agent commits inside the LibreSBX sandbox, what comes back?","a":["An email summary","A direct push to your main branch","A remote branch to review (e.g. sbx/main)"],"c":2,"why":"Committed changes return as remote branches — review before you merge."},
+    {"q":"Before you sandbox a repo, what must never sit in its folder?","a":[".env secret files","The README","The tests"],"c":0,"why":"The sandbox gets a snapshot that includes untracked and ignored files — keep secrets out."},
+    {"q":"Which of these repos should never be run?","a":["bwrapwrap","lightgate","autotmux"],"c":1,"why":"lightgate (2011) opens a shell anyone on the network can use — never run it."},
+    {"q":"The lighter sandbox, for quick offline tests only?","a":["homebrew-tap","awesome-microvm","bwrapwrap"],"c":2,"why":"bwrapwrap is the lighter bubblewrap sandbox — weaker than LibreSBX, so quick tests only."},
+    {"q":"The open engine underneath LibreSBX is…","a":["microsandbox","lightgate","autotmux"],"c":0,"why":"microsandbox (superradcompany/microsandbox) — use the original project, not the fork."}
   ];
   var box=document.getElementById('popBox'), gate=document.getElementById('gate');
   if(!box) return;
