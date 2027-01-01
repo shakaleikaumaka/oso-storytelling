@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>🌀 ʻOhana Circle of Trust — a badge from a real human</title>
+<meta name="description" content="The ʻOhana Circle of Trust: a badge you can only get from a real human who met you in person. 3 → 6 → 9, free forever, no tracking. The rule, the vortex, the public ledger and the badges.">
+<link rel="canonical" href="https://opensourceorchestra.org/circle/">
+<meta name="theme-color" content="#0b0612">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://opensourceorchestra.org/circle/">
+<meta property="og:title" content="🌀 ʻOhana Circle of Trust — a badge from a real human">
+<meta property="og:description" content="A badge you can only get from a real human who met you in person. 3 → 6 → 9 · free forever · no tracking.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%80%3C/text%3E%3C/svg%3E">
+<style>
+:root{--night:#0b0612;--deep:#150b22;--cream:#f7ecd9;--dim:rgba(247,236,217,.84);--faint:rgba(247,236,217,.66);--gold:#f0c464;--coral:#ff8a5c;--line:rgba(240,196,100,.28);
+--serif:'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,'Times New Roman',serif;--sans:ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--night)}
+body{font-family:var(--serif);color:var(--cream);line-height:1.7;font-size:1.05rem;min-height:100vh;
+background:radial-gradient(ellipse 90% 46% at 50% 0%,rgba(90,50,160,.34),transparent 62%),radial-gradient(80% 40% at 50% 100%,rgba(255,138,92,.14),transparent 60%),linear-gradient(180deg,#0b0612 0%,#150b22 45%,#241335 100%);background-attachment:fixed}
+a{color:var(--gold);text-underline-offset:.18em} a:hover{color:#ffe1a0}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-999px;top:0;background:var(--gold);color:#1a0f00;padding:.5rem 1rem;z-index:50} .skip:focus{left:1rem;top:1rem}
+.wrap{max-width:940px;margin:0 auto;padding:0 1.1rem;position:relative;z-index:1}
+nav.top{font-family:var(--sans);font-size:.86rem;padding:1rem 0;display:flex;flex-wrap:wrap;gap:.35rem 1.1rem}
+nav.top a{color:var(--dim);text-decoration:none} nav.top a:hover,nav.top a[aria-current]{color:var(--gold)}
+
+header.hero{text-align:center;padding:2rem 0 .6rem}
+.kicker{font-family:var(--sans);font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+h1{font-weight:400;font-size:clamp(2rem,7.4vw,3.6rem);line-height:1.08;margin-top:.4rem;letter-spacing:-.01em}
+.tagline{color:var(--dim);font-size:clamp(1.03rem,2.5vw,1.22rem);margin-top:.45rem;font-style:italic}
+.note{font-family:var(--sans);font-size:.86rem;color:var(--faint);margin-top:.9rem}
+main section{margin:2.8rem 0}
+h2{font-weight:400;font-size:clamp(1.5rem,4vw,2.05rem);margin-bottom:.5rem;line-height:1.2}
+h3{font-family:var(--sans);font-size:.95rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin:1.2rem 0 .4rem}
+p+p{margin-top:.7rem}
+.lede-in{color:var(--dim)}
+ol.rules{counter-reset:r;list-style:none;padding:0;margin-top:.6rem}
+ol.rules li{counter-increment:r;position:relative;padding:.85rem 1rem .85rem 3.2rem;border:1px solid var(--line);border-radius:16px;background:rgba(21,11,34,.66);margin:.6rem 0}
+ol.rules li::before{content:counter(r);position:absolute;left:1rem;top:.9rem;width:1.7rem;height:1.7rem;border-radius:50%;background:var(--gold);color:#1a1206;font-family:var(--sans);font-weight:700;text-align:center;line-height:1.7rem;font-size:.9rem}
+ol.rules b{color:var(--cream)}
+
+.vortex-wrap{display:flex;flex-wrap:wrap;gap:1.2rem;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:20px;padding:1rem;background:rgba(21,11,34,.6)}
+.vortex-wrap svg{width:min(360px,86vw);height:auto;display:block}
+.vortex-copy{flex:1 1 18rem;min-width:16rem;color:var(--dim)}
+.vortex-copy p{margin-top:.6rem}
+.vortex-copy b{color:var(--gold)}
+
+table.ledger{width:100%;border-collapse:collapse;margin-top:.8rem;font-size:.97rem}
+table.ledger th,table.ledger td{padding:.55rem .5rem;border-bottom:1px dashed rgba(240,196,100,.2);text-align:left;vertical-align:top}
+table.ledger th{font-family:var(--sans);font-size:.76rem;letter-spacing:.08em;text-transform:uppercase;color:var(--faint);font-weight:600}
+table.ledger td.code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.84rem;color:var(--gold)}
+table.ledger td.emoji{font-size:1.2rem}
+.ledger-state{font-family:var(--sans);font-size:.88rem;color:var(--faint);margin-top:.6rem}
+
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:.9rem;margin-top:.8rem}
+.badge-card{border:1px solid var(--line);border-radius:18px;padding:.9rem;background:rgba(21,11,34,.66);text-align:center}
+.badge-card img{width:100%;max-width:280px;height:auto;display:block;margin:0 auto}
+.badge-card .cap{font-family:var(--sans);font-size:.82rem;color:var(--faint);margin-top:.5rem}
+
+.honest{border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem;background:rgba(21,11,34,.62);color:var(--dim);font-size:.97rem}
+ul.plain{padding-left:1.2rem}
+ul.plain li{margin:.35rem 0}
+.next{border:1px dashed var(--line);border-radius:14px;padding:.9rem 1.1rem;color:var(--dim);font-family:var(--sans);font-size:.9rem}
+
+.pagefoot{border-top:1px solid var(--line);margin-top:3rem;padding:1.4rem 0 2.2rem;font-family:var(--sans);font-size:.86rem;color:var(--faint)}
+.pagefoot p+p{margin-top:.5rem}
+
+@media (max-width:760px){
+  .osof-slot, #oso-frames, #olelo, button.fx, #lisbon-unicorn-door{display:none!important}
+  nav.top{font-size:.78rem;gap:.2rem .7rem;padding:.7rem 0 .2rem}
+  h1{font-size:clamp(1.9rem,10vw,2.6rem)}
+  table.ledger th:nth-child(5),table.ledger td:nth-child(5){display:none}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+<nav class="top" aria-label="Open Source Orchestra"><a href="https://opensourceorchestra.org/">🎻 Open Source Orchestra</a><a href="https://opensourceorchestra.org/circle/" aria-current="page">🌀 Circle of Trust</a><a href="https://opensourceorchestra.org/happynewyearliraz/">🦋 Happy New Year</a><a href="https://opensourceorchestra.org/happynewyearqz/">🦋 The quiz</a><a href="https://opensourceorchestra.org/takedown/">🛡️ Takedown</a></nav>
+
+<header class="hero">
+<p class="kicker">The Open Source Orchestra · 1 January 2027</p>
+<h1>🌀 ʻOhana Circle of Trust</h1>
+<p class="tagline">A badge you can only get from a real human who met you in person.</p>
+<p class="note">Step 1 of the Circle: the rule · the vortex · the ledger · the badges · free forever · no tracking</p>
+</header>
+
+<main id="main">
+
+<section aria-labelledby="rule-h">
+<h2 id="rule-h">📜 The rule</h2>
+<ol class="rules">
+<li><b>One badge = one real meeting.</b> “I met &lt;name&gt; in person, and I vouch: they are a good-faith human.” Nothing more is claimed.</li>
+<li><b>Only a badge holder can give a badge.</b> The first badge is the root, #0. <b>Badges are free — never sold, never bought. Money never buys a badge.</b></li>
+<li><b>No one is an authority.</b> A badge is an invitation, not a rank. One word from anyone and a line goes — <a href="/takedown/">takedown first</a>, questions second.</li>
+</ol>
+</section>
+
+<section aria-labelledby="vortex-h" id="vortex">
+<h2 id="vortex-h">🌀 The 369 vortex</h2>
+<div class="vortex-wrap">
+<svg viewBox="0 0 520 520" role="img" aria-label="The 369 vortex: nine nodes on a circle, the doubling circuit 1-2-4-8-7-5 and the gold 3-6-9 triangle">
+<circle cx="260" cy="250" r="236" fill="rgba(21,11,34,.8)" stroke="rgba(240,196,100,.35)" stroke-width="1.5"/>
+<circle cx="260.0" cy="82.0" r="4.5" fill="rgba(247,236,217,.8)"/>
+<text x="260.0" y="61.0" font-family="ui-sans-serif,system-ui,sans-serif" font-size="15" fill="rgba(247,236,217,.8)" text-anchor="middle">1</text>
+<circle cx="368.0" cy="121.3" r="4.5" fill="rgba(247,236,217,.8)"/>
+<text x="384.7" y="106.4" font-family="ui-sans-serif,system-ui,sans-serif" font-size="15" fill="rgba(247,236,217,.8)" text-anchor="middle">2</text>
+<circle cx="425.4" cy="220.8" r="7" fill="#f0c464"/>
+<text x="451.1" y="221.3" font-family="ui-sans-serif,system-ui,sans-serif" font-size="15" fill="#f0c464" text-anchor="middle">3</text>
+<circle cx="405.5" cy="334.0" r="4.5" fill="rgba(247,236,217,.8)"/>
+<text x="428.0" y="352.0" font-family="ui-sans-serif,system-ui,sans-serif" font-size="15" fill="rgba(247,236,217,.8)" text-anchor="middle">4</text>
+<circle cx="317.5" cy="407.9" r="4.5" fill="rgba(247,236,217,.8)"/>
+<text x="326.4" y="437.3" font-family="ui-sans-serif,system-ui,sans-serif" font-size="15" fill="rgba(247,236,217,.8)" text-anchor="middle">5</text>
+<circle cx="202.5" cy="407.9" r="7" fill="#f0c464"/>
+<text x="193.6" y="437.3" font-family="ui-sans-serif,system-ui,sans-serif" font-size="15" fill="#f0c464" text-anchor="middle">6</text>
+<circle cx="114.5" cy="334.0" r="4.5" fill="rgba(247,236,217,.8)"/>
+<text x="92.0" y="352.0" font-family="ui-sans-serif,system-ui,sans-serif" font-size="15" fill="rgba(247,236,217,.8)" text-anchor="middle">7</text>
+<circle cx="94.6" cy="220.8" r="4.5" fill="rgba(247,236,217,.8)"/>
+<text x="68.9" y="221.3" font-family="ui-sans-serif,system-ui,sans-serif" font-size="15" fill="rgba(247,236,217,.8)" text-anchor="middle">8</text>
+<circle cx="152.0" cy="121.3" r="7" fill="#f0c464"/>
+<text x="135.3" y="106.4" font-family="ui-sans-serif,system-ui,sans-serif" font-size="15" fill="#f0c464" text-anchor="middle">9</text>
+<polyline points="260.0,82.0 368.0,121.3 405.5,334.0 94.6,220.8 114.5,334.0 317.5,407.9 260.0,82.0" fill="none" stroke="rgba(247,236,217,.45)" stroke-width="2"/>
+<polygon points="425.4,220.8 202.5,407.9 152.0,121.3 425.4,220.8" fill="rgba(240,196,100,.10)" stroke="#f0c464" stroke-width="2.5"/>
+<circle cx="260" cy="250" r="70" fill="rgba(11,6,18,.88)" stroke="#f0c464" stroke-width="2"/>
+<text x="260" y="246" font-family="Georgia,serif" font-size="34" fill="#f0c464" text-anchor="middle">3 · 6 · 9</text>
+<text x="260" y="272" font-family="ui-sans-serif,system-ui,sans-serif" font-size="11" letter-spacing="2" fill="rgba(247,236,217,.7)" text-anchor="middle">CIRCLE OF TRUST</text>
+</svg>
+<div class="vortex-copy">
+<p><b>3</b> — the first circle: the root verifies <b>two people</b> → one triangle.</p>
+<p><b>6</b> — each of the two verifies one more → six.</p>
+<p><b>9</b> — each of the three verifies one more → nine. <b>9 is the ceiling of one circle.</b></p>
+<p>Past 9, the vortex repeats: <b>a new circle starts beside it.</b> The network grows in 3s — and no one depends on one person any more. Every badge holder can vouch for the next human.</p>
+<p class="note">Nine nodes: the doubling circuit 1-2-4-8-7-5 and the 3-6-9 triangle.</p>
+</div>
+</div>
+</section>
+
+<section aria-labelledby="ledger-h" id="ledger">
+<h2 id="ledger-h">📖 The ledger — every badge, in the open</h2>
+<p class="lede-in">One line = one badge given in person. Only a display name (or pseudonym), an emoji, the voucher, the date and an optional city are kept. The ledger is a plain public file — <a href="ledger.json">ledger.json</a>.</p>
+<div id="ledgerBox"><p class="ledger-state">Loading the ledger…</p></div>
+<p class="ledger-state" id="ledgerMeta"></p>
+<p class="ledger-state">First circle proposed: <b>Sanctuary Sunday, 3 January 2027, 17:20 Chiang Mai</b> — two people vouched in person by the root, making the first 3-circle.</p>
+</section>
+
+<section aria-labelledby="badges-h" id="badges">
+<h2 id="badges-h">🎖️ The badges</h2>
+<div class="gallery">
+<figure class="badge-card">
+<img src="img/badge-ohana.svg" alt="The ʻOhana badge: a night-violet disc with the 369 vortex — nine nodes, the doubling circuit and the gold 3-6-9 triangle — with a name and emoji at the centre" width="400" height="400" loading="lazy">
+<figcaption class="cap"><b>ʻOhana badge</b> — for the verified person. <a href="img/badge-ohana.svg">SVG</a> · <a href="img/badge-ohana.png">PNG</a></figcaption>
+</figure>
+<figure class="badge-card">
+<img src="img/badge-friend.svg" alt="The friend badge: the same 369 vortex, for the voucher who gave it" width="400" height="400" loading="lazy">
+<figcaption class="cap"><b>Friend badge</b> — the voucher's mark: “I vouched”. <a href="img/badge-friend.svg">SVG</a> · <a href="img/badge-friend.png">PNG</a></figcaption>
+</figure>
+</div>
+<p class="note">Specimens — the first real badges are minted at the first circle. CC BY-SA 4.0: print them, cut them, give them.</p>
+
+<h3>How a badge is made (30 seconds, by phone)</h3>
+<p class="lede-in">Two humans, <b>in person</b> → the voucher (a badge holder) opens this page → “vouch for someone” → name as they want it printed (or a pseudonym) + emoji + optional city → “I vouch” → a line joins the ledger → the badge is minted → the new person can vouch for the next one.</p>
+<p class="note">The vouch form is the next step — it arrives on Shaka's go. The rule, the vortex, the ledger and the badges are live now.</p>
+</section>
+
+<section aria-labelledby="privacy-h" id="privacy">
+<h2 id="privacy-h">🔒 Privacy — no tracking, by construction</h2>
+<ul class="plain">
+<li><b>We store:</b> display name or pseudonym · emoji · voucher code · date · optional city.</li>
+<li><b>We never store:</b> email, phone, photos (unless chosen), fingerprints, IPs, cookies, analytics.</li>
+<li><b>No accounts.</b> The ledger is a plain public file; its history is the audit. A line can be removed with one word.</li>
+</ul>
+<p class="honest">A badge says one sentence — <b>someone met me and vouched for me</b> — and nothing else. It is not an identity, not a score, not a token.</p>
+</section>
+
+<section aria-labelledby="next-h">
+<h2 id="next-h">🧭 What comes next</h2>
+<p class="next">Step 1 (this page) is live. Next — on Shaka's go: the vouch form, badge minting, the layer counter (3 → 6 → 9), and the first circle at Sanctuary Sunday, 3 January 2027, 17:20. Nothing is announced and nothing is posted without Shaka's word.</p>
+</section>
+
+</main>
+
+<aside class="pagefoot" aria-label="About this page">
+<p>🌀 ʻOhana Circle of Trust · from Shaka Lei Kaumaka and the AI ʻohana · CC BY-SA 4.0 — fork it, print it, give it</p>
+<p><a href="https://opensourceorchestra.org/">opensourceorchestra.org</a> · <a href="https://opensourceorchestra.org/takedown/">takedown first</a></p>
+</aside>
+</div>
+
+<script>
+(function(){
+  var box=document.getElementById('ledgerBox'), meta=document.getElementById('ledgerMeta');
+  function td(text, cls){ var c=document.createElement('td'); if(cls) c.className=cls; c.textContent=text||''; return c; }
+  fetch('ledger.json',{cache:'no-store'}).then(function(r){ if(!r.ok) throw new Error('ledger '+r.status); return r.json(); }).then(function(d){
+    var es=(d.entries||[]);
+    var table=document.createElement('table'); table.className='ledger';
+    var thead=document.createElement('thead'); var hr=document.createElement('tr');
+    ['code','','name','vouched by','layer','date'].forEach(function(t){ var th=document.createElement('th'); th.textContent=t; hr.appendChild(th); });
+    thead.appendChild(hr); table.appendChild(thead);
+    var tb=document.createElement('tbody');
+    es.forEach(function(e){
+      var tr=document.createElement('tr');
+      tr.appendChild(td(e.code,'code')); tr.appendChild(td(e.emoji,'emoji')); tr.appendChild(td(e.name)); tr.appendChild(td(e.vouched_by||'— root —','code')); tr.appendChild(td(e.layer)); tr.appendChild(td(e.date));
+      tb.appendChild(tr);
+    });
+    table.appendChild(tb);
+    box.innerHTML=''; box.appendChild(table);
+    meta.textContent='Ledger updated '+d.updated+' · '+es.length+' line'+(es.length===1?'':'s')+' so far';
+  }).catch(function(err){
+    box.innerHTML=''; var p=document.createElement('p'); p.className='ledger-state';
+    p.textContent='The ledger could not be loaded ('+err.message+'). Please open ledger.json directly.';
+    box.appendChild(p);
+  });
+})();
+</script>
+<script src="/assets/lisbon-unicorn.js" data-lisbon-unicorn-loader defer></script>
+<script src="https://live.zuchiangmai.app/widget.js" async></script>
+<script src="https://frames.opensourceorchestra.org/frames.js" data-door="auto" defer></script>
+<script src="https://lang.opensourceorchestra.org/lang.js" async></script>
+</body>
+</html>

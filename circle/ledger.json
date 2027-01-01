@@ -1,0 +1,8 @@
+{
+  "schema": "ohana-circle-of-trust/1",
+  "updated": "2027-01-01",
+  "note": "The public ledger of the ʻOhana Circle of Trust. One line = one badge given in person. Only display name/pseudonym, emoji, voucher code, date and optional city are stored. One word removes a line.",
+  "entries": [
+    { "code": "FRIEND-3-0000", "kind": "friend", "name": "Shaka 🤙", "emoji": "🤙", "vouched_by": null, "layer": "root", "date": "2027-01-01", "city": "" }
+  ]
+}
