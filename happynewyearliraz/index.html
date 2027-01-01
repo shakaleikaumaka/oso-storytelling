@@ -294,6 +294,8 @@ body.vrfull .vr-head p{font-size:.8rem}
       ctx.restore();
     }
   }
+  window.__gardenBloom=function(){ flow.push({x:RAND(0,W),h:RAND(60,140),ph:RAND(0,6.28),c:(Math.random()<.5?'240,196,100':'232,106,146'),sz:RAND(2.2,3.5)}); };
+  window.__gardenBloomAll=function(){ for(var i=0;i<24;i++) window.__gardenBloom(); };
   var last=0;
   function loop(ts){ var dt=Math.min(.05,((ts-last)||16)/1000); last=ts; draw(dt); raf=requestAnimationFrame(loop); }
   size(); window.addEventListener('resize', size);
@@ -351,12 +353,15 @@ body.vrfull .vr-head p{font-size:.8rem}
       info=document.getElementById('vrInfo'), cnt=document.getElementById('vrCount'),
       cards=stage.querySelectorAll('.ex'), N=EX.length, cur=0, STEP=360/N;
   var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var seen={}, seenCount=0;
 
   function fire(i){
     cur=((i%N)+N)%N;
     stage.style.transform='rotateY('+(-cur*STEP)+'deg)';
     cards.forEach(function(c,k){ c.classList.toggle('front', k===cur); });
-    cnt.textContent=(cur+1)+' / '+N;
+    if(!seen[cur]){ seen[cur]=1; seenCount++; if(window.__gardenBloom) window.__gardenBloom(); }
+    cnt.textContent=(cur+1)+' / '+N+' · 🌸 '+seenCount+' discovered';
+    if(seenCount===N && window.__gardenBloomAll) window.__gardenBloomAll();
     var e=EX[cur];
     info.innerHTML='<div class="big">'+e.ic+'</div><div class="h">'+e.n+'</div><div class="w">'+e.tag+(e.warn?' ⚠️':'')+'</div><p>'+e.d+'</p><p class="lk"><a href="'+e.h+'" rel="noopener">'+e.link+' ↗</a></p><p class="back"><button type="button" class="btn alt" id="vrBack">🕶️ Enter VR — back to the ring</button></p>';
     document.getElementById('vrBack').addEventListener('click', enterVR);
