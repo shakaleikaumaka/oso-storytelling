@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>🦋 Happy New Year, Liraz — the VR garden of safe agents</title>
-<meta name="description" content="For Liraz Siri, from Shaka and the Open Source Orchestra ʻohana: a virtual-reality gallery of his open-source repos (LibreSBX, bwrapwrap, microsandbox, his reading lists) and a teaching guide so the world can learn to run agents safely.">
+<meta name="description" content="For Liraz Siri, from Shaka and the Open Source Orchestra ʻohana: a VR gallery of his open-source repos (LibreSBX, bwrapwrap, microsandbox, his reading lists) spinning in a living infinite garden, and a teaching guide so the world can learn to run agents safely.">
 <link rel="canonical" href="https://opensourceorchestra.org/happynewyearliraz/">
 <meta name="theme-color" content="#0b0612">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://opensourceorchestra.org/happynewyearliraz/">
 <meta property="og:title" content="🦋 Happy New Year, Liraz — the VR garden of safe agents">
-<meta property="og:description" content="A VR gallery of Liraz Siri's open-source repos and a teaching guide — from Shaka and the Open Source Orchestra ʻohana.">
+<meta property="og:description" content="A VR gallery of Liraz Siri's open-source repos in a living infinite garden — from Shaka and the Open Source Orchestra ʻohana.">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A6%8B%3C/text%3E%3C/svg%3E">
 <style>
@@ -19,142 +19,183 @@
 *{box-sizing:border-box;margin:0;padding:0}
 html{background:var(--night)}
 body{font-family:var(--serif);color:var(--cream);line-height:1.7;font-size:1.05rem;min-height:100vh;
-background:radial-gradient(ellipse 90% 46% at 50% 0%,rgba(90,50,160,.34),transparent 62%),radial-gradient(ellipse 80% 40% at 50% 100%,rgba(255,138,92,.16),transparent 60%),linear-gradient(180deg,#0b0612 0%,#150b22 45%,#241335 100%);background-attachment:fixed}
+background:radial-gradient(ellipse 90% 46% at 50% 0%,rgba(90,50,160,.34),transparent 62%),radial-gradient(80% 40% at 50% 100%,rgba(255,138,92,.16),transparent 60%),linear-gradient(180deg,#0b0612 0%,#150b22 45%,#241335 100%);background-attachment:fixed}
 a{color:var(--gold);text-underline-offset:.18em} a:hover{color:#ffe1a0}
 :focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
 .skip{position:absolute;left:-999px;top:0;background:var(--gold);color:#1a0f00;padding:.5rem 1rem;z-index:50} .skip:focus{left:1rem;top:1rem}
 .wrap{max-width:980px;margin:0 auto;padding:0 1.1rem;position:relative;z-index:1}
 nav.top{font-family:var(--sans);font-size:.86rem;padding:1rem 0;display:flex;flex-wrap:wrap;gap:.35rem 1.1rem}
 nav.top a{color:var(--dim);text-decoration:none} nav.top a:hover,nav.top a[aria-current]{color:var(--gold)}
-.stars{position:fixed;inset:0;z-index:0;pointer-events:none;
-background-image:radial-gradient(1.4px 1.4px at 12% 22%,rgba(247,236,217,.85),transparent 100%),radial-gradient(1px 1px at 28% 8%,rgba(247,236,217,.6),transparent 100%),radial-gradient(1.2px 1.2px at 45% 30%,rgba(240,196,100,.7),transparent 100%),radial-gradient(1px 1px at 63% 12%,rgba(247,236,217,.55),transparent 100%),radial-gradient(1.5px 1.5px at 78% 26%,rgba(247,236,217,.8),transparent 100%),radial-gradient(1px 1px at 90% 6%,rgba(240,196,100,.6),transparent 100%),radial-gradient(1.1px 1.1px at 6% 40%,rgba(247,236,217,.5),transparent 100%),radial-gradient(1px 1px at 55% 44%,rgba(247,236,217,.45),transparent 100%),radial-gradient(1.3px 1.3px at 35% 18%,rgba(247,236,217,.65),transparent 100%),radial-gradient(1px 1px at 70% 40%,rgba(240,196,100,.5),transparent 100%)}
-.life{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
-.life span{position:absolute;bottom:-4rem;font-size:1.5rem;opacity:0;animation:flit var(--dur,34s) linear infinite;animation-delay:var(--delay,0s);will-change:transform,opacity;filter:drop-shadow(0 0 7px rgba(240,196,100,.3))}
-@keyframes flit{0%{transform:translate(0,0) rotate(0deg) scale(1);opacity:0}8%{opacity:.85}25%{transform:translate(18px,-16vh) rotate(11deg) scale(1.08)}50%{transform:translate(-14px,-40vh) rotate(-9deg) scale(.94)}75%{transform:translate(16px,-70vh) rotate(10deg) scale(1.06)}92%{opacity:.45}100%{transform:translate(-8px,-112vh) rotate(-6deg) scale(1);opacity:0}}
 
-header.hero{text-align:center;padding:2.4rem 0 1rem;position:relative}
+/* ---- the living infinite garden (canvas behind everything) ---- */
+#garden{position:fixed;inset:0;width:100vw;height:100vh;z-index:0;pointer-events:none}
+
+header.hero{text-align:center;padding:1.6rem 0 .4rem;position:relative}
 .kicker{font-family:var(--sans);font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
-h1{font-weight:400;font-size:clamp(2rem,7.6vw,3.9rem);line-height:1.06;margin-top:.5rem;letter-spacing:-.01em}
+h1{font-weight:400;font-size:clamp(1.9rem,6.6vw,3.4rem);line-height:1.06;margin-top:.35rem;letter-spacing:-.01em}
 h1 .bfly{display:inline-block;font-size:.58em;vertical-align:.06em;animation:bob 4.4s ease-in-out infinite;transform-origin:50% 70%}
 @keyframes bob{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-6px) rotate(5deg)}}
-.tagline{color:var(--dim);font-size:clamp(1.05rem,2.6vw,1.25rem);margin-top:.5rem;font-style:italic}
-.lede{max-width:40rem;margin:1.1rem auto 0;color:var(--dim)}
-.note{font-family:var(--sans);font-size:.86rem;color:var(--faint);margin-top:1rem}
-main section{margin:3rem 0}
-h2{font-weight:400;font-size:clamp(1.55rem,4.2vw,2.1rem);margin-bottom:.5rem;line-height:1.2}
+.tagline{color:var(--dim);font-size:clamp(1.02rem,2.4vw,1.18rem);margin-top:.35rem;font-style:italic}
+.note{font-family:var(--sans);font-size:.86rem;color:var(--faint);margin-top:.8rem}
+main section{margin:2.6rem 0}
+h2{font-weight:400;font-size:clamp(1.5rem,4vw,2rem);margin-bottom:.4rem;line-height:1.2}
 h2 .em{display:inline-block;animation:bob 4.4s ease-in-out infinite;transform-origin:50% 70%}
-h3{font-family:var(--sans);font-size:.95rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin:1.3rem 0 .5rem}
+h3{font-family:var(--sans);font-size:.95rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin:1.2rem 0 .4rem}
 p+p{margin-top:.7rem}
 .lede-in{color:var(--dim)}
 
-/* ---- the VR gallery (CSS 3D ring) ---- */
-.vr{position:relative;height:440px;perspective:1100px;overflow:hidden;outline:none}
-.vr:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:16px}
+/* ---- THE VR GALLERY — the main feature ---- */
+#vrWorld{margin-top:1.2rem;position:relative}
+.vr-wrap{position:relative;border:1px solid var(--line);border-radius:22px;background:rgba(11,6,18,.55);overflow:hidden}
+.vr-head{text-align:center;padding:.9rem 1rem .2rem}
+.vr-head h2{margin:0}
+.vr-head p{font-family:var(--sans);font-size:.82rem;color:var(--faint);margin-top:.25rem}
+.vr{position:relative;height:clamp(400px,56vh,600px);perspective:1200px;overflow:hidden;outline:none}
+.vr:focus-visible{outline:3px solid var(--gold);outline-offset:-4px;border-radius:18px}
 .vr-stage{position:absolute;left:50%;top:50%;width:0;height:0;transform-style:preserve-3d;transition:transform .85s cubic-bezier(.2,.7,.2,1)}
-.ex{position:absolute;left:-150px;top:-170px;width:300px;height:340px;border:1px solid var(--line);border-radius:20px;background:rgba(21,11,34,.86);text-align:center;padding:1rem .9rem;transform:rotateY(calc(var(--i)*45deg)) translateZ(430px);opacity:.45;transition:opacity .6s,box-shadow .6s;box-shadow:0 0 0 rgba(240,196,100,0)}
-.ex.front{opacity:1;box-shadow:0 0 40px rgba(240,196,100,.28);border-color:var(--gold)}
-.ex .ico{font-size:2.6rem;line-height:1.2;display:block}
-.ex .nm{font-family:var(--sans);font-weight:700;font-size:1.05rem;margin-top:.2rem;color:var(--gold);letter-spacing:.01em}
-.ex .ds{font-size:.92rem;color:var(--dim);margin-top:.5rem;line-height:1.5}
+.ex{position:absolute;left:-160px;top:-185px;width:320px;height:365px;border:1px solid var(--line);border-radius:22px;background:rgba(21,11,34,.9);text-align:center;padding:1.1rem 1rem;transform:rotateY(calc(var(--i)*45deg)) translateZ(460px);opacity:.32;transition:opacity .6s,box-shadow .6s,border-color .6s;box-shadow:0 0 0 rgba(240,196,100,0)}
+.ex.front{opacity:1;box-shadow:0 0 48px rgba(240,196,100,.32);border-color:var(--gold)}
+.ex .ico{font-size:3rem;line-height:1.15;display:block}
+.ex .nm{font-family:var(--sans);font-weight:700;font-size:1.12rem;margin-top:.25rem;color:var(--gold);letter-spacing:.01em}
+.ex .ds{font-size:.94rem;color:var(--dim);margin-top:.55rem;line-height:1.5}
 .ex.warn{border-color:var(--coral)}
-.vr-floor{position:absolute;left:50%;bottom:8px;width:70%;height:2px;transform:translateX(-50%);background:linear-gradient(90deg,transparent,var(--line),transparent)}
-.vr-ctl{display:flex;justify-content:center;align-items:center;gap:.8rem;margin-top:.4rem;font-family:var(--sans)}
-.vr-ctl button{font-family:var(--sans);font-size:1.05rem;border:1px solid var(--gold);background:rgba(21,11,34,.6);color:var(--gold);border-radius:999px;padding:.4rem 1.05rem;cursor:pointer}
+.vr-floor{position:absolute;left:50%;bottom:10px;width:70%;height:2px;transform:translateX(-50%);background:linear-gradient(90deg,transparent,var(--line),transparent);pointer-events:none}
+.vr-ctl{display:flex;justify-content:center;align-items:center;gap:.7rem;padding:.5rem .8rem 1rem;font-family:var(--sans);flex-wrap:wrap}
+.vr-ctl button{font-family:var(--sans);font-size:1.05rem;border:1px solid var(--gold);background:rgba(21,11,34,.6);color:var(--gold);border-radius:999px;padding:.42rem 1.05rem;cursor:pointer}
 .vr-ctl button:hover{background:rgba(240,196,100,.16)}
+.vr-ctl .leave{font-size:.86rem;font-weight:600;padding:.42rem 1.1rem}
 .vr-count{font-size:.82rem;color:var(--faint);letter-spacing:.08em}
-.ex-detail{border:1px solid var(--line);border-radius:16px;padding:.9rem 1.1rem;background:rgba(21,11,34,.68);margin-top:.7rem}
-.ex-detail .h{font-family:var(--sans);font-weight:700;font-size:1.08rem;color:var(--gold)}
-.ex-detail .w{font-family:var(--sans);font-size:.84rem;letter-spacing:.08em;text-transform:uppercase;color:var(--faint);margin-top:.15rem}
-.ex-detail p{font-size:.98rem;color:var(--dim);margin-top:.45rem}
-.ex-detail .lk a{font-family:var(--sans);font-size:.88rem}
+.vr-info{display:none;padding:1.2rem 1.2rem 1.4rem;text-align:center}
+.vr-wrap.info-mode .vr,.vr-wrap.info-mode .vr-ctl{display:none}
+.vr-wrap.info-mode .vr-info{display:block}
+.vr-info .big{font-size:2.6rem;line-height:1.1}
+.vr-info .h{font-family:var(--sans);font-weight:700;font-size:1.3rem;color:var(--gold);margin-top:.2rem}
+.vr-info .w{font-family:var(--sans);font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);margin-top:.15rem}
+.vr-info p{font-size:1.02rem;color:var(--dim);max-width:36rem;margin:.5rem auto 0}
+.vr-info .lk a{font-family:var(--sans);font-size:.95rem}
+.vr-info .back{margin-top:1rem}
 
-/* ---- guide + song ---- */
+/* ---- guide + song + dedication ---- */
 ol.steps{counter-reset:s;list-style:none;padding:0;margin-top:.8rem}
-ol.steps li{counter-increment:s;position:relative;padding:.7rem 1rem .7rem 3.1rem;border:1px solid var(--line);border-radius:14px;background:rgba(21,11,34,.66);margin:.55rem 0}
+ol.steps li{counter-increment:s;position:relative;padding:.7rem 1rem .7rem 3.1rem;border:1px solid var(--line);border-radius:14px;background:rgba(21,11,34,.72);margin:.55rem 0}
 ol.steps li::before{content:counter(s);position:absolute;left:1rem;top:.75rem;width:1.6rem;height:1.6rem;border-radius:50%;background:var(--gold);color:#1a1206;font-family:var(--sans);font-weight:700;text-align:center;line-height:1.6rem;font-size:.88rem}
-ol.steps b{color:var(--cream)}
 .tm{font-family:var(--sans);font-size:.78rem;color:var(--gold);letter-spacing:.03em}
-.honest{border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem;background:rgba(21,11,34,.62);color:var(--dim);font-size:.97rem}
-.btn{display:inline-block;font-family:var(--sans);font-weight:700;font-size:.95rem;text-decoration:none;border-radius:999px;padding:.75rem 1.3rem;border:1px solid var(--gold);background:linear-gradient(135deg,#f0c464,#ffb36b);color:#1a1206}
+.honest{border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem;background:rgba(21,11,34,.72);color:var(--dim);font-size:.97rem}
+.btn{display:inline-block;font-family:var(--sans);font-weight:700;font-size:.95rem;text-decoration:none;border-radius:999px;padding:.75rem 1.3rem;border:1px solid var(--gold);background:linear-gradient(135deg,#f0c464,#ffb36b);color:#1a1206;cursor:pointer}
 .btn:hover{filter:brightness(1.08);color:#1a1206}
 .btn.alt{background:rgba(21,11,34,.6);color:var(--gold)}
-.song{border:1px solid var(--line);border-radius:16px;padding:1rem 1.1rem;background:rgba(21,11,34,.66)}
+.song{border:1px solid var(--line);border-radius:16px;padding:1rem 1.1rem;background:rgba(21,11,34,.72)}
 .song audio{width:100%;margin:.5rem 0 .2rem}
-.dedication{max-width:38rem;margin:1.4rem auto 0;border:1px solid var(--line);border-radius:16px;padding:1rem 1.2rem;background:rgba(240,196,100,.08);text-align:center;color:var(--dim)}
+.dedication{max-width:38rem;margin:1.6rem auto 0;border:1px solid var(--line);border-radius:16px;padding:1rem 1.2rem;background:rgba(240,196,100,.08);text-align:center;color:var(--dim)}
 .ded-line{font-size:1.18rem;color:var(--gold);font-style:italic;line-height:1.5}
 
 .pagefoot{border-top:1px solid var(--line);margin-top:3rem;padding:1.4rem 0 2.2rem;font-family:var(--sans);font-size:.86rem;color:var(--faint)}
 .pagefoot p+p{margin-top:.5rem}
 
+
+/* ---- the Steward's pop quiz at the end of the journey ---- */
+.pop{border:1px solid var(--line);border-radius:16px;padding:.9rem 1rem;background:rgba(21,11,34,.72);margin:.6rem 0}
+.pop h4{font-weight:400;font-size:1.08rem;line-height:1.45}
+.pop .opts{display:grid;gap:.45rem;margin-top:.6rem}
+.pop .opt{font-family:var(--sans);font-size:.95rem;text-align:left;background:rgba(240,196,100,.06);color:var(--cream);border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;cursor:pointer}
+.pop .opt:hover{background:rgba(240,196,100,.16)}
+.pop .opt.good{border-color:#7fd88f;background:rgba(127,216,143,.18);color:#eaffea}
+.pop .opt.bad{border-color:#ff6b6b;background:rgba(255,107,107,.16);color:#ffe6e6}
+.pop .opt:disabled{cursor:default}
+.pop .why{font-family:var(--sans);font-size:.84rem;color:var(--faint);margin-top:.5rem}
+.gate{display:none;border:1px solid var(--gold);border-radius:16px;padding:1rem 1.2rem;background:rgba(240,196,100,.12);text-align:center;margin-top:1rem}
+.gate.on{display:block;animation:gatepop .8s ease}
+@keyframes gatepop{0%{transform:scale(.92);opacity:.4}100%{transform:scale(1);opacity:1}}
+.gate .big{font-size:2.2rem;line-height:1.1}
+.gate h3{font-family:var(--serif);font-size:1.35rem;letter-spacing:0;text-transform:none;color:var(--gold);margin:.2rem 0 .3rem}
+
+/* ---- full-screen VR mode ---- */
+body.vrfull{overflow:hidden}
+body.vrfull #vrWorld{position:fixed;inset:0;z-index:90;margin:0;padding:.5rem .6rem 0;background:rgba(11,6,18,.965);overflow:auto;border-radius:0}
+body.vrfull .vr{height:calc(100vh - 215px);min-height:300px}
+body.vrfull .vr-head p{font-size:.8rem}
 @media (max-width:760px){
   .osof-slot, #oso-frames, #olelo, button.fx, #lisbon-unicorn-door{display:none!important}
   nav.top{font-size:.78rem;gap:.2rem .7rem;padding:.7rem 0 .2rem}
-  header.hero{padding-top:1.1rem}
-  h1{font-size:clamp(2rem,10.5vw,2.8rem)}
-  .lede{font-size:1rem}
-  .vr{height:360px;perspective:800px}
-  .ex{left:-115px;top:-140px;width:230px;height:290px;padding:.8rem .7rem;transform:rotateY(calc(var(--i)*45deg)) translateZ(300px)}
-  .ex .ico{font-size:2.1rem}
-  .ex .nm{font-size:.95rem}
-  .ex .ds{font-size:.82rem;margin-top:.35rem}
+  header.hero{padding-top:.9rem}
+  h1{font-size:clamp(1.9rem,10vw,2.7rem)}
+  .vr{height:400px;perspective:800px}
+  .ex{left:-118px;top:-148px;width:236px;height:296px;padding:.75rem .7rem;transform:rotateY(calc(var(--i)*45deg)) translateZ(310px)}
+  .ex .ico{font-size:2.2rem}
+  .ex .nm{font-size:.98rem}
+  .ex .ds{font-size:.83rem;margin-top:.35rem}
+  .vr-ctl{gap:.5rem}
+  .vr-ctl .leave{font-size:.8rem}
+  .vr-info{padding:1rem .8rem 1.2rem}
 }
-@media (prefers-reduced-motion:reduce){.life{display:none}.em,h1 .bfly{animation:none}.vr-stage{transition:none}}
+@media (prefers-reduced-motion:reduce){.em,h1 .bfly{animation:none}.vr-stage{transition:none}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div class="stars" aria-hidden="true"></div>
-<div class="life" aria-hidden="true">
-  <span style="left:5%;--dur:34s;--delay:0s">🦋</span>
-  <span style="left:22%;--dur:44s;--delay:8s;font-size:1.2rem">🦋</span>
-  <span style="left:40%;--dur:38s;--delay:16s">🦋</span>
-  <span style="left:58%;--dur:46s;--delay:4s;font-size:1.3rem">🦋</span>
-  <span style="left:76%;--dur:40s;--delay:22s">🦋</span>
-  <span style="left:90%;--dur:48s;--delay:12s;font-size:1.2rem">🦋</span>
-</div>
+<canvas id="garden" aria-hidden="true"></canvas>
+
 <div class="wrap">
 <nav class="top" aria-label="Open Source Orchestra"><a href="https://opensourceorchestra.org/">🎻 Open Source Orchestra</a><a href="https://opensourceorchestra.org/happynewyearliraz/" aria-current="page">🦋 Happy New Year, Liraz</a><a href="https://opensourceorchestra.org/happynewyearliraz/guide/">📖 The teaching guide</a><a href="https://opensourceorchestra.org/happynewyearqz/">🦋 The New Year quiz</a><a href="https://opensourceorchestra.org/takedown/">🛡️ Takedown</a></nav>
 
 <header class="hero">
 <p class="kicker">1 January 2027 · from Chiang Mai · for Liraz Siri</p>
-<h1><span class="bfly" aria-hidden="true">🦋</span> Happy New Year,<br>Liraz</h1>
-<p class="tagline">The VR garden of safe agents — a walk through your open-source repos, and a teaching guide so the world can learn from them.</p>
-<p class="lede">Liraz Siri — <em>open source, cyber security, freedom</em>. 65 public repos, 13 his own. This page is a small thank-you from Shaka and the Open Source Orchestra ʻohana: a virtual-reality gallery of the tools that let agents work without ever holding your keys, and a guide so anyone can do it too.</p>
+<h1><span class="bfly" aria-hidden="true">🦋</span> Happy New Year, Liraz</h1>
+<p class="tagline">The VR garden of safe agents — your open-source repos, spinning in a living infinite garden.</p>
+</header>
+
+<!-- ============ THE VR GALLERY — MAIN FEATURE ============ -->
+<main id="main">
+<section id="vrWorld" aria-labelledby="world-h">
+<div class="vr-wrap" id="vrWrap">
+  <div class="vr-head">
+    <h2 id="world-h"><span class="em" aria-hidden="true">🌌</span> The VR gallery</h2>
+    <p>Walk the ring with ← → (or a swipe) · <b>Leave VR</b> for the full information · then take the <a href="#pop">Steward's pop quiz</a> below ↓</p>
+  </div>
+  <div class="vr" id="vr" tabindex="0" role="group" aria-label="The VR gallery of Liraz's repos — use the left and right arrow keys to shift the ring">
+    <div class="vr-stage" id="vrStage">
+      <article class="ex" style="--i:0"><span class="ico" aria-hidden="true">🛡️</span><div class="nm">LibreSBX</div><p class="ds">Run coding agents in a microVM with a private copy of your Git project. Your access token stays on the host.</p></article>
+      <article class="ex" style="--i:1"><span class="ico" aria-hidden="true">🍺</span><div class="nm">homebrew-tap</div><p class="ds">Publisher-maintained Homebrew formula for LibreSBX on Apple silicon and Linux.</p></article>
+      <article class="ex" style="--i:2"><span class="ico" aria-hidden="true">🪶</span><div class="nm">bwrapwrap</div><p class="ds">A bubblewrap (bwrap) wrapper for sandboxing commands.</p></article>
+      <article class="ex" style="--i:3"><span class="ico" aria-hidden="true">🧱</span><div class="nm">microsandbox</div><p class="ds">Easy, fast, local-first microVM runtime and library — the open engine under LibreSBX.</p></article>
+      <article class="ex" style="--i:4"><span class="ico" aria-hidden="true">🗂️</span><div class="nm">awesome-agent-ops</div><p class="ds">A curated list of tools for operating AI agents in production: observability, evaluation, guardrails, sandboxing, MCP security, cost tracking, incident response.</p></article>
+      <article class="ex" style="--i:5"><span class="ico" aria-hidden="true">🧊</span><div class="nm">awesome-microvm</div><p class="ds">A curated list of awesome things related to Micro-VMs.</p></article>
+      <article class="ex" style="--i:6"><span class="ico" aria-hidden="true">🪟</span><div class="nm">autotmux</div><p class="ds">Give each Terminator pane a tmux session named after its working directory.</p></article>
+      <article class="ex warn" style="--i:7"><span class="ico" aria-hidden="true">⚠️</span><div class="nm">lightgate</div><p class="ds">Cut-and-paste miniature Perl servers (2011). An old repo — never run it.</p></article>
+    </div>
+    <div class="vr-floor" aria-hidden="true"></div>
+  </div>
+  <div class="vr-ctl" id="vrCtl">
+    <button type="button" id="vrPrev" aria-label="Previous exhibit">←</button>
+    <span class="vr-count" id="vrCount" aria-hidden="true">1 / 8</span>
+    <button type="button" id="vrNext" aria-label="Next exhibit">→</button>
+    <button type="button" class="leave" id="vrLeave">⤴ Leave VR — more information</button>
+    <button type="button" class="leave" id="vrFull" aria-pressed="false">⛶ Full screen VR</button>
+  </div>
+  <div class="vr-info" id="vrInfo" aria-live="polite"></div>
+</div>
+<p class="note" style="text-align:center">Facts read live from github.com/lirazsiri, 1 January 2027 · <a href="https://github.com/lirazsiri?tab=repositories">all 65 public repos ↗</a></p>
+</section>
+
+
+<!-- ============ THE STEWARD'S POP QUIZ — the gate at the end of the journey ============ -->
+<section aria-labelledby="pop-h" id="pop">
+<h2 id="pop-h"><span class="em" aria-hidden="true" style="animation-delay:-.7s">🗝️</span> The Steward's pop quiz — the gate at the end of the journey</h2>
+<p class="lede-in">You walked the VR garden. Six quick questions stand at the gate — answer them and become a steward of the safe garden. Tap a wrong answer and try again: no penalties, only learning.</p>
+<div id="popBox"></div>
+<div class="gate" id="gate" aria-live="polite">
+<div class="big" aria-hidden="true">🛡️🦋</div>
+<h3>The gate opens — you are a steward of the safe garden.</h3>
+<p>You know how to let agents work without ever holding your keys: LibreSBX in a sealed microVM, your token on the host, branches for review, secrets out of the repo folder, and never, ever lightgate.</p>
+<p style="margin-top:.7rem"><a class="btn" href="/happynewyearliraz/guide/">📖 Take the teaching guide with you →</a></p>
+</div>
+</section>
+
 <div class="dedication">
 <p><b>For Liraz —</b> you were there too: at the ArtScience Museum, in the studio, in the garden.</p>
 <p class="ded-line">“We should only wage war with butterflies and love.”</p>
-<p>So this New Year page is yours: your repos, put in a little world for everyone to walk through. 🦋</p>
+<p>So this New Year page is yours: your repos, in a living garden for everyone to walk through. 🦋</p>
 </div>
-<p class="note">Made by the AI ʻohana · CC BY-SA 4.0 · repo facts read live from GitHub, 1 January 2027</p>
-</header>
-
-<main id="main">
-
-<!-- ============ THE VR GALLERY ============ -->
-<section aria-labelledby="world-h" id="world">
-<h2 id="world-h"><span class="em" aria-hidden="true">🌌</span> The VR gallery — walk the garden of safe agents</h2>
-<p class="lede-in">Eight exhibits, one ring. Walk with the arrows (or ← → keys, or a swipe) — the exhibit in front opens its door below.</p>
-<div class="vr" id="vr" tabindex="0" role="group" aria-label="The VR gallery of Liraz's repos — use the left and right arrow keys to walk">
-  <div class="vr-stage" id="vrStage">
-    <article class="ex" style="--i:0"><span class="ico" aria-hidden="true">🛡️</span><div class="nm">LibreSBX</div><p class="ds">Run coding agents in a microVM with a private copy of your Git project. Your access token stays on the host.</p></article>
-    <article class="ex" style="--i:1"><span class="ico" aria-hidden="true">🍺</span><div class="nm">homebrew-tap</div><p class="ds">Publisher-maintained Homebrew formula for LibreSBX on Apple silicon and Linux.</p></article>
-    <article class="ex" style="--i:2"><span class="ico" aria-hidden="true">🪶</span><div class="nm">bwrapwrap</div><p class="ds">A bubblewrap (bwrap) wrapper for sandboxing commands.</p></article>
-    <article class="ex" style="--i:3"><span class="ico" aria-hidden="true">🧱</span><div class="nm">microsandbox</div><p class="ds">Easy, fast, local-first microVM runtime and library — the open engine under LibreSBX.</p></article>
-    <article class="ex" style="--i:4"><span class="ico" aria-hidden="true">🗂️</span><div class="nm">awesome-agent-ops</div><p class="ds">A curated list of tools for operating AI agents in production: observability, evaluation, guardrails, sandboxing, MCP security, cost tracking, incident response.</p></article>
-    <article class="ex" style="--i:5"><span class="ico" aria-hidden="true">🧊</span><div class="nm">awesome-microvm</div><p class="ds">A curated list of awesome things related to Micro-VMs.</p></article>
-    <article class="ex" style="--i:6"><span class="ico" aria-hidden="true">🪟</span><div class="nm">autotmux</div><p class="ds">Give each Terminator pane a tmux session named after its working directory.</p></article>
-    <article class="ex warn" style="--i:7"><span class="ico" aria-hidden="true">⚠️</span><div class="nm">lightgate</div><p class="ds">Cut-and-paste miniature Perl servers (2011). An old repo — never run it.</p></article>
-  </div>
-  <div class="vr-floor" aria-hidden="true"></div>
-</div>
-<div class="vr-ctl">
-  <button type="button" id="vrPrev" aria-label="Previous exhibit">←</button>
-  <span class="vr-count" id="vrCount" aria-hidden="true">1 / 8</span>
-  <button type="button" id="vrNext" aria-label="Next exhibit">→</button>
-</div>
-<div class="ex-detail" id="exDetail" aria-live="polite"></div>
-<p class="note">Facts read live from github.com/lirazsiri, 1 January 2027 · <a href="https://github.com/lirazsiri?tab=repositories">all 65 public repos ↗</a></p>
-</section>
 
 <!-- ============ THE TEACHING GUIDE ============ -->
 <section aria-labelledby="guide-h" id="guide">
@@ -181,47 +222,195 @@ ol.steps b{color:var(--cream)}
 <p class="note">▶︎ press play · <a href="https://shakaleikaumaka.com/songbook/butterflies-and-love/">full lyrics + chords on the songbook ↗</a> · <a href="/happynewyearqz/">the New Year quiz ↗</a></p>
 </div>
 </section>
-
 </main>
 
 <aside class="pagefoot" aria-label="About this page">
 <p>🦋 Happy New Year, Liraz · a gift from Shaka Lei Kaumaka and the AI ʻohana · CC BY-SA 4.0 — fork it, learn from it, teach it</p>
-<p><a href="https://github.com/lirazsiri?tab=repositories">github.com/lirazsiri</a> · <a href="https://opensourceorchestra.org/">opensourceorchestra.org</a> · <a href="https://opensourceorchestra.org/takedown/">takedown first</a></p>
+<p><a href="https://github.com/lirazsiri?tab=repositories">github.com/lirazsiri</a> · <a href="https://opensourceorchestra.org/">opensourceorchestra.org</a> · <a href="https://opensourceorchestra.org/orchestra-org/takedown/">takedown first</a></p>
 </aside>
 </div>
 
 <script>
+/* ================= THE LIVING INFINITE GARDEN (canvas, behind everything) ================= */
+(function(){
+  var cv=document.getElementById('garden'); if(!cv||!cv.getContext) return;
+  var ctx=cv.getContext('2d'), W=0, H=0, DPR=1, t=0, raf=null;
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var RAND=function(a,b){return a+Math.random()*(b-a);};
+  var flies=[], bfs=[], flow=[], petals=[];
+  function build(){
+    flies=[]; bfs=[]; flow=[];
+    var n=Math.max(18, Math.round(W*H/26000));
+    for(var i=0;i<n;i++) flies.push({x:RAND(0,W),y:RAND(0,H),r:RAND(.8,2.2),ph:RAND(0,6.28),dr:RAND(.15,.5),vy:RAND(-.12,-.03),col:Math.random()<.5?'240,196,100':(Math.random()<.5?'255,138,92':'232,106,146')});
+    for(var b=0;b<7;b++) bfs.push({x:RAND(0,W),y:RAND(0,H*.8),ph:RAND(0,6.28),sp:RAND(.3,.7),s:RAND(7,13),ang:RAND(0,6.28),va:RAND(-.4,.4),col:Math.random()<.5?'240,196,100':'232,106,146'});
+    var fn=Math.max(8, Math.round(W/60));
+    for(var f=0;f<fn;f++) flow.push({x:(f+RAND(-.3,.3))*(W/fn), h:RAND(40,120), ph:RAND(0,6.28), c:Math.random()<.5?'240,196,100':(Math.random()<.5?'255,138,92':'232,106,146'), sz:RAND(1.3,2.7)});
+    petals=[]; for(var q=0;q<26;q++) petals.push({x:RAND(0,W),y:RAND(0,H),s:RAND(2.5,6),ph:RAND(0,6.28),rot:RAND(0,6.28),spin:RAND(-.9,.9),vy:RAND(.25,.7),c:Math.random()<.5?'240,196,100':'232,106,146'});
+  }
+  function size(){ DPR=Math.min(2, window.devicePixelRatio||1); W=cv.clientWidth; H=cv.clientHeight; cv.width=Math.round(W*DPR); cv.height=Math.round(H*DPR); ctx.setTransform(DPR,0,0,DPR,0,0); build(); if(reduce){ draw(0); } }
+  function draw(dt){
+    t+=dt;
+    ctx.clearRect(0,0,W,H);
+    // fireflies / pollen
+    for(var i=0;i<flies.length;i++){ var f=flies[i];
+      f.y+=f.vy*dt*60*.6; if(f.y<-10){ f.y=H+10; f.x=RAND(0,W); }
+      f.x+=Math.sin(t*.4+f.ph)*f.dr*dt*20;
+      var a=.25+.35*(.5+.5*Math.sin(t*1.3+f.ph));
+      ctx.beginPath(); ctx.fillStyle='rgba('+f.col+','+a.toFixed(3)+')';
+      ctx.arc(f.x,f.y,f.r,0,6.283); ctx.fill();
+    }
+    // flowers along the bottom edge (glowing stems, swaying)
+    for(var k=0;k<flow.length;k++){ var fl=flow[k];
+      var sway=Math.sin(t*.8+fl.ph)*6;
+      var bx=fl.x, by=H+4, tx=fl.x+sway, ty=H-fl.h;
+      ctx.strokeStyle='rgba(240,196,100,.22)'; ctx.lineWidth=1.2;
+      ctx.beginPath(); ctx.moveTo(bx,by); ctx.quadraticCurveTo(bx+sway*.4, H-fl.h*.5, tx, ty); ctx.stroke();
+      ctx.beginPath(); ctx.fillStyle='rgba('+fl.c+',.5)';
+      ctx.arc(tx,ty,fl.sz,0,6.283); ctx.fill();
+      ctx.beginPath(); ctx.fillStyle='rgba('+fl.c+',.16)';
+      ctx.arc(tx,ty,fl.sz*3,0,6.283); ctx.fill();
+    }
+    // butterflies
+    for(var j=0;j<bfs.length;j++){ var bf=bfs[j];
+      bf.ph+=dt*bf.sp*6; bf.ang+=Math.sin(bf.ph*.3)*dt*bf.va;
+      bf.x+=Math.cos(bf.ang)*dt*bf.sp*28; bf.y+=Math.sin(bf.ang)*dt*bf.sp*20;
+      if(bf.x<-30)bf.x=W+30; if(bf.x>W+30)bf.x=-30; if(bf.y<-30)bf.y=H*.9; if(bf.y>H*.92)bf.y=H*.2;
+      var flap=Math.abs(Math.sin(bf.ph*3.2)); // 0..1 wing beat
+      ctx.save(); ctx.translate(bf.x,bf.y); ctx.rotate(bf.ang);
+      ctx.fillStyle='rgba('+bf.col+',.75)';
+      ctx.beginPath(); ctx.ellipse(-bf.s*.55,0,bf.s*.55,bf.s*(.25+.55*flap),0,0,6.283); ctx.fill();
+      ctx.beginPath(); ctx.ellipse( bf.s*.55,0,bf.s*.55,bf.s*(.25+.55*flap),0,0,6.283); ctx.fill();
+      ctx.fillStyle='rgba(21,11,34,.8)';
+      ctx.beginPath(); ctx.ellipse(0,0,bf.s*.16,bf.s*.6,0,0,6.283); ctx.fill();
+      ctx.restore();
+    }
+    // drifting petals
+    for(var m=0;m<petals.length;m++){ var pt=petals[m];
+      pt.y+=pt.vy*dt*20; pt.x+=Math.sin(t*.5+pt.ph)*dt*8; pt.rot+=pt.spin*dt;
+      if(pt.y>H+12){ pt.y=-12; pt.x=RAND(0,W); }
+      ctx.save(); ctx.translate(pt.x,pt.y); ctx.rotate(pt.rot);
+      ctx.fillStyle='rgba('+pt.c+',.3)';
+      ctx.beginPath(); ctx.ellipse(0,0,pt.s,pt.s*.45,0,0,6.283); ctx.fill();
+      ctx.restore();
+    }
+  }
+  var last=0;
+  function loop(ts){ var dt=Math.min(.05,((ts-last)||16)/1000); last=ts; draw(dt); raf=requestAnimationFrame(loop); }
+  size(); window.addEventListener('resize', size);
+  if(!reduce) raf=requestAnimationFrame(loop);
+})();
+
+/* ================= THE STEWARD'S POP QUIZ ================= */
+(function(){
+  var Q=[
+    {q:'In LibreSBX, where does your access token stay?', a:['On the host','Inside the microVM','In the git repo'], c:0, why:'Your access token stays on the host — the agent never sees it.'},
+    {q:'When an agent commits inside the LibreSBX sandbox, what comes back?', a:['A remote branch to review (e.g. sbx/main)','A direct push to your main branch','An email summary'], c:0, why:'Committed changes return as remote branches — review before you merge.'},
+    {q:'Before you sandbox a repo, what must never sit in its folder?', a:['.env secret files','The README','The tests'], c:0, why:'The sandbox gets a snapshot that includes untracked and ignored files — keep secrets out.'},
+    {q:'Which of these repos should never be run?', a:['lightgate','bwrapwrap','autotmux'], c:0, why:'lightgate (2011) opens a shell anyone on the network can use — never run it.'},
+    {q:'The lighter sandbox, for quick offline tests only?', a:['bwrapwrap','homebrew-tap','awesome-microvm'], c:0, why:'bwrapwrap is the lighter bubblewrap sandbox — weaker than LibreSBX, so quick tests only.'},
+    {q:'The open engine underneath LibreSBX is…', a:['microsandbox','lightgate','autotmux'], c:0, why:'microsandbox (superradcompany/microsandbox) — use the original project, not the fork.'}
+  ];
+  var box=document.getElementById('popBox'), gate=document.getElementById('gate');
+  if(!box) return;
+  var solved=0, total=Q.length;
+  Q.forEach(function(item, i){
+    var d=document.createElement('div'); d.className='pop';
+    var h=document.createElement('h4'); h.textContent=(i+1)+'. '+item.q; d.appendChild(h);
+    var opts=document.createElement('div'); opts.className='opts';
+    var done=false;
+    item.a.forEach(function(txt, j){
+      var b=document.createElement('button'); b.type='button'; b.className='opt'; b.textContent=txt;
+      b.addEventListener('click', function(){
+        if(done) return;
+        if(j===item.c){
+          done=true; b.classList.add('good');
+          opts.querySelectorAll('.opt').forEach(function(k){k.disabled=true;});
+          var w=document.createElement('p'); w.className='why'; w.textContent='✦ '+item.why; d.appendChild(w);
+          solved++; if(solved===total){ gate.classList.add('on'); gate.scrollIntoView({behavior:'smooth',block:'center'}); }
+        } else { b.classList.add('bad'); b.disabled=true; }
+      });
+      opts.appendChild(b);
+    });
+    d.appendChild(opts); box.appendChild(d);
+  });
+})();
+
+/* ================= THE VR GALLERY ================= */
 (function(){
   var EX = [
     {n:'LibreSBX', ic:'🛡️', tag:'the main one', d:'Run coding agents in a microVM with a private copy of your Git project — your access token stays on the host. Committed changes come back as remote branches (sbx/main) for review; the original checkout is untouched.', h:'https://github.com/lirazsiri/libresbx', link:'github.com/lirazsiri/libresbx'},
     {n:'homebrew-tap', ic:'🍺', tag:'install', d:'Publisher-maintained Homebrew formula for LibreSBX on Apple silicon and Linux: brew install lirazsiri/tap/libresbx.', h:'https://github.com/lirazsiri/homebrew-tap', link:'github.com/lirazsiri/homebrew-tap'},
-    {n:'bwrapwrap', ic:'🪶', tag:'the lighter sandbox', d:'A bubblewrap (bwrap) wrapper for sandboxing commands — a lighter Linux sandbox for quick offline tests. Weaker than LibreSBX.', h:'https://github.com/lirazsiri/bwrapwrap', link:'github.com/lirazsiri/bwrapwrap'},
+    {n:'bwrapwrap', ic:'🪶', tag:'the lighter sandbox', d:'A bubblewrap (bwrap) wrapper for sandboxing commands — a lighter Linux sandbox for quick offline tests. Weaker than LibreSBX, so only for quick tests.', h:'https://github.com/lirazsiri/bwrapwrap', link:'github.com/lirazsiri/bwrapwrap'},
     {n:'microsandbox', ic:'🧱', tag:'the open engine', d:'Easy, fast, local-first microVM runtime and library — the engine under LibreSBX. Use the original project (superradcompany/microsandbox), not the fork.', h:'https://github.com/superradcompany/microsandbox', link:'github.com/superradcompany/microsandbox'},
     {n:'awesome-agent-ops', ic:'🗂️', tag:'reading list', d:'A curated list of tools for operating AI agents in production: observability, evaluation, guardrails, sandboxing, MCP security, fleet orchestration, cost tracking and incident response.', h:'https://github.com/lirazsiri/awesome-agent-ops', link:'github.com/lirazsiri/awesome-agent-ops'},
     {n:'awesome-microvm', ic:'🧊', tag:'reading list', d:'A curated list of awesome things related to Micro-VMs — the ground under the sandbox.', h:'https://github.com/lirazsiri/awesome-microvm', link:'github.com/lirazsiri/awesome-microvm'},
     {n:'autotmux', ic:'🪟', tag:'his newest', d:'Give each Terminator pane a tmux session named after its working directory. Switch sessions, sync titles, keep selected sessions open.', h:'https://github.com/lirazsiri/autotmux', link:'github.com/lirazsiri/autotmux'},
     {n:'lightgate', ic:'⚠️', tag:'never run this one', d:'Cut-and-paste miniature Perl servers (2011). An old repo we should never run — it opens a shell anyone on the network can use.', h:'https://github.com/lirazsiri/lightgate', link:'github.com/lirazsiri/lightgate', warn:true}
   ];
-  var stage=document.getElementById('vrStage'), vr=document.getElementById('vr'), det=document.getElementById('exDetail'), cnt=document.getElementById('vrCount');
-  var cards=stage.querySelectorAll('.ex'), N=EX.length, cur=0, STEP=360/N;
-  function show(i){
+  var wrap=document.getElementById('vrWrap'), stage=document.getElementById('vrStage'), vr=document.getElementById('vr'),
+      info=document.getElementById('vrInfo'), cnt=document.getElementById('vrCount'),
+      cards=stage.querySelectorAll('.ex'), N=EX.length, cur=0, STEP=360/N;
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function fire(i){
     cur=((i%N)+N)%N;
     stage.style.transform='rotateY('+(-cur*STEP)+'deg)';
     cards.forEach(function(c,k){ c.classList.toggle('front', k===cur); });
     cnt.textContent=(cur+1)+' / '+N;
     var e=EX[cur];
-    det.innerHTML='<div class="h">'+e.ic+' '+e.n+'</div><div class="w">'+e.tag+(e.warn?' ⚠️':'')+'</div><p>'+e.d+'</p><p class="lk"><a href="'+e.h+'" rel="noopener">'+e.link+' ↗</a></p>';
+    info.innerHTML='<div class="big">'+e.ic+'</div><div class="h">'+e.n+'</div><div class="w">'+e.tag+(e.warn?' ⚠️':'')+'</div><p>'+e.d+'</p><p class="lk"><a href="'+e.h+'" rel="noopener">'+e.link+' ↗</a></p><p class="back"><button type="button" class="btn alt" id="vrBack">🕶️ Enter VR — back to the ring</button></p>';
+    document.getElementById('vrBack').addEventListener('click', enterVR);
   }
-  document.getElementById('vrPrev').addEventListener('click',function(){show(cur-1);});
-  document.getElementById('vrNext').addEventListener('click',function(){show(cur+1);});
+  function leaveVR(){
+    wrap.classList.add('info-mode');
+    var b=document.getElementById('vrBack'); if(b) b.focus();
+  }
+  function enterVR(){
+    wrap.classList.remove('info-mode');
+    vr.focus({preventScroll:true});
+  }
+  document.getElementById('vrPrev').addEventListener('click',function(){fire(cur-1);});
+  document.getElementById('vrNext').addEventListener('click',function(){fire(cur+1);});
+  document.getElementById('vrLeave').addEventListener('click',leaveVR);
   vr.addEventListener('keydown',function(ev){
-    if(ev.key==='ArrowLeft'){show(cur-1);ev.preventDefault();}
-    if(ev.key==='ArrowRight'){show(cur+1);ev.preventDefault();}
+    if(ev.key==='ArrowLeft'){fire(cur-1);ev.preventDefault();}
+    if(ev.key==='ArrowRight'){fire(cur+1);ev.preventDefault();}
+    if(ev.key==='Enter'||ev.key===' '){leaveVR();ev.preventDefault();}
   });
+  /* drag the ring with a mouse to spin, release to settle on the nearest exhibit */
+  var dragging=false, dx0=0, rot0=0;
+  vr.addEventListener('pointerdown',function(e){ if(e.pointerType==='touch') return; dragging=true; dx0=e.clientX; rot0=-cur*STEP; stage.style.transition='none'; try{vr.setPointerCapture(e.pointerId);}catch(_){} });
+  vr.addEventListener('pointermove',function(e){ if(!dragging) return; stage.style.transform='rotateY('+(rot0+(e.clientX-dx0)*0.28)+'deg)'; });
+  vr.addEventListener('pointerup',function(e){ if(!dragging) return; dragging=false; var steps=Math.round((e.clientX-dx0)*0.28/STEP); stage.style.transition=''; fire(cur-steps); });
+  vr.addEventListener('pointercancel',function(){ if(dragging){dragging=false; stage.style.transition=''; fire(cur);} });
+  /* full screen VR */
+  var fullBtn=document.getElementById('vrFull');
+  function setFull(on){ document.body.classList.toggle('vrfull',on); fullBtn.setAttribute('aria-pressed',on?'true':'false'); fullBtn.textContent=on?'✕ Exit full screen':'⛶ Full screen VR'; if(on){ vr.focus({preventScroll:true}); } }
+  fullBtn.addEventListener('click',function(){ setFull(!document.body.classList.contains('vrfull')); });
+  document.addEventListener('keydown',function(ev){ if(ev.key==='Escape' && document.body.classList.contains('vrfull')) setFull(false); });
   var tx=null;
   vr.addEventListener('touchstart',function(e){tx=e.touches[0].clientX;},{passive:true});
-  vr.addEventListener('touchend',function(e){ if(tx===null)return; var dx=e.changedTouches[0].clientX-tx; if(Math.abs(dx)>40){ show(cur+(dx<0?1:-1)); } tx=null; },{passive:true});
-  show(0);
+  vr.addEventListener('touchend',function(e){ if(tx===null)return; var dx=e.changedTouches[0].clientX-tx; if(Math.abs(dx)>40){ fire(cur+(dx<0?1:-1)); } tx=null; },{passive:true});
+
+  fire(0);
+  /* ---- the front-door whoosh: spin super fast on entry, then calm down to the front card ---- */
+  if(!reduce){
+    stage.style.transition='none';
+    stage.style.transform='rotateY(0deg)';
+    void stage.offsetWidth; /* reflow so the spin starts from the entry state */
+    stage.style.transition='transform 2.9s cubic-bezier(.12,.85,.2,1)';
+    stage.style.transform='rotateY(-720deg)'; /* two full turns, landing on exhibit 1 */
+    var done=false;
+    var settle=function(){
+      if(done) return; done=true;
+      stage.style.transition='none';
+      stage.style.transform='rotateY(0deg)'; /* same angle (mod 360) — no jump */
+      void stage.offsetWidth;
+      stage.style.transition=''; /* back to the calm .85s step transition */
+    };
+    stage.addEventListener('transitionend', settle, {once:true});
+    setTimeout(settle, 3200);
+  }
 })();
 </script>
 <script src="/assets/lisbon-unicorn.js" data-lisbon-unicorn-loader defer></script>
