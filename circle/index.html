@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>🌀 ʻOhana Circle of Trust — a badge from a real human</title>
-<meta name="description" content="The ʻOhana Circle of Trust: a badge you can only get from a real human who met you in person. 3 → 6 → 9, free forever, no tracking. The rule, the vortex, the public ledger and the badges.">
+<meta name="description" content="The ʻOhana Circle of Trust: a badge you can only get from a real human who met you in person. 3 → 6 → 9, free forever, no tracking. The rule, the vortex and the badge art.">
 <link rel="canonical" href="https://opensourceorchestra.org/circle/">
 <meta name="theme-color" content="#0b0612">
 <meta property="og:type" content="website">
@@ -48,12 +48,6 @@ ol.rules b{color:var(--cream)}
 .vortex-copy p{margin-top:.6rem}
 .vortex-copy b{color:var(--gold)}
 
-table.ledger{width:100%;border-collapse:collapse;margin-top:.8rem;font-size:.97rem}
-table.ledger th,table.ledger td{padding:.55rem .5rem;border-bottom:1px dashed rgba(240,196,100,.2);text-align:left;vertical-align:top}
-table.ledger th{font-family:var(--sans);font-size:.76rem;letter-spacing:.08em;text-transform:uppercase;color:var(--faint);font-weight:600}
-table.ledger td.code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.84rem;color:var(--gold)}
-table.ledger td.emoji{font-size:1.2rem}
-.ledger-state{font-family:var(--sans);font-size:.88rem;color:var(--faint);margin-top:.6rem}
 
 .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:.9rem;margin-top:.8rem}
 .badge-card{border:1px solid var(--line);border-radius:18px;padding:.9rem;background:rgba(21,11,34,.66);text-align:center}
@@ -72,7 +66,6 @@ ul.plain li{margin:.35rem 0}
   .osof-slot, #oso-frames, #olelo, button.fx, #lisbon-unicorn-door{display:none!important}
   nav.top{font-size:.78rem;gap:.2rem .7rem;padding:.7rem 0 .2rem}
   h1{font-size:clamp(1.9rem,10vw,2.6rem)}
-  table.ledger th:nth-child(5),table.ledger td:nth-child(5){display:none}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
@@ -86,7 +79,7 @@ ul.plain li{margin:.35rem 0}
 <p class="kicker">The Open Source Orchestra · 1 January 2027</p>
 <h1>🌀 ʻOhana Circle of Trust</h1>
 <p class="tagline">A badge you can only get from a real human who met you in person.</p>
-<p class="note">Step 1 of the Circle: the rule · the vortex · the ledger · the badges · free forever · no tracking</p>
+<p class="note">Step 1 of the Circle (read-only): the rule · the vortex · the badge art · free forever · no tracking · no names, no public ledger</p>
 </header>
 
 <main id="main">
@@ -139,14 +132,6 @@ ul.plain li{margin:.35rem 0}
 </div>
 </section>
 
-<section aria-labelledby="ledger-h" id="ledger">
-<h2 id="ledger-h">📖 The ledger — every badge, in the open</h2>
-<p class="lede-in">One line = one badge given in person. Only a display name (or pseudonym), an emoji, the voucher, the date and an optional city are kept. The ledger is a plain public file — <a href="ledger.json">ledger.json</a>.</p>
-<div id="ledgerBox"><p class="ledger-state">Loading the ledger…</p></div>
-<p class="ledger-state" id="ledgerMeta"></p>
-<p class="ledger-state">First circle proposed: <b>Sanctuary Sunday, 3 January 2027, 17:20 Chiang Mai</b> — two people vouched in person by the root, making the first 3-circle.</p>
-</section>
-
 <section aria-labelledby="badges-h" id="badges">
 <h2 id="badges-h">🎖️ The badges</h2>
 <div class="gallery">
@@ -162,23 +147,23 @@ ul.plain li{margin:.35rem 0}
 <p class="note">Specimens — the first real badges are minted at the first circle. CC BY-SA 4.0: print them, cut them, give them.</p>
 
 <h3>How a badge is made (30 seconds, by phone)</h3>
-<p class="lede-in">Two humans, <b>in person</b> → the voucher (a badge holder) opens this page → “vouch for someone” → name as they want it printed (or a pseudonym) + emoji + optional city → “I vouch” → a line joins the ledger → the badge is minted → the new person can vouch for the next one.</p>
-<p class="note">The vouch form is the next step — it arrives on Shaka's go. The rule, the vortex, the ledger and the badges are live now.</p>
+<p class="lede-in">Two humans, <b>in person</b> → the voucher (a badge holder) opens this page → “vouch for someone” → name as they want it printed (or a pseudonym) + emoji + optional city → “I vouch” → the contact is recorded privately (never a public list) → the badge is minted → the new person can vouch for the next one.</p>
+<p class="note">Step 1 is read-only: the rule, the vortex and the badge art. The vouch form is the next step — it arrives on Shaka's exact go (contacts stay in a private database).</p>
 </section>
 
 <section aria-labelledby="privacy-h" id="privacy">
 <h2 id="privacy-h">🔒 Privacy — no tracking, by construction</h2>
 <ul class="plain">
-<li><b>We store:</b> display name or pseudonym · emoji · voucher code · date · optional city.</li>
+<li><b>Contacts stay in a private database</b> — never a public ledger. We store: display name or pseudonym · emoji · voucher code · date · optional city.</li>
 <li><b>We never store:</b> email, phone, photos (unless chosen), fingerprints, IPs, cookies, analytics.</li>
-<li><b>No accounts.</b> The ledger is a plain public file; its history is the audit. A line can be removed with one word.</li>
+<li><b>No accounts, no public list.</b> Only totals may ever be shown — never names. A line can be removed with one word.</li>
 </ul>
 <p class="honest">A badge says one sentence — <b>someone met me and vouched for me</b> — and nothing else. It is not an identity, not a score, not a token.</p>
 </section>
 
 <section aria-labelledby="next-h">
 <h2 id="next-h">🧭 What comes next</h2>
-<p class="next">Step 1 (this page) is live. Next — on Shaka's go: the vouch form, badge minting, the layer counter (3 → 6 → 9), and the first circle at Sanctuary Sunday, 3 January 2027, 17:20. Nothing is announced and nothing is posted without Shaka's word.</p>
+<p class="next">Step 1 (this page — read-only) is live: the rule, the vortex and the badge art. Nothing else yet: no vouch form, no minted entries, no names, no public ledger — contacts stay in a private database. Steps 2–6 are held for Shaka’s exact go. Nothing is announced and nothing is posted without Shaka’s word.</p>
 </section>
 
 </main>
@@ -189,32 +174,6 @@ ul.plain li{margin:.35rem 0}
 </aside>
 </div>
 
-<script>
-(function(){
-  var box=document.getElementById('ledgerBox'), meta=document.getElementById('ledgerMeta');
-  function td(text, cls){ var c=document.createElement('td'); if(cls) c.className=cls; c.textContent=text||''; return c; }
-  fetch('ledger.json',{cache:'no-store'}).then(function(r){ if(!r.ok) throw new Error('ledger '+r.status); return r.json(); }).then(function(d){
-    var es=(d.entries||[]);
-    var table=document.createElement('table'); table.className='ledger';
-    var thead=document.createElement('thead'); var hr=document.createElement('tr');
-    ['code','','name','vouched by','layer','date'].forEach(function(t){ var th=document.createElement('th'); th.textContent=t; hr.appendChild(th); });
-    thead.appendChild(hr); table.appendChild(thead);
-    var tb=document.createElement('tbody');
-    es.forEach(function(e){
-      var tr=document.createElement('tr');
-      tr.appendChild(td(e.code,'code')); tr.appendChild(td(e.emoji,'emoji')); tr.appendChild(td(e.name)); tr.appendChild(td(e.vouched_by||'— root —','code')); tr.appendChild(td(e.layer)); tr.appendChild(td(e.date));
-      tb.appendChild(tr);
-    });
-    table.appendChild(tb);
-    box.innerHTML=''; box.appendChild(table);
-    meta.textContent='Ledger updated '+d.updated+' · '+es.length+' line'+(es.length===1?'':'s')+' so far';
-  }).catch(function(err){
-    box.innerHTML=''; var p=document.createElement('p'); p.className='ledger-state';
-    p.textContent='The ledger could not be loaded ('+err.message+'). Please open ledger.json directly.';
-    box.appendChild(p);
-  });
-})();
-</script>
 <script src="/assets/lisbon-unicorn.js" data-lisbon-unicorn-loader defer></script>
 <script src="https://live.zuchiangmai.app/widget.js" async></script>
 <script src="https://frames.opensourceorchestra.org/frames.js" data-door="auto" defer></script>
